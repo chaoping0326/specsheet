@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philips Austria at Black Friday: Register First, Then Decide What You Need | SpecSheet</title>
+    <meta name="description" content="The Austrian Philips store asks you to sign up before it shows the sale. How to read the 40% headline, the €40 shipping line and the 45-day return window.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 1 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Philips Austria at Black Friday: Register First, Then Decide What You Need</h1>
+        <p>The Austrian Philips store does not open Black Friday with a product. It opens with an invitation: sign up now and get early access to the sale. That order of events is the most useful thing on the page, because it separates two decisions that most shoppers make at the same time — whether to buy, and whether to buy this week. Register first, look second, and the discount stops being the reason you are on the site.</p>
+        <h2>Register, Then Wait for the Number</h2>
+        <p>The sign-up block sits above the products and promises early access to the sales and a head start on the Black Friday offer. There is nothing clever to do with it except use it: register, note the date the sale opens, and spend the waiting time writing down what you actually need. The reason is practical rather than moral. Early access only pays off if you already know which item you are looking for when the gate opens, because the first hour of a sale rewards a prepared list and punishes browsing.</p>
+        <p>The page also offers shoppers later payment with Klarna. That is worth knowing before the sale rather than during it, because a pay-later option changes how a price feels without changing what it costs. Decide the total you are willing to spend, then choose the payment method; the other order produces a basket that is easy to pay for and hard to justify.</p>
+        <h2>Two Launches, Two Different Purchases</h2>
+        <table>
+            <thead><tr><th>What the page pushes</th><th>What it is for</th><th>Buy it if</th><th>Check before ordering</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Philips Lumea 9900 Pro</td><td>At-home IPL hair removal</td><td>You will follow a schedule over several months</td><td>The treatment plan, and whether your skin and hair fit it</td></tr>
+            <tr>
+            <td>Next-Generation DiamondClean</td><td>Daily tooth cleaning</td><td>You already brush twice a day</td><td>Which brush heads fit, and what is in the box</td></tr>
+            <tr>
+            <td>Household appliances, up to 40% off</td><td>Kitchen and home</td><td>A named appliance has actually failed</td><td>Model number, energy use, delivery date</td></tr>
+            <tr>
+            <td>New arrivals in the range</td><td>The newest models</td><td>The new feature is the reason you are buying</td><td>Whether last year's model does the same job</td></tr>
+            <tr>
+            <td>Technologies for your patients</td><td>Clinics and practices</td><td>You are buying for a practice</td><td>The sales channel — this is not a direct-buy section</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1df5ZNi0Z_alTJ6KR1f9lT2sLsTcKo2sn33gdinxiV_bUeY5IUeu4rdiVsgT74DoJya_ajNRhRtnxhSnxhcZ9f0IWBhNiatQ5l897Vnkw_c_c&new=https%3A%2F%2Fwww.philips.es%2F" target="_blank" rel="sponsored nofollow noopener">Shop Philips</a>.</p>
+        <p>Two of those rows are launches and three are not, and the launches are the ones most likely to be bought for the wrong reason. A new model number is a reason to read the specification, not a reason to replace a working device. The single question that separates the two: is there a job the current device does badly, or is there only a year printed on the box?</p>
+        <h2>The 40% Is a Ceiling, Not a Price</h2>
+        <p>The headline reads up to 40% off household appliances, and the phrase doing the work is <em>up to</em>. A category-level cap describes the best discount anywhere in that category, which means the appliance you want may be discounted far less, or not at all. The honest way to shop it is to find the item first and read its price second: open the product page, note the current figure, and compare it with the 40% claim rather than with the number you hoped to see.</p>
+        <p>This is also why the deals hub and the appliance category should be read separately. The deals hub collects whatever is discounted; the category shows what exists. If you shop only the hub, you buy from the discount's point of view. If you shop the category first and then check the hub for the same model, you buy from yours.</p>
+        <h2>The €40 Line Is a Shipping Rule</h2>
+        <p>Delivery is free from €40. That is a low threshold, and low thresholds invite filling. A brush head, a replacement shaver foil, a travel case: useful items, none of them a reason to open an order. The rule to apply is arithmetic rather than emotional. If the gap to €40 is a few euros and you will use the filler within a month, add it. If the gap is large, the shipping charge is cheaper than the thing you would buy to avoid it.</p>
+        <h2>45 Days Is the Real Argument</h2>
+        <p>The store offers 45 days to return an order, and that single number changes what a purchase means. A device you can live with for six weeks and still send back is a different risk from one you must judge on the day it arrives. It is also the reason to buy the item you are least sure about from here rather than from a shop where you can only look at the box. Test the thing that worries you in the first week — the noise, the charge, the grip, the app — and keep the packaging until you are sure.</p>
+        <p>Read the money-back guarantee as a separate promise from the return window. The page advertises both, and a guarantee of that kind usually hangs on registration and on a deadline rather than on simply sending the device back. If you are buying because of a guarantee, the conditions are the part to read before checkout, not after.</p>
+        <h2>What to Leave Out</h2>
+        <ul>
+            <li>The clinical and professional section: patient monitoring, imaging and practice technology are sold through another channel.</li>
+            <li>A second device in the same category before the first one has been used for a month.</li>
+            <li>Accessories bought in the same order as a device you have not yet switched on.</li>
+            <li>A discounted appliance that replaces something that still works and is not on your list.</li>
+            <li>A pay-later plan chosen before you know the total.</li>
+        </ul>
+        <blockquote><p>A sale decides when you buy. Only the broken thing at home decides what you buy.</p></blockquote>
+        <h2>The Order to Place</h2>
+        <p>Write the list before the sale opens: the one device whose job is currently done badly, one consumable you will use within a month, and nothing else. Register for early access, wait for the gate, buy the device at whatever the page says, and use the 45 days to test it properly. If nothing on the list was broken, the correct order this Black Friday is no order — and the store will still be there in January.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1df5ZNi0Z_alTJ6KR1f9lT2sLsTcKo2sn33gdinxiV_bUeY5IUeu4rdiVsgT74DoJya_ajNRhRtnxhSnxhcZ9f0IWBhNiatQ5l897Vnkw_c_c&new=https%3A%2F%2Fwww.philips.es%2F" target="_blank" rel="sponsored nofollow noopener">Shop Philips</a></p>
+        </div>
+        <p>The 40% headline, the free-delivery threshold from €40, the 45-day return window and the payment options are the conditions shown on the Austrian store at the time of writing. Promotions and stock change, so confirm the current terms on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Philips 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1df5ZNi0Z_alTJ6KR1f9lT2sLsTcKo2sn33gdinxiV_bUeY5IUeu4rdiVsgT74DoJya_ajNRhRtnxhSnxhcZ9f0IWBhNiatQ5l897Vnkw_c_c&new=https%3A%2F%2Fwww.philips.es%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

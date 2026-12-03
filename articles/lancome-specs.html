@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lancôme Polska: Black Friday -40% bez zbędnego koszyka | SpecSheet</title>
+    <meta name="description" content="Rabat do -40% na wszystko kusi, ale najlepiej działa na to, co już znasz. Refille, zestawy i progi 399/499 zł — jak poukładać jedno zamówienie w Black Friday.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Beauty</div>
+    <div class="dateline">Published 12 September 2026</div>
+    <span class="chip">Beauty</span>
+    <h1>Lancôme Polska: Black Friday -40% bez zbędnego koszyka</h1>
+        <p>Czterdzieści procent na wszystko brzmi jak zaproszenie do dużego koszyka, a w praktyce jest testem na to, co już znasz. Lancôme Polska opiera Black Friday na dwóch mechanikach naraz: rabacie do -40% na cały asortyment oraz dodatkowych zestawach kosmetyków w prezencie przy koszyku od 399 zł, a od 499 zł — dwóch zestawach. Zanim cokolwiek trafi do koszyka, warto rozdzielić dwie decyzje: co naprawdę zużywasz i chcesz kupić taniej, a co chcesz dopiero przetestować. Rabat procentowy nie poprawia produktu, którego nie potrzebujesz.</p>
+        <h2>Rabat procentowy nagradza znajomość produktu</h2>
+        <p>Obniżka liczona od ceny katalogowej jest największa tam, gdzie cena wyjściowa jest wysoka, czyli na produktach do pielęgnacji i na dużych pojemnościach zapachów. To dokładnie te rzeczy, których nie kupuje się w ciemno. Jeżeli znasz już swój podkład, swój krem albo swój zapach, Black Friday jest najlepszym momentem na powtórkę w większym opakowaniu. Jeżeli szukasz nowej kategorii, rabat tylko obniża koszt błędu — nie zwiększa szansy, że produkt ci odpowiada. Dlatego pierwszą listę układaj z tego, co masz w łazience, a nie z tego, co jest na stronie głównej.</p>
+        <h2>Trzy kategorie strony, trzy różne decyzje</h2>
+        <table>
+            <thead><tr><th>Kategoria</th><th>Co tam jest</th><th>Kiedy to ma sens</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bestsellery</td><td>Podkład Teint Idôle Ultra Wear, Lash Idôle, Lip Idôle, Génifique Ultimate Serum</td><td>Gdy szukasz jednego produktu, który ma wiele opinii i znany profil</td></tr>
+            <tr>
+            <td>Do ponownego uzupełniania</td><td>Refille, m.in. 50 ml podkładu i 100 ml La Vie Est Belle</td><td>Gdy produkt już masz i wiesz, że go zużyjesz</td></tr>
+            <tr>
+            <td>Zestawy</td><td>Kolekcje i zestawy prezentowe</td><td>Gdy potrzebujesz kompletnego prezentu, a nie pojedynczego kosmetyku</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=23aaeH_aSbH9zO8SAgYH6395tugcX7f4Tedb2QEiWFbazHylt_bFHntg0qvdbzPS4FlWo_b2hw0pMiqu_b7N3ysu_bYivGKeubSksuNB76A_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">Shop Lancome</a>.</p>
+        <h2>Refill jest tańszą powtórką, nie tańszą próbą</h2>
+        <p>Kategoria refilli jest w tym sklepie osobną ścieżką i akurat w Black Friday działa najlepiej, bo dotyczy rzeczy, które zużywasz regularnie. Podkład Teint Idôle Ultra Wear ma warianty 15 ml, 50 ml, 50 ml w wersji refill i 75 ml, a La Vie Est Belle występuje w 30, 50, 75, 100 i 150 ml oraz w refillu 100 ml. Refill to najtańszy sposób, żeby utrzymać rutynę, ale najgorszy sposób, żeby zacząć — kupujesz formułę bez pierwszej butelki, więc decyzja musi być już podjęta. Przy rabacie procentowym ta różnica jest jeszcze wyraźniejsza: refill obniża koszt czegoś znanego, a nie ryzyko czegoś nowego.</p>
+        <h2>Podkład: 50 odcieni to nie wybór, to dopasowanie</h2>
+        <p>Teint Idôle Ultra Wear Foundation to najbardziej „komentowany” produkt na stronie — 4,6 oceny przy 13 091 opinii — i ma 50 odcieni, co jest informacją o logistyce, nie o jakości. Przy takiej siatce kolorów najważniejsze jest ograniczenie wyboru: najpierw podton, potem jasność, a na końcu wykończenie. Podkład w płynie o pełnym kryciu nie jest produktem, który wybacza zły odcień, więc jeżeli nie znasz swojej numeracji, kupuj mniejszą pojemność 15 ml na start i dopiero potem wersję 50 ml albo refill. Teint Idole Ultrawear Shape Sticks to inna kategoria — sztyft do kształtowania, nie zamiennik podkładu, i tak należy go traktować.</p>
+        <h2>Progi 399 zł i 499 zł licz spokojnie</h2>
+        <p>Prezenty progowe to najbardziej „koszykowe” narzędzie tej promocji: od 399 zł zestaw kosmetyków, od 499 zł dwa zestawy. Kluczowe słowo to „od” — próg liczy się od wartości koszyka, więc dopłacanie do niego produktem, którego nie chcesz, jest wymianą realnych pieniędzy na zestaw o nieznanej zawartości. Darmowa dostawa zaczyna się natomiast powyżej 250 zł, czyli znacznie niżej niż próg prezentowy; jeżeli koszyk oscyluje wokół 399 zł, warto sprawdzić, czy nie taniej jest zejść do 250 zł z darmową dostawą i kupić prezent osobno. Wyprzedaż zapachów jest dodatkowo opisana jako do -30% na wszystkie zapachy, z zastrzeżeniem warunków — to inna promocja niż -40% na wszystko i nie należy zakładać, że rabaty się sumują.</p>
+        <h2>Czego nie robić w tym tygodniu</h2>
+        <ul>
+            <li>Nie kupuj dwóch podkładów naraz, dopóki nie sprawdzisz odcienia na twarzy — 50 odcieni nie rozwiązuje problemu złego podtonu.</li>
+            <li>Nie traktuj refillu jako sposobu na testowanie nowej formuły; to opakowanie uzupełniające.</li>
+            <li>Nie dopłacaj do 499 zł, jeśli różnica to kosmetyk, którego nie planowałeś — dwa zestawy nie są warte trzeciego niechcianego produktu.</li>
+            <li>Nie zakładaj, że rabat na zapachy (-30%) łączy się z rabatem na wszystko (-40%); strona opisuje je jako osobne oferty.</li>
+            <li>Nie kupuj maskary w dwóch wersjach jednocześnie: Lash Idôle i Lash Idôle Curl Goddess to różne efekty, nie duet.</li>
+        </ul>
+        <h2>Trzy miejsca, od których warto zacząć</h2>
+        <p>Zanim koszyk zostanie ułożony, na stronie są trzy bloki, które porządkują ofertę lepiej niż strona główna. „Wyjątkowe oferty czekają na Ciebie” zbiera aktualne propozycje w jednym miejscu, „Bestsellery” pokazuje produkty z największą liczbą opinii, a „Odkryj świat Lancôme” i „Więcej niż społeczność” opisują linie i kategorie, których nie da się ocenić po jednym zdjęciu. Zapis do newslettera (przycisk ZAPISZ SIĘ) jest osobną decyzją: daje informacje o nowościach i ofertach, ale nie zastępuje sprawdzenia regulaminu promocji, który i tak zmienia się w trakcie tygodnia.</p>
+        <h2>Pielęgnacja: serum wybierz po pytaniu, nie po nazwie</h2>
+        <p>Génifique Ultimate Serum ma 3964 opinie i własne FAQ, w którym pojawia się pytanie o skórę wrażliwą — to dobre miejsce, żeby zacząć, jeśli nie wiesz, czy formuła jest dla ciebie. Rénergie Collagen+ Lift-Xtend cream i linia Absolue odpowiadają na inne potrzeby: jedna nazywa ujędrnianie i kolagen, druga długowieczność skóry. Podział jest prosty: serum to codzienna baza, krem to wybór tekstury, a przy skórze mieszanej i tłustej zwykle wygrywa lżejsza formuła. Jeżeli twoje jedyne pytanie brzmi „czy to się opłaca”, odpowiedź brzmi: nie, dopóki nie wiesz, czy formuła ci służy.</p>
+        <blockquote><p>Rabat nie jest diagnozą. Kupuj to, co już znasz, a nowe rzeczy testuj w małym opakowaniu.</p></blockquote>
+        <h2>Plan na jedno zamówienie</h2>
+        <p>Najprostszy układ: jeden produkt, który znasz i zużywasz — najlepiej w refillu albo w większej pojemności. Drugi produkt tylko wtedy, gdy realnie kończy ci się w tym miesiącu. Trzeci tylko jeśli jest prezentem i mieści się w progu 399 zł bez dopłacania. Podkład kupuj w mniejszym opakowaniu, jeśli nie masz sprawdzonego numeru, a zapach wybierz w znanej pojemności, bo refill 100 ml wymaga zaufania do nuty, której nie da się ocenić z opisu.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=23aaeH_aSbH9zO8SAgYH6395tugcX7f4Tedb2QEiWFbazHylt_bFHntg0qvdbzPS4FlWo_b2hw0pMiqu_b7N3ysu_bYivGKeubSksuNB76A_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">Przejdź do sklepu Lancôme</a></p>
+        </div>
+        <p>Rabaty, progi prezentowe i warunki darmowej dostawy to informacje ze strony lancome.pl z dnia pisania; promocje Black Friday zmieniają się codziennie, więc przed płatnością potwierdź aktualny regulamin i zawartość zestawów.</p>
+        <p style="font-size:13px;color:#888;">Lancome 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=23aaeH_aSbH9zO8SAgYH6395tugcX7f4Tedb2QEiWFbazHylt_bFHntg0qvdbzPS4FlWo_b2hw0pMiqu_b7N3ysu_bYivGKeubSksuNB76A_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Tees: Which Tee Earns Its Price Per Wear | SpecSheet</title>
+    <meta name="description" content="Velvet by Graham & Spencer prices tees from $67 to $145. Work out which rung you actually wear, then use the $250 free-shipping line to finish the bag.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 30 July 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Velvet Tees: Which Tee Earns Its Price Per Wear</h1>
+        <p>The bag carries a running total telling you how far you are from free shipping, and that small number quietly reorganises the whole order. Velvet by Graham & Spencer builds its jersey on a ladder — an amaro tee at $67, a camino tee at $90, an etta tee at $128, a tatum tee at $145 — and the gap between two rungs is only partly about fabric. It is also about how the shirt is cut around the shoulder and how it behaves after a dozen washes. Buy the rung that matches how you actually wear a tee, not the one that looks best flat on a hanger.</p>
+        <h2>What the Price Ladder Really Buys</h2>
+        <p>The climb from $67 to $145 buys three things: a heavier hand in the jersey, a more deliberate shoulder, and a hem that is cut to be worn out rather than tucked. If your tees live under a jacket or a knit, the entry rung is doing the same job as the top one and nobody will ever see the difference. If the tee is the outfit — with a wide trouser, a slip skirt, denim — then the top rung starts earning, because the shirt is on its own and its proportions are the whole look. Pay for the case you have, not the case you admire.</p>
+        <h2>Fit Reads at the Shoulder and the Hem</h2>
+        <p>Three points decide whether a tee looks expensive. The shoulder seam should sit on the corner of the shoulder rather than halfway down the arm. The sleeve should end mid-bicep, not at the elbow, unless the cut is deliberately oversize. The hem should land where you want the eye to stop: high hip for tucking, low hip for wearing out. A tee that fails the shoulder test will not be rescued by a smaller size, and one that fails the hem test cannot be fixed by a belt.</p>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Role in a week</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Amaro tee</td><td>$67</td><td>The layer under a jacket or knit</td><td>You need volume, not a statement</td></tr>
+            <tr>
+            <td>Cruz tank top</td><td>$78</td><td>Summer base layer, winter underlayer</td><td>Layering matters more than print</td></tr>
+            <tr>
+            <td>Camino tee</td><td>$90</td><td>The tee that can go out on its own</td><td>You want one shirt that dresses up</td></tr>
+            <tr>
+            <td>Etta tee</td><td>$128</td><td>The one worn to work under a blazer</td><td>The shoulder seams have to land exactly</td></tr>
+            <tr>
+            <td>Tatum tee</td><td>$145</td><td>The weight you keep for years</td><td>You have stopped replacing cheap tees</td></tr>
+            <tr>
+            <td>Cashmere herringbone scarf</td><td>$128</td><td>The gift that cannot be the wrong size</td><td>You are guessing on someone else's size</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=daff_ahaiy2EAU0E2zUZvu4tB5JsABDpOsvrqP2_ao69oukDGMS2LUi9RP8eFvkL_b26XyFELwlMKi5_auVSI9Wpjb9ti_aw0gMGY8kTcAQ_c_c&new=http%3A%2F%2Fvelvet-tees.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Velvet Tees</a>.</p>
+        <p>Read the table across, not down. Each row is a job, and a wardrobe that covers four of the six jobs will outwear a wardrobe that owns six versions of the same job in different colours — which is exactly the trap that a page listing nine colours on one style sets for you.</p>
+        <h2>Knitwear, Corduroy and the Reversible Jacket</h2>
+        <p>The layered pieces follow their own logic. The penny feather yarn sweater at $178 is the mid-weight that sits over a tee without adding bulk at the shoulder, which makes it the natural partner for the heavier jersey rather than the lightest one. The vera corduroy pant at $198 is a texture rather than a colour, so it pairs with every tee on the ladder and needs no second thought. The esme faux sherpa reversible jacket at $268 is the piece that argues for itself: two faces, one price, and the only item here that changes an outfit without changing what is underneath.</p>
+        <h2>The $250 Line, and How to Land On It</h2>
+        <p>Free shipping starts above $250, and the arithmetic is worth doing before you add a filler you did not want. An amaro tee and a camino tee come to $157, which leaves $93 of dead space. An etta tee and a tatum tee come to $273 and clear the line with nothing wasted. The jacket at $268 clears it alone. The trap is the near miss: a $128 tee and a $78 tank total $206, and the cheapest way to close that gap is usually a second tee you will wear, not a small accessory you will not.</p>
+        <h2>Gifting Simplified, and the Size Problem</h2>
+        <p>The gifting shelves — Unwrap the Season and Gifting Simplified — solve a different problem from the tee ladder, because a gift has to work without a fitting. The cashmere herringbone scarf at $128 is the safe answer for anyone whose size you do not know, and it is the one item here that reads as a present rather than as underwear with a bow on it. The blouse at $228 is the risky answer: beautiful, but it needs a shoulder measurement you probably do not have. If you are buying blind, buy texture and accessories, and leave the fitted pieces to the person who will wear them.</p>
+        <h2>What to Skip on a First Order</h2>
+        <ul>
+            <li>Skip a second colour of the same tee before you have washed the first one twice.</li>
+            <li>Skip the sale rail purely because a price ends in .80; a discount is not a reason to change the job.</li>
+            <li>Skip the blouse if the shoulder measurement is a guess.</li>
+            <li>Skip the tank in winter unless you genuinely layer it under knitwear.</li>
+            <li>Skip anything added only to close the gap to $250 — a filler is a purchase, not a saving.</li>
+            <li>Skip buying the top rung first; earn it after a season with the entry rung.</li>
+        </ul>
+        <h2>How to Keep the Ladder Working</h2>
+        <p>Jersey keeps its shape when it is washed cold, dried flat and never hung wet on a hanger by the neckline. That is not housekeeping advice so much as economics: a $145 tee costs $14.50 a wear over ten wears and $4.83 over thirty, and the difference between those two numbers is almost entirely how it was laundered. Rotate four tees rather than wearing one to death, and the ladder stops being a price list and starts being a cost per wear.</p>
+        <blockquote><p>Buy the rung that matches the job, not the rung that flatters the photo — then let cost per wear do the arguing.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Decide whether the tee is underwear or the outfit. Underwear means the $67 to $90 rungs, bought in the colours you will actually rotate. The outfit means the $128 to $145 rungs, bought once and laundered carefully. Add the corduroy or the sweater only if it works with the tees you already chose, take the reversible jacket as the single piece that changes the most, and land above $250 with things you wanted rather than with a filler that closes a gap.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=daff_ahaiy2EAU0E2zUZvu4tB5JsABDpOsvrqP2_ao69oukDGMS2LUi9RP8eFvkL_b26XyFELwlMKi5_auVSI9Wpjb9ti_aw0gMGY8kTcAQ_c_c&new=http%3A%2F%2Fvelvet-tees.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Velvet Tees</a></p>
+        </div>
+        <p>Colours, sizes and prices are listed per style on the product page, and sale prices apply to the lines shown, so confirm the current figure before you check out.</p>
+        <p style="font-size:13px;color:#888;">Velvet Tees 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=daff_ahaiy2EAU0E2zUZvu4tB5JsABDpOsvrqP2_ao69oukDGMS2LUi9RP8eFvkL_b26XyFELwlMKi5_auVSI9Wpjb9ti_aw0gMGY8kTcAQ_c_c&new=http%3A%2F%2Fvelvet-tees.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

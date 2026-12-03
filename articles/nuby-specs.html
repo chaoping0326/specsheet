@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuby UK: Building a Feeding Routine Without Overbuying | SpecSheet</title>
+    <meta name="description" content="Which Nuby UK feeding pieces earn their place, how the RapidCool system fits together, and where the bundles and play sets are worth the money.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 18 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Nuby UK: Building a Feeding Routine Without Overbuying</h1>
+        <p>A bottle routine is usually invented at three in the morning, with one hand, while a baby waits. That is the moment Nuby's range is designed around, and it explains why the feeding products cost more than the plain bottles on a supermarket shelf. The site splits into family favourites, a feeding system built on the RapidCool name, and a large play and bath selection; the sensible way through it is to settle the feeding kit first, because everything else can wait a month without consequences.</p>
+        <h2>The feeding system is the decision</h2>
+        <p>Nuby sells the RapidCool idea as a system rather than a product, and that is the right way to read the page. The RapidCool Kit at £79.99 is the full version, the Portable Formula Feed Maker at £39.99 is the version that travels, and the RapidBottle two-pack of 270 ml glass bottles at £24.99 is what the rest of it feeds into. Buying one piece and expecting the routine to change is the common mistake; the benefit comes from the sequence, so plan the whole line or none of it.</p>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>What it does in the routine</th><th>Buy it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Nuby RapidCool Kit</td><td>£79.99</td><td>The complete cooling and feed-making setup at home</td><td>Formula feeding is your main routine</td></tr>
+            <tr>
+            <td>RapidCool Portable Formula Feed Maker</td><td>£39.99</td><td>The same job on the move, in a smaller kit</td><td>You are out of the house most days</td></tr>
+            <tr>
+            <td>RapidBottle 2 Pack, 270 ml glass</td><td>£24.99</td><td>The bottles the rest of the system feeds into</td><td>You want glass rather than plastic</td></tr>
+            <tr>
+            <td>Cool and Sterilise Travel Set</td><td>£74.98</td><td>Cooling plus sterilising in one travel case</td><td>You travel and sterilise away from home</td></tr>
+            <tr>
+            <td>4-in-1 Highchair</td><td>Price on the product page</td><td>Mealtimes from the sitting-up stage</td><td>The child is already eating solids</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5f29IoM1U4SKFpDlfFgEjIMFesjS0RN9TJtUwLs2lvuRWZmh2_afh_a1Z_bG74zVv8VQ5oRz_a71tkWD1Wx2Xm7dQ_abDdxMufZ6x_bTkEtA_c_c&new=https%3A%2F%2Fuk.nuby.com" target="_blank" rel="sponsored nofollow noopener">Shop Nuby</a>.</p>
+        <p>The two £79.99 and £74.98 lines are the ones that overlap, and the difference is what each one is for. The RapidCool Kit is a feed-making routine; the Cool and Sterilise Travel Set is a cleaning and cooling routine for days away from a kitchen. If you already own a steriliser you trust, the travel set is the one that adds something new. If you are starting from nothing, the kit is the foundation and the travel set is the second purchase, not the first.</p>
+        <h2>Bundles: when they save money and when they do not</h2>
+        <p>Bundles are where the arithmetic gets interesting. The Baby Bath and Grooming Bundle at £33.65, the Biscuit Bear Bedtime Bundle at £49.99 and the Animal Adventures Playtime Set at £49.99 each gather several small items under one price. That is genuinely cheaper than buying the pieces separately, but only if you would have bought all of them. A bedtime bundle that includes a comforter your baby rejects has saved you nothing; it has cost you a comforter and the shelf space.</p>
+        <p>The reliable way to judge a bundle is to name the one item that made you look at it, then ask whether you would pay the full bundle price for that item alone. If the answer is no, the bundle is a discount on things you do not need. The site also flags a starter set offer that saves over £40 on the Rapid bottle feeding routine for a limited time, and that is the one promotion worth checking before you assemble a feeding kit piece by piece, because the saving is larger than most of the individual items.</p>
+        <h2>Play, bath and the pieces that last</h2>
+        <p>The play range is broader than the feeding range and less urgent. The Kids Ball Pit with 200 Balls at £39.99, the Connect Baby Swing Chair at £64.99 and the 2-in-1 Baby Carrier at £15.99 cover three different jobs: contained play, hands-free settling and carrying. None of them is a newborn purchase. The ball pit in particular arrives with a floor footprint that lasts for years, so measure the room before you order rather than after.</p>
+        <p>The carrier is the cheapest thing on the page and the one most likely to sit unused, not because it is poor but because fit decides everything. A soft carrier that digs into the shoulders will be abandoned within a week, and no discount compensates for that. The swing chair is the opposite: it either settles your baby or it does not, and you will know within a fortnight. Both sit in the <em>Family faves</em> and <em>Baby and toddler favourites</em> sections, which are the two the homepage leads with.</p>
+        <h2>The mystery box: buy it for the surprise, not the saving</h2>
+        <p>The Baby Mystery Box at £29.99 is the most honest test of how you shop. It is a fixed-price box of baby essentials whose contents you do not choose, which makes it a poor way to fill a specific gap and a good way to stock a changing bag or a grandparent's house. Buy it when you can use anything in the category, not when you need one particular thing. If you are buying a gift, it solves the problem of not knowing what a new parent already owns.</p>
+        <h2>Free returns, Klarna and the highchair offer</h2>
+        <p>Two published conditions make the range easier to try. Free returns means a carrier that does not fit or a bundle that duplicates a gift can go back without a cost argument, and Klarna is offered at checkout for splitting the payment across a larger order. Neither changes what the product is worth, but together they lower the risk of buying the £79.99 kit before you know whether the routine suits your family. Read the returns terms on the product page, because the window and the condition requirements are set per item.</p>
+        <p>The 4-in-1 highchair is pushed hard on the homepage, and it is worth noting why: it is the one item here that arrives months after everything else in a baby's life. If mealtimes are still ahead of you, the highchair can wait, and buying it early only commits floor space. If the child is already sitting up and eating, it is the most useful thing on the site.</p>
+        <h2>Five purchases to think twice about</h2>
+        <ul>
+            <li>The full RapidCool Kit if you only make one bottle a day and already own a kettle and a flask.</li>
+            <li>A travel sterilising set on top of a home steriliser you have not yet used properly.</li>
+            <li>A bedtime bundle when you have already bought the comforter separately.</li>
+            <li>The ball pit without measuring the floor space it will occupy for years.</li>
+            <li>A carrier as a first purchase before you know whether your baby tolerates being worn.</li>
+        </ul>
+        <blockquote><p>A feeding system only pays for itself when you buy the pieces that touch each other, not the ones that look good individually.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5f29IoM1U4SKFpDlfFgEjIMFesjS0RN9TJtUwLs2lvuRWZmh2_afh_a1Z_bG74zVv8VQ5oRz_a71tkWD1Wx2Xm7dQ_abDdxMufZ6x_bTkEtA_c_c&new=https%3A%2F%2Fuk.nuby.com" target="_blank" rel="sponsored nofollow noopener">Shop Nuby UK</a></p>
+        </div>
+        <p>Start with the routine, then the pieces that serve it, then the play and bath extras once the routine is settled. The £24.99 bottles and the £39.99 portable maker will do more for a working week than any bundle, and the £29.99 mystery box is a gift rather than a plan. Prices and offers move, so confirm the current figure and the free returns terms on the product page before you check out.</p>
+        <p style="font-size:13px;color:#888;">Nuby 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5f29IoM1U4SKFpDlfFgEjIMFesjS0RN9TJtUwLs2lvuRWZmh2_afh_a1Z_bG74zVv8VQ5oRz_a71tkWD1Wx2Xm7dQ_abDdxMufZ6x_bTkEtA_c_c&new=https%3A%2F%2Fuk.nuby.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

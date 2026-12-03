@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saucony: Pick the Rotation Slot, Not the Model Number | SpecSheet</title>
+    <meta name="description" content="Daily trainer, tempo, race or max cushion: how Saucony's Endorphin line splits by plate and feel, and where the 25% code changes the maths on a $175 shoe.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Footwear</div>
+    <div class="dateline">Published 23 August 2026</div>
+    <span class="chip">Footwear</span>
+    <h1>Saucony: Pick the Rotation Slot, Not the Model Number</h1>
+        <p>Saucony's own homepage calls it a rotation, and the first block is literally headed Next in Your Rotation. That is a more useful framing than a model list, because the difference between an Endorphin Azura and an Endorphin Pro 5 is not the number – it is the job the shoe is built to do. Buy by job and the range collapses to six decisions. Buy by number and you end up with two shoes that do the same thing and none that does the thing you actually needed.</p>
+        <h2>The range splits by slot, and the slots are labelled</h2>
+        <p>Saucony labels every key model with three attributes: Best For, Platform and Feel, plus whether there is a plate. The daily trainer group – Ride 19, Guide 19 and the Endorphin Azura – is for everyday miles on paved roads. The race-and-train group is the Endorphin Speed 6 with its nylon plate. Pro performance is the Endorphin Pro 5, with a slotted carbon plate, and the Endorphin Elite 3 above it. Around those sit the comfort and speciality shoes: Triumph 24 as the premium trainer, Hurricane 26 as the guided max-comfort option, Kinvara 16 as the light and minimal one, Cohesion 19 as the accessible ride, and the GTX versions for wet weather.</p>
+        <table>
+            <thead><tr><th>Slot</th><th>Models</th><th>Plate</th><th>Feel</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Daily trainer</td><td>Ride 19, Guide 19, Endorphin Azura</td><td>No plate on the Azura</td><td>Firm and responsive</td></tr>
+            <tr>
+            <td>Tempo and race-train</td><td>Endorphin Speed 6</td><td>Nylon</td><td>Firm and responsive</td></tr>
+            <tr>
+            <td>Race</td><td>Endorphin Pro 5, Endorphin Elite 3</td><td>Slotted carbon on the Pro 5</td><td>Pro performance</td></tr>
+            <tr>
+            <td>Premium trainer</td><td>Triumph 24</td><td>No plate</td><td>Cushioned daily</td></tr>
+            <tr>
+            <td>Max comfort</td><td>Hurricane 26</td><td>No plate</td><td>Guided max comfort</td></tr>
+            <tr>
+            <td>Light and minimal</td><td>Kinvara 16</td><td>No plate</td><td>Light and minimal</td></tr>
+            <tr>
+            <td>Wet weather and trail</td><td>Ride TR3 GTX, Guide 19 TR GTX, Triumph 24 GTX</td><td>No plate</td><td>Waterproof all-terrain</td></tr>
+            <tr>
+            <td>Accessible ride</td><td>Cohesion 19</td><td>No plate</td><td>Value daily miles</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2724M9rw8_aqCkCpvSCuWumI52N0A3kycsy51MTq1ZJLcWSogRYxna_aXwVOJo6WkSN8TnqtVQcnpSKadHjGYbaNY8YJ3u2xCfnqGcEg_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Saucony</a>.</p>
+        <h2>The plate decides the price, not the foam</h2>
+        <p>The useful distinction in the Endorphin range is the plate. The Azura has none, which is why Saucony files it as a daily trainer: the ride comes from geometry and foam, not from a stiffening layer. The Speed 6 uses a nylon plate, which the brand itself describes as more forgiving and versatile than carbon, aimed at training and everyday speedwork. The Pro 5 uses a slotted carbon plate, which is a race-day construction. If you run three or four times a week and race twice a year, the nylon plate is the one that will get used most; the carbon shoe is the one that gets saved.</p>
+        <h2>The three-shoe lineup is a ladder, not a ranking</h2>
+        <p>The models the homepage puts side by side are the Azura, the Speed 6 and the Pro 5, and that trio is easy to misread as good, better, best. It is not. It is a ladder of purpose: a daily trainer with no plate, the same idea with a nylon plate for fast training, and a carbon-plated race shoe. Climbing the ladder does not make you faster on its own; it only makes sense when there is a race on the calendar and a training block underneath it. Most runners will spend the year on the first rung and hire the second one for a few weeks.</p>
+        <h2>Waterproof is a different shoe, not a treatment</h2>
+        <p>Three GTX models answer a question that a spray cannot: the Ride TR3 GTX for all-terrain, the Guide 19 TR3 GTX for the same job with more support, and the Triumph 24 GTX as the waterproof version of the premium trainer. They exist as separate products because a waterproof upper changes the fit and the feel, and because a wet-weather shoe is usually a second pair rather than a replacement. If you run through a Canadian winter, budget for the GTX as an addition to the daily trainer, not as an upgrade to it.</p>
+        <h2>The 25% code against the sale price</h2>
+        <p>There are two offers in play. A 25% off code, CHEER, applies to almost everything, and there is a separate 25% off orders over $75 for new subscribers that explicitly excludes gift cards. Against that, some models are already reduced – one is listed at $115.95 against a $175.00 regular price, and the homepage shoes run from $80.95 to $240.00. If the shoe you want is already cut, check whether the code stacks before you fall in love with the total; if it is at full price, the code is the whole saving. On a $175 shoe the difference between the two outcomes is roughly $40.</p>
+        <ul>
+            <li>Name the slot you are filling before you open the Endorphin page.</li>
+            <li>Take the Azura or a Ride as the daily trainer and save the plate for speed days.</li>
+            <li>Choose nylon over carbon unless you are actually racing.</li>
+            <li>Add a GTX model as a second pair if you run through winter.</li>
+            <li>Check whether the item is already reduced before applying the 25% code.</li>
+            <li>Rotate two pairs rather than replacing one every few months.</li>
+        </ul>
+        <h2>What I would not buy</h2>
+        <p>Not the Pro 5 as a first pair, however good the carbon plate sounds – a race shoe is a specialist tool and most weekly miles should not be run in it. Not the Kinvara 16 if you are looking for a cushioning upgrade; it is the light and minimal end of the range, not the soft end. And not three pairs at once from the same slot: the Triumph 24 and the Hurricane 26 answer similar questions, and owning both is a rotation with a duplicate in it.</p>
+        <blockquote><p>Two shoes that do different jobs beat three that do the same one – and the plate, not the price, is what makes the jobs different.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2724M9rw8_aqCkCpvSCuWumI52N0A3kycsy51MTq1ZJLcWSogRYxna_aXwVOJo6WkSN8TnqtVQcnpSKadHjGYbaNY8YJ3u2xCfnqGcEg_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Saucony</a></p>
+        </div>
+        <p>Fill the daily slot first, add a plated shoe only if you train at pace, and treat the GTX as a winter pair rather than an upgrade. Then check the code against the price you are actually being charged, because that is the part of the decision the homepage cannot make for you.</p>
+        <p style="font-size:13px;color:#888;">Saucony 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2724M9rw8_aqCkCpvSCuWumI52N0A3kycsy51MTq1ZJLcWSogRYxna_aXwVOJo6WkSN8TnqtVQcnpSKadHjGYbaNY8YJ3u2xCfnqGcEg_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

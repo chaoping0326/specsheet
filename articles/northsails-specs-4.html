@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails: da dove entrare nel sito, in che ordine | SpecSheet</title>
+    <meta name="description" content="Tre mondi, due blocchi trending e un selettore di paese: come orientarsi nella home di North Sails senza comprare la vetrina sbagliata.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Sportswear</div>
+    <div class="dateline">Published 8 September 2026</div>
+    <span class="chip">Sportswear</span>
+    <h1>North Sails: da dove entrare nel sito, in che ordine</h1>
+        <p>La home di North Sails non è un catalogo, è una vetrina: mette in fila campagne, blocchi di prodotti e due offerte, e lascia a te il compito di capire da dove entrare. Chi arriva da un motore di ricerca clicca il primo prodotto che vede e compra quello; chi si prende due minuti per leggere la struttura compra la cosa giusta. La differenza tra i due non è il budget, è l'ordine di lettura. E l'ordine di lettura, su questo sito, si ricava da tre indizi: la formula SAVE ACROSS ALL OF NORTH, i due blocchi di prodotti trending e la domanda sul paese di spedizione che apre la visita.</p>
+        <h2>Tre mondi dentro una sola formula</h2>
+        <p><strong>Save across all of North</strong> è la frase che spiega l'architettura: un'unica operazione attraversa tre mondi — apparel, sailing gear e One Design Sails. Non è una promozione unica, è un contenitore che ne raccoglie tre, e i tre non si comportano allo stesso modo. L'apparel e il sailing gear sono i due universi del vestire, con lo stesso tetto di sconto; le One Design Sails sono un mondo a parte, con una percentuale fissa e la spedizione gratuita. Quando la home dice che si risparmia su tutto, sta dicendo che i tre mondi sono in promozione, non che la promozione è la stessa.</p>
+        <h2>Perché i trending products sono due</h2>
+        <p>La pagina mostra due blocchi intitolati Trending Products, e questa ripetizione è l'indizio più utile della home. Un sito che vende abbigliamento e attrezzatura deve mostrare due classifiche separate, perché ciò che è popolare in città non è ciò che è popolare sul pontile. Se guardi un solo blocco, ti fai un'idea sbagliata di cosa sia il negozio: o troppo tecnico o troppo modaiolo. Guardali entrambi e la struttura diventa evidente: due pubblici, due linguaggi, un solo marchio. Il blocco che ti interessa è quello che corrisponde alla tua giornata tipo, non quello che ha i colori più belli.</p>
+        <table>
+            <thead><tr><th>Percorso nella pagina</th><th>Cosa mostra</th><th>Quando seguirlo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vetrina della home</td><td>Campagne e due offerte in evidenza</td><td>Per capire cosa è in promozione oggi</td></tr>
+            <tr>
+            <td>Trending Products</td><td>Due classifiche, una per mondo</td><td>Per un punto di partenza senza un capo in mente</td></tr>
+            <tr>
+            <td>Products</td><td>L'elenco completo delle famiglie</td><td>Per non dimenticare una categoria intera</td></tr>
+            <tr>
+            <td>One Design Sails</td><td>Il mondo delle vele, con regole proprie</td><td>Solo se la classe del tuo barca è già decisa</td></tr>
+            <tr>
+            <td>Sailing Gear</td><td>L'attrezzatura tecnica</td><td>Se navighi davvero e ti serve protezione</td></tr>
+            <tr>
+            <td>Apparel</td><td>Il vestire quotidiano</td><td>Se cerchi una cosa da portare in città</td></tr>
+            <tr>
+            <td>Selettore paese</td><td>Destinazione e lingua</td><td>Prima di qualunque confronto di prezzo</td></tr>
+            <tr>
+            <td>Account</td><td>Offerte riservate ai membri</td><td>Prima di concludere, per vedere condizioni nascoste</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3e4a5D11PyiI43DCAf5E8C8DIdlO4JK_afx_bFNFwkBx_bA3NdCF_bNWHKJJVKu5mhFmNMs4tlLIRyw2_bMfcJZwDjQXZO8QVdca3UgaZew_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>La prima scelta non è un prodotto</h2>
+        <p>La visita si apre con una domanda sul paese di spedizione e sulla lingua preferita. Non è burocrazia: da quella scelta dipendono disponibilità, valuta e condizioni di consegna, e una scheda prodotto letta prima di rispondere può mostrarti informazioni che non saranno le tue. Il modo giusto è rispondere subito, poi confrontare. Chi salta questo passaggio finisce per paragonare un prezzo in una valuta con un prezzo in un'altra, e per stupirsi della spedizione al momento del pagamento. È il tipo di errore che non costa nulla evitare e costa molto correggere.</p>
+        <h2>L'account è il terzo livello di prezzo</h2>
+        <p>Il sito dichiara che i membri accedono a promozioni, offerte e eventi riservati, e che per farlo bisogna accedere. È il terzo livello di prezzo, dopo il prezzo di listino e la promozione pubblica: alcune condizioni si vedono solo da dentro. Non aspettarti un ribasso generale, aspettati una riga in più sul carrello e l'accesso alle vendite private. Il test da fare è semplice: apri la stessa scheda prodotto da disconnesso e da connesso, e guarda se cambia qualcosa. Se non cambia, l'account non ti serve per quell'acquisto; se cambia, hai appena trovato il motivo per farlo.</p>
+        <h2>Il codice newsletter dice dove finisce la promozione</h2>
+        <p>Il codice del 10% sulla prossima ordinazione di apparel arriva iscrivendosi alla newsletter, ed è escluso esplicitamente dalle vele e dai prodotti North Actionsports Group. Quella esclusione è un'informazione sulla mappa del negozio: ti dice che il codice è uno strumento dell'abbigliamento e che le vele hanno una logica separata. Non è una limitazione fastidiosa, è un modo per capire dove finisce un mondo e comincia l'altro. Se stai comprando una vela, il codice non entra nel calcolo; se stai comprando una giacca, sì, e va usato nella prima ordinazione utile.</p>
+        <h2>Sei controlli prima del carrello</h2>
+        <ul>
+            <li>Scegli paese e lingua prima di aprire qualunque scheda prodotto.</li>
+            <li>Leggi SAVE ACROSS ALL OF NORTH come tre mondi, non come una promozione sola.</li>
+            <li>Guarda entrambi i blocchi trending: uno è moda, l'altro è attrezzatura.</li>
+            <li>Parti da Products se non hai un capo preciso in mente, per non saltare famiglie intere.</li>
+            <li>Apri la stessa scheda da connesso e da disconnesso prima di concludere.</li>
+            <li>Tieni il codice newsletter per l'apparel, perché vele e Actionsports sono esclusi.</li>
+        </ul>
+        <blockquote><p>Su un sito che vende vele e giacche, la prima decisione non è cosa comprare ma in quale dei due mondi stai entrando.</p></blockquote>
+        <h2>Anche il benvenuto arriva due volte</h2>
+        <p>Non è solo la classifica dei prodotti a comparire in doppio: la pagina ripete anche i blocchi di benvenuto, con Welcome aboard e Welcome to North Sails. Sono sezioni di ingresso, non di vendita, e la loro ripetizione conferma che la home è montata per due pubblici o per due ingressi diversi. Per chi compra, il significato pratico è che la parte alta della pagina non contiene informazioni sul prodotto: serve a posizionare il marchio. Se stai cercando un capo o una vela, quella parte si può saltare senza perdere nulla di utile.</p>
+        <h2>La sequenza che evita il ripensamento</h2>
+        <p>Paese, poi mondo, poi famiglia, poi prodotto, poi account, poi codice. In questo ordine ogni passaggio restringe il campo invece di allargarlo, e la home smette di essere una vetrina confusa per diventare una mappa. Se il risultato non convince, torna al secondo passaggio e cambia mondo: nella maggior parte dei casi il problema non è il prodotto che hai scelto, ma il mondo da cui sei partito. È l'unico modo per non comprare l'abbigliamento quando ti serviva l'attrezzatura, o il contrario.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3e4a5D11PyiI43DCAf5E8C8DIdlO4JK_afx_bFNFwkBx_bA3NdCF_bNWHKJJVKu5mhFmNMs4tlLIRyw2_bMfcJZwDjQXZO8QVdca3UgaZew_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Vai allo shop</a></p>
+        </div>
+        <p>Sconti, esclusioni e condizioni di consegna sono quelli indicati dalla pagina al momento dell'ordine; verificali nel carrello dopo aver scelto il paese di spedizione.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3e4a5D11PyiI43DCAf5E8C8DIdlO4JK_afx_bFNFwkBx_bA3NdCF_bNWHKJJVKu5mhFmNMs4tlLIRyw2_bMfcJZwDjQXZO8QVdca3UgaZew_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

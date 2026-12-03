@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Body Shop: building a $75 holiday basket | SpecSheet</title>
+    <meta name="description" content="Free shipping starts at $75, collections cost $40 or $65, limited editions run from $6 to $23: how to reach the threshold without a filler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Beauty</div>
+    <div class="dateline">Published 5 August 2026</div>
+    <span class="chip">Beauty</span>
+    <h1>The Body Shop: building a $75 holiday basket</h1>
+        <p>Before you have chosen anything, the cart on The Body Shop already knows the number that matters: how far you are from free shipping. The bar sits at $75, it moves with every item added, and it quietly sets the shape of a holiday order. A $65 collection is $10 short. Two $40 collections overshoot by $5. The limited-edition pieces at $6, $12, $20 and $23 exist precisely to close that gap, which makes them either the most useful items on the site or the most unnecessary, depending on whether you wanted them in the first place.</p>
+        <h2>The $75 line is the real price list</h2>
+        <p>Free shipping applies to orders of $75 and above, and the page tracks the distance in real time. That single rule is worth more attention than any individual product, because it decides whether a $65 gift costs $65 or $65 plus postage. The arithmetic of closing the gap is simple, and it has one honest answer and one dishonest one. The honest answer is a small limited-edition item you would have bought anyway. The dishonest answer is a filler chosen only because it is cheap, which turns a $75 order into a $75 order containing something nobody wanted.</p>
+        <h2>Collections before singles</h2>
+        <table>
+            <thead><tr><th>Collection</th><th>Price</th><th>Who it is for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shea Collection</td><td>$65</td><td>the safest gift in the range, classic body care</td></tr>
+            <tr>
+            <td>Mango Collection</td><td>$65</td><td>fruity, summery, an easy choice for a teenager</td></tr>
+            <tr>
+            <td>Dewberry Essentials</td><td>$40</td><td>a returning scent, nostalgic for long-time customers</td></tr>
+            <tr>
+            <td>Strawberry Essentials</td><td>$40</td><td>fruity and light, a low-risk gift</td></tr>
+            <tr>
+            <td>Almond Milk Essentials</td><td>$40</td><td>soft, nutty, the calmest of the three essentials</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c4d4oHmD9riUIsbYR_bKX7WTVwOhTLeV6Zrza8VJGlaAOVP8LxtmqLBBxvs6AbuMhWifwMDNl_aATL5gHu9elq70H4BDRIBtv_a_aUc3PQ_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thebodyshop</a>.</p>
+        <h2>The limited editions, priced</h2>
+        <p>The holiday range splits into three stories. Frosted Cranberry & Mint Leaves runs from a $6 shower gel through a $12 hand cream and a $20 cleansing butter up to a $23 fragrance mist, which makes it the easiest range to build a small gift from. Baked Gingerbread & Brown Sugar offers a $6 shower cream and a $32 body butter, and Whipped Matcha & White Chocolate mirrors that with a $6 shower cream and a $32 body butter. The body butters are the anchor purchases: they are the item people come back for, and at $32 they are also the item that gets a basket closest to the free-shipping line without any filler at all.</p>
+        <h2>Three baskets that reach $75 honestly</h2>
+        <p>The first is a collection plus a small piece: the Shea Collection at $65 and a $12 hand cream comes to $77, with the hand cream being the thing most people actually add. The second is a pair of essentials: two $40 collections come to $80, which is the best value if two people are being gifted. The third is built from the limited editions alone: a $32 body butter, a $23 fragrance mist and a $20 cleansing butter come to exactly $75, and every item is something the recipient will use. The combination to avoid is a $65 collection plus a $6 shower gel: it reaches $71, misses the threshold, and adds a product chosen only for its price.</p>
+        <h2>What cannot come back</h2>
+        <p>Returns run for 30 days, which is generous for a holiday purchase made in November. The exception is flagged on the page: some items are marked as not eligible for returns. Those are usually the pieces sold as gifts or in limited quantities, and they are exactly the pieces most likely to be bought in a hurry in December. The practical rule is to check the return line on the product page before adding it to a basket that is being built for a specific person, not after the parcel arrives.</p>
+        <h2>Ranges that ignore the season</h2>
+        <p>Three ranges on the site do not depend on the holiday calendar at all: Shea, White Musk and Ginger. They are the ones to buy when the gift is for someone whose taste you do not know, because none of them is a seasonal statement. Lippy Lip Balm belongs in the same category - small, useful, and impossible to get wrong. The seasonal ranges are more fun and more memorable, but they are also the ones that date, which matters if the gift is bought early and opened late.</p>
+        <p>There is one more reason to lean on the permanent ranges: they can be bought in January. A holiday basket assembled in December and a birthday present bought in February are the same problem, and only the year-round ranges solve both. The seasonal pieces at $6 and $12 are the exception, because at that price they work as an extra rather than as the present itself - which is exactly the role a filler should have, and the reason the cheap items are the ones that sell out first.</p>
+        <h2>Five checks before checkout</h2>
+        <ul>
+            <li>Add the basket up against $75 before choosing a filler, not after.</li>
+            <li>Prefer a $32 body butter over two small items when the budget is close to the threshold.</li>
+            <li>Check the return line on limited-edition pieces before buying them as gifts.</li>
+            <li>Choose Shea, White Musk or Ginger when the recipient's taste is unknown.</li>
+            <li>Keep the collection for the person who will use every piece, and the singles for everyone else.</li>
+        </ul>
+        <blockquote><p>Free shipping is a discount only when the item that unlocks it was going to be bought anyway.</p></blockquote>
+        <h2>The short answer</h2>
+        <p>For one gift, the Shea Collection at $65 plus a $12 hand cream reaches $77 and covers both the main present and a small extra. For two gifts, two $40 essentials at $80 are the cleanest way over the line. For a single person whose taste is unknown, a $32 body butter plus a $23 fragrance mist lands at $55 and pays shipping, which is still cheaper than a collection plus a filler that will not be used. And whatever the basket, the return window is 30 days except on the pieces the page marks as final.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c4d4oHmD9riUIsbYR_bKX7WTVwOhTLeV6Zrza8VJGlaAOVP8LxtmqLBBxvs6AbuMhWifwMDNl_aATL5gHu9elq70H4BDRIBtv_a_aUc3PQ_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop The Body Shop</a></p>
+        </div>
+        <p>Prices, the $75 free-shipping threshold and the return conditions are as shown on the site; seasonal ranges and stock change, so the amounts displayed at checkout are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Thebodyshop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c4d4oHmD9riUIsbYR_bKX7WTVwOhTLeV6Zrza8VJGlaAOVP8LxtmqLBBxvs6AbuMhWifwMDNl_aATL5gHu9elq70H4BDRIBtv_a_aUc3PQ_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpecSheet | Honest Tech Reviews That Help You Choose</title>
+    <meta name="description" content="Independent, friendly reviews of monitors, storage, keyboards, audio and everyday tech. Bought at retail, tested properly, scored honestly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; font-weight:700; line-height:1.12; letter-spacing:-0.02em; }
+        a { color:inherit; text-decoration:none; }
+        .container { max-width:1200px; margin:0 auto; padding:0 28px; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; letter-spacing:0.02em; color:var(--orange); }
+
+        header { background:rgba(255,255,255,.85); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:76px; }
+        .logo { font-family:'Sora',sans-serif; font-weight:800; font-size:21px; letter-spacing:-0.03em; display:flex; align-items:center; gap:10px; }
+        .logo .mark { width:30px; height:30px; border-radius:9px; background:var(--orange); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 14px rgba(255,90,31,.35); }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a { font-size:15px; font-weight:600; color:var(--muted); margin-left:8px; padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        .nav-cta { background:var(--ink); color:#fff; font-weight:700; font-size:14.5px; padding:11px 22px; border-radius:999px; margin-left:12px; transition:var(--t); }
+        .nav-cta:hover { background:var(--orange); }
+
+        /* Hero */
+        .hero { padding:72px 0 64px; position:relative; overflow:hidden; }
+        .hero::after { content:""; position:absolute; top:-160px; right:-160px; width:520px; height:520px; border-radius:50%; background:radial-gradient(circle, rgba(27,156,252,.16), transparent 70%); }
+        .hero-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:56px; align-items:center; position:relative; z-index:1; }
+        .hero h1 { font-size:58px; font-weight:800; margin:18px 0 20px; }
+        .hero h1 em { font-style:normal; color:var(--orange); }
+        .hero p { font-size:19px; color:var(--muted); max-width:560px; margin-bottom:30px; }
+        .btns { display:flex; gap:14px; flex-wrap:wrap; }
+        .btn { font-family:'Manrope',sans-serif; font-weight:700; font-size:16px; padding:15px 30px; border-radius:999px; transition:var(--t); display:inline-block; }
+        .btn.primary { background:var(--orange); color:#fff; box-shadow:0 14px 30px rgba(255,90,31,.32); }
+        .btn.primary:hover { transform:translateY(-3px); }
+        .btn.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+        .btn.ghost:hover { border-color:var(--sky); color:var(--sky); }
+        .trust { display:flex; gap:22px; flex-wrap:wrap; margin-top:30px; }
+        .trust span { font-size:14px; font-weight:600; color:var(--muted); display:flex; align-items:center; gap:8px; }
+        .trust i { width:8px; height:8px; border-radius:50%; background:var(--mint); display:inline-block; }
+
+        /* Hero card */
+        .mock { background:var(--card); border:1px solid var(--line); border-radius:24px; box-shadow:var(--shadow-lg); padding:26px; }
+        .mock-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+        .mock-tag { font-size:12.5px; font-weight:700; color:var(--sky); background:var(--sky-soft); padding:6px 14px; border-radius:999px; }
+        .ring { width:74px; height:74px; border-radius:50%; background:conic-gradient(var(--orange) 0 91%, #EEF1F5 91% 100%); display:flex; align-items:center; justify-content:center; }
+        .ring b { width:56px; height:56px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; font-family:'Sora',sans-serif; font-size:19px; font-weight:800; }
+        .mock h3 { font-size:20px; margin-bottom:8px; }
+        .stars { color:var(--amber); font-size:16px; letter-spacing:2px; margin-bottom:16px; }
+        .mock-row { display:flex; justify-content:space-between; font-size:14px; color:var(--muted); padding:10px 0; border-top:1px solid var(--line); }
+        .mock-row b { color:var(--ink); font-weight:700; }
+
+        /* Sections */
+        section { padding:66px 0; }
+        .sec-head { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:38px; }
+        .sec-head h2 { font-size:36px; }
+        .sec-head .eyebrow { display:block; margin-bottom:10px; }
+        .sec-head .link { font-weight:700; font-size:15px; color:var(--orange); }
+
+        /* Categories */
+        .cats { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+        .cat { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px 24px; transition:var(--t); }
+        .cat:hover { transform:translateY(-5px); box-shadow:var(--shadow); border-color:transparent; }
+        .cat .bar { width:44px; height:6px; border-radius:999px; margin-bottom:20px; }
+        .cat h3 { font-size:19px; margin-bottom:8px; }
+        .cat p { font-size:14.5px; color:var(--muted); }
+        .cat .count { margin-top:16px; font-size:13px; font-weight:700; color:var(--muted); }
+
+        /* Review cards */
+        .posts { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+        .post { background:var(--card); border:1px solid var(--line); border-radius:22px; overflow:hidden; transition:var(--t); display:flex; flex-direction:column; }
+        .post:hover { transform:translateY(-5px); box-shadow:var(--shadow-lg); border-color:transparent; }
+        .post .band { height:8px; }
+        .post .inner { padding:28px 26px; display:flex; flex-direction:column; flex:1; }
+        .post .meta { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
+        .post .chip { font-size:12.5px; font-weight:700; padding:6px 14px; border-radius:999px; }
+        .post .score { font-family:'Sora',sans-serif; font-weight:800; font-size:22px; color:var(--orange); }
+        .post .score small { font-size:13px; color:var(--muted); font-weight:600; }
+        .post h3 { font-size:23px; margin-bottom:10px; line-height:1.25; }
+        .post h3 a:hover { color:var(--orange); }
+        .post p { font-size:15px; color:var(--muted); margin-bottom:20px; }
+        .post .go { margin-top:auto; font-weight:700; font-size:14.5px; color:var(--sky); }
+        .post .go:hover { color:var(--orange); }
+
+        /* How we test */
+        .how { background:var(--ink); color:#fff; border-radius:28px; padding:58px 54px; }
+        .how .eyebrow { color:var(--amber); }
+        .how h2 { color:#fff; font-size:34px; margin:14px 0 16px; max-width:760px; }
+        .how p { color:#B7BEC9; max-width:640px; font-size:16.5px; }
+        .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:38px; }
+        .step { border-top:2px solid rgba(255,255,255,.15); padding-top:20px; }
+        .step .no { font-family:'Sora',sans-serif; font-weight:800; font-size:15px; color:var(--orange); }
+        .step b { display:block; font-family:'Sora',sans-serif; font-size:18px; margin:10px 0 8px; }
+        .step span { color:#B7BEC9; font-size:14.5px; }
+
+        /* Stats */
+        .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+        .stat { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px 26px; }
+        .stat .k { font-family:'Sora',sans-serif; font-weight:800; font-size:38px; color:var(--orange); }
+        .stat .l { color:var(--muted); font-size:14.5px; margin-top:6px; }
+
+        /* Subscribe */
+        .sub { background:linear-gradient(135deg, var(--orange), #FF8A4C); border-radius:28px; padding:52px 54px; display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; box-shadow:0 24px 60px rgba(255,90,31,.28); }
+        .sub h2 { color:#fff; font-size:32px; margin-bottom:12px; }
+        .sub p { color:rgba(255,255,255,.9); }
+        .sub-form { display:flex; background:#fff; border-radius:999px; padding:6px; }
+        .sub-form input { flex:1; border:none; background:transparent; padding:14px 20px; font-family:'Manrope',sans-serif; font-size:15px; outline:none; }
+        .sub-form button { border:none; background:var(--ink); color:#fff; font-family:'Manrope',sans-serif; font-weight:700; font-size:15px; padding:0 28px; border-radius:999px; cursor:pointer; transition:var(--t); }
+        .sub-form button:hover { background:var(--sky); }
+
+        footer { background:#fff; border-top:1px solid var(--line); padding:60px 0 32px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:38px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a { display:block; color:var(--muted); font-size:14.5px; margin-bottom:10px; transition:var(--t); }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright { border-top:1px solid var(--line); padding-top:24px; color:var(--muted); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+
+        @media(max-width:992px) {
+            .hero-grid { grid-template-columns:1fr; gap:40px; }
+            .hero h1 { font-size:44px; }
+            .cats { grid-template-columns:1fr 1fr; }
+            .posts { grid-template-columns:1fr; }
+            .steps { grid-template-columns:1fr; }
+            .stats { grid-template-columns:1fr 1fr; }
+            .sub { grid-template-columns:1fr; padding:40px; }
+            .how { padding:44px 32px; }
+            .foot-grid { grid-template-columns:1fr 1fr; }
+            .nav-links { display:none; }
+        }
+        @media(max-width:560px) {
+            .container { padding:0 20px; }
+            .hero h1 { font-size:34px; }
+            .cats, .stats, .foot-grid { grid-template-columns:1fr; }
+            .sub-form { flex-direction:column; border-radius:20px; }
+            .sub-form button { padding:14px 0; }
+            .sec-head { flex-direction:column; align-items:flex-start; gap:10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="#" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#reads">Reviews</a>
+            <a href="#about">How We Test</a>
+            <a href="#privacy">About</a>
+            <a href="#sub" class="nav-cta">Newsletter</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container hero-grid">
+        <div>
+            <span class="eyebrow">Independent tech reviews &middot; Since 2015</span>
+            <h1>Tech reviews that <em>actually help you choose.</em></h1>
+            <p>Monitors, storage, keyboards, audio and the everyday gadgets worth your money. We buy them, live with them, and score them honestly &mdash; no sponsors, no hype.</p>
+            <div class="btns">
+                <a href="#reads" class="btn primary">Read the reviews</a>
+                <a href="#about" class="btn ghost">How we test</a>
+            </div>
+            <div class="trust">
+                <span><i></i>Bought at retail</span>
+                <span><i></i>Tested for weeks</span>
+                <span><i></i>No paid rankings</span>
+            </div>
+        </div>
+        <div class="mock">
+            <div class="mock-top">
+                <span class="mock-tag">Monitors</span>
+                <div class="ring"><b>9.1</b></div>
+            </div>
+            <h3>Budget 1440p Monitor</h3>
+            <div class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
+            <div class="mock-row"><span>Colour coverage</span><b>99% sRGB</b></div>
+            <div class="mock-row"><span>Response time</span><b>4.1 ms</b></div>
+            <div class="mock-row"><span>Verdict</span><b>Best value</b></div>
+        </div>
+    </div>
+</section>
+
+<section style="padding-top:0;">
+    <div class="container">
+        <div class="sec-head">
+            <div>
+                <span class="eyebrow">Browse by category</span>
+                <h2>What we cover</h2>
+            </div>
+            <a href="#reads" class="link">See all reviews</a>
+        </div>
+        <div class="cats">
+            <div class="cat">
+                <div class="bar" style="background:var(--orange)"></div>
+                <h3>Displays</h3>
+                <p>Monitors measured for colour, response and brightness.</p>
+                <div class="count">48 panels tested</div>
+            </div>
+            <div class="cat">
+                <div class="bar" style="background:var(--sky)"></div>
+                <h3>Storage</h3>
+                <p>SSDs and drives judged on the speeds you actually feel.</p>
+                <div class="count">36 drives tested</div>
+            </div>
+            <div class="cat">
+                <div class="bar" style="background:var(--amber)"></div>
+                <h3>Keyboards</h3>
+                <p>Typing feel, build quality and long-term durability.</p>
+                <div class="count">62 boards tested</div>
+            </div>
+            <div class="cat">
+                <div class="bar" style="background:var(--mint)"></div>
+                <h3>Audio</h3>
+                <p>Headphones for noise cancelling, sound and comfort.</p>
+                <div class="count">40 pairs tested</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="reads" style="padding-top:0;">
+    <div class="container">
+        <div class="sec-head">
+            <div>
+                <span class="eyebrow">Fresh this week</span>
+                <h2>Latest reviews</h2>
+            </div>
+            <a href="#sub" class="link">Get them by email</a>
+        </div>
+        <div class="posts">
+            <article class="post">
+                <div class="band" style="background:var(--amber)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:#FFF4E0; color:#B8790A">Sneakers</span>
+                        <span class="score">8.5<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/clot-superstar-spec-breakdown.html">CLOT Superstar: The Four-Version Spec Breakdown</a></h3>
+                    <p>Tan, Orange (FW26), BAPE&reg; White and Patchwork Multi, plus Gazelle and Qi Flow &mdash; compared on colourway, collaborator and how much noise you want.</p>
+                    <a href="articles/clot-superstar-spec-breakdown.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/keeper-security-compliance-specs.html">Keeper Security: The Compliance Spec Sheet, Read Line by Line</a></h3>
+                    <p>FedRAMP High, SOC 2, ISO 27001, zero trust and KeeperAI, translated into what each line means in a procurement review.</p>
+                    <a href="articles/keeper-security-compliance-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article><article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/katieloxton-specs.html">Katie Loxton Bags and Avora Cases: What to Buy in 2026</a></h3>
+                    <p>Katie Loxton's Avora hard-shell suitcases, Madison bags and gift pieces at real prices, plus the £40 delivery line that changes the order.</p>
+                    <a href="articles/katieloxton-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/citadium-specs.html">Citadium : composer une tenue d'hiver streetwear par budget</a></h3>
+                    <p>Doudoune à 530 € ou 200 €, sneakers à 180 €, bonnet à 50 € : comment répartir un budget streetwear chez Citadium et quelles pièces acheter en promo.</p>
+                    <a href="articles/citadium-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lg-specs-4.html">LG 台灣線上商店選購指南：先換廚房還是先換電視？五大分類的換機順序與配送退換重點</a></h3>
+                    <p>換家電不要先買電視。LG 台灣線上商店把家電分成廚房、洗衣、電視與音響、筆電螢幕、吸塵與空調五大類，先量好放置空間、搬運動線與電梯尺寸，再依免費配送與 14 天退換條件排出換機順序，適合正準備整戶換機、又不想買錯順序的家庭參考。下單前請再確認最新活動與條件。</p>
+                    <a href="articles/lg-specs-4.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/buybigjoe-specs.html">Big Joe Bean Bags: Measure the Floor Before the Cover</a></h3>
+                    <p>A Big Joe is bought by footprint: 5, 7 or 8 feet decides the room, the cover decides the room it suits. Sizes, covers and prices in one order.</p>
+                    <a href="articles/buybigjoe-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/fresh-specs.html">Fresh Gift Sets: Buying by Rating Count and Shipping Deadline</a></h3>
+                    <p>How to choose fresh holiday gift sets: reading rating counts as evidence, matching sets to recipients, when jumbo sizes make sense, December shipping </p>
+                    <a href="articles/fresh-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/helmutlang-specs.html">Helmut Lang: Buy the Wardrobe, Not the Lookbook</a></h3>
+                    <p>Helmut Lang runs two doors at once: the Resort 2026 story and a permanent Wardrobe and denim system. The second door is where a first purchase belongs</p>
+                    <a href="articles/helmutlang-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/nuby-specs.html">Nuby UK: Building a Feeding Routine Without Overbuying</a></h3>
+                    <p>Which Nuby UK feeding pieces earn their place, how the RapidCool system fits together, and where the bundles and play sets are worth the money.</p>
+                    <a href="articles/nuby-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/privatesportshop-specs.html">Private Sport Shop: taglia e lotto, come comprare bene</a></h3>
+                    <p>Come leggere un outlet sportivo a rotazione: scegliere la taglia prima che il lotto finisca, capire «termina a breve» e cosa conviene prendere subito.</p>
+                    <a href="articles/privatesportshop-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/nz-specs.html">L'Occitane New Zealand: Care Steps, Refills and Gift Sets</a></h3>
+                    <p>Shop nz.loccitane.com by care step: cleansing, body, face, hands and fragrance, where eco-refills cut the long-run cost, and which gift sets earn thei</p>
+                    <a href="articles/nz-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/mova-specs.html">MOVA Black Friday: Saugroboter, Mäher und Zubehör</a></h3>
+                    <p>Bis zu 700 € Rabatt bei MOVA: welcher Saugroboter zu welchem Boden passt, wann sich ein Mähroboter lohnt und wie der Zubehör-Deal für 1 € zu rechnen i</p>
+                    <a href="articles/mova-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/olaplex-specs.html">OLAPLEX UK: Pick the Steps by How Damaged Your Hair Is</a></h3>
+                    <p>Five numbered steps, not one routine. A level-by-level guide: which bottles dry hair needs, which heat-damaged hair does, and when a litre pays off.</p>
+                    <a href="articles/olaplex-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/drivalia-specs.html">Drivalia: What All-Inclusive Car Hire Should Cover</a></h3>
+                    <p>How to book Drivalia car hire without surprises: what to verify in an all-inclusive rate, where the 15% and 20% codes apply, and what to check before </p>
+                    <a href="articles/drivalia-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/aromatherapyassociates-specs.html">Aromatherapy Associates: Building a Ritual, Not a Basket</a></h3>
+                    <p>A guide to shopping Aromatherapy Associates: which bath and shower oils justify the price, how the atomiser works, and how the $150 gift threshold wor</p>
+                    <a href="articles/aromatherapyassociates-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/santosstore-specs.html">Camisa personalizada: nome, número, prazo e troca</a></h3>
+                    <p>Nome e número mudam o pedido, o prazo e a política de troca. O que conferir na ficha, como ler licenciamento e por que o tamanho vem antes.</p>
+                    <a href="articles/santosstore-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/bbcicecream-specs.html">BBC ICECREAM US: Sizing the Pokémon Drop, Piece by Piece</a></h3>
+                    <p>A $70 tee and a $190 hoodie in one drop are cut for different bodies. How to read the cut, the collab and the $200 shipping line before you size anyth</p>
+                    <a href="articles/bbcicecream-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/525america-specs.html">525 America: Layer the Winter Knits in the Right Order</a></h3>
+                    <p>A buying order for 525 America knitwear: which pullover, cardigan and cashmere piece to start with, how the Fair Isle pieces differ, and what to skip.</p>
+                    <a href="articles/525america-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/abchome-specs.html">ABC Carpet &amp; Home: Build a Room Around the Sale Tiers</a></h3>
+                    <p>A practical route through ABC Carpet &amp; Home: how the Buy More, Save More tiers work, which categories to start with, and what to add to reach the next</p>
+                    <a href="articles/abchome-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/airasia-specs.html">AirAsia MOVE: Cara Menempah Penerbangan, Hotel dan SNAP</a></h3>
+                    <p>Panduan praktikal menempah di AirAsia MOVE: medan carian yang mudah terlepas pandang, had bagasi kabin 7kg, pindaan tarikh, ZONEUP dan tambahan yang b</p>
+                    <a href="articles/airasia-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-5.html">Alexander Wang Australia: Reading the Range by Hemline, Not Category</a></h3>
+                    <p>Choose the Location selector, then read the range by hemline: cropped tailoring, drape pieces and single-piece dresses, at the prices the page lists.</p>
+                    <a href="articles/alexanderwang-specs-5.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-6.html">Alexander Wang: erst die Preisstufe lesen, dann das Teil</a></h3>
+                    <p>Wie man die Alexander-Wang-Kollektion über Preisgruppen liest: Crystal Beltloop als Set, Denim als Einstieg und drei Anker, die alles tragen.</p>
+                    <a href="articles/alexanderwang-specs-6.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-7.html">Alexander Wang : acheter la pièce qui en remplace deux</a></h3>
+                    <p>Blazer court, robe-blazer, jean à boucles cristal : comment trier le catalogue Alexander Wang selon ce que chaque pièce remplace, et dans quel ordre a</p>
+                    <a href="articles/alexanderwang-specs-7.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-8.html">Alexander Wang: Read the Shape Families Before the Product Names</a></h3>
+                    <p>One belt loop, three shape families. Which tailoring pieces to buy as a pair, why the cami unlocks the drape, and how to check a cropped hem before yo</p>
+                    <a href="articles/alexanderwang-specs-8.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/aqara-specs.html">Aqara: Buy the Hub Before the Lock, Then Add One Camera</a></h3>
+                    <p>Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for late</p>
+                    <a href="articles/aqara-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/benbridge-specs.html">Ben Bridge: How to Use a Jeweler's Appointment Properly</a></h3>
+                    <p>A jeweler that has called itself your personal jeweler since 1912 is selling a conversation, not a catalogue. What to decide before you go, and what t</p>
+                    <a href="articles/benbridge-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/bluettipower-specs.html">BLUETTI US: Base Unit First, Expansion Battery Second</a></h3>
+                    <p>The US store sells three stations, not fourteen products. How to read the Apex and Elite tiers by watts and watt-hours, and when the TT-30 and 50A kit</p>
+                    <a href="articles/bluettipower-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/brownsfashion-specs.html">Browns: Order From Abroad Without Guessing</a></h3>
+                    <p>Worldwide delivery, but taxes and shipping are calculated at checkout. Read the bag total, order once, and use the free returns page before you commit</p>
+                    <a href="articles/brownsfashion-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/cravot-specs.html">Cravot hitch racks: choose by bike count, not price</a></h3>
+                    <p>Cravot lists four hitch racks from $249 to $479 plus a repair stand. How to choose between the CyberRack E1, the folding MagRack X2 MAX and the discou</p>
+                    <a href="articles/cravot-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/dyucycle-specs.html">DYU e-bikes: folding, mini or all-terrain?</a></h3>
+                    <p>DYU lists seven e-bikes from €250 to €899. How to choose between a 14-inch folder, a 20-inch folder and the all-terrain M20, and what the page leaves </p>
+                    <a href="articles/dyucycle-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/dyucycle-specs-2.html">DYU UK Black Friday: what the crossed-out prices mean</a></h3>
+                    <p>Three DYU UK models carry a higher reference price: £359 against £549, £499 against £799, £799 against £1,399. Which savings are real, where to look t</p>
+                    <a href="articles/dyucycle-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/dyucycle-specs-3.html">DYU USA: a BMX, a wagon and three folders</a></h3>
+                    <p>The DYU US range includes an electric wagon with a 772 lb load rating. What each shape is for, what the specs say, and how 24-month 0% APR changes it.</p>
+                    <a href="articles/dyucycle-specs-3.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/endnote-specs-2.html">EndNote has no price on its front page. Start here instead</a></h3>
+                    <p>EndNote routes individuals, universities and government teams through three different doors, and the home page shows no price. How to pick the right o</p>
+                    <a href="articles/endnote-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/endurance-store-specs.html">Route ou trail : composer son quiver chez Endurance Store</a></h3>
+                    <p>Chaussures de route et de trail, de 150 € à 250 € : comment lire le catalogue d'Endurance Store, quels modèles pour quel usage et où placer son budget</p>
+                    <a href="articles/endurance-store-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/fytoo-specs.html">Fytoo: Build a Two-Pair Rotation Instead of One Pair</a></h3>
+                    <p>Why a second pair costs less than it looks, how the free-shipping threshold changes the basket, and what the 30-day window really covers.</p>
+                    <a href="articles/fytoo-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/g-star-specs.html">G-Star Raw Denim: Sizing Your First Pair Without Regret</a></h3>
+                    <p>What raw denim does in the first month, how the five fits differ, and which pair to buy first if you have never worn unwashed jeans.</p>
+                    <a href="articles/g-star-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/gusto-specs.html">Gusto: When Payroll Deserves to Leave the Spreadsheet</a></h3>
+                    <p>The signals that a homemade payroll has stopped working, the files to assemble before switching, and how to compare tiers without being sold the top o</p>
+                    <a href="articles/gusto-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/cn-specs.html">ITESHOP: how to shop a multi-brand store without guessing</a></h3>
+                    <p>A checklist for a store you have not ordered from: read the sizing chart, the return window and the stock status on the site itself before you commit.</p>
+                    <a href="articles/cn-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/jinchanhome-specs.html">Curtains by Room: What to Buy First at Jinchan Home</a></h3>
+                    <p>Floral linen-blend pairs sit in a narrow $67–$76 band here, so the decision is not price. A room-by-room order for curtains, valances, shower curtains</p>
+                    <a href="articles/jinchanhome-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/kettler-specs.html">Kettler Garden Sets: Buy the Cover With the Sofa</a></h3>
+                    <p>A £1,799 lounge set and a £40 cover belong in the same order. How to size a Kettler dining or corner set, and why the model-specific cover decides the</p>
+                    <a href="articles/kettler-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/klook-specs.html">Klook 欧洲站：多国行程的先后顺序，比票价更影响体验</a></h3>
+                    <p>多国欧洲行程怎么排：火车还是飞机、跨境票怎么用、货币与语言设置、住宿与门票的绑定，以及哪些票该早订、哪些可以落地之后再买。</p>
+                    <a href="articles/klook-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/klook-specs-2.html">Klook Hong Kong: Booking a Compact City Without Collisions</a></h3>
+                    <p>In a city where everything is twenty minutes apart, the risk is not distance but overlap. How to sequence Hong Kong tickets, passes and timed entries </p>
+                    <a href="articles/klook-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lg-specs.html">LG 家电换新指南：厨房、洗衣、影音、电脑、清洁与空调五条线，先换哪一件最划算？</a></h3>
+                    <p>LG 官网把品类分成厨房、洗衣、影音、电脑与清洁空调五条线。这份指南按使用频率排出换新顺序，说明空净套装与指定滤网各 10% 折扣该怎么算，免费配送、14 天退货和专家咨询在什么情况下才值得用，以及大促期间哪些促销应该直接跳过，看完再下单。</p>
+                    <a href="articles/lg-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lg-specs-2.html">LG Singapore: Shopping the Deals Page Room by Room</a></h3>
+                    <p>LG Singapore groups its deals by room rather than by product, so the order you shop the six sections in decides what the final basket costs.</p>
+                    <a href="articles/lg-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lg-specs-3.html">LG ไทย: จัดงบก้อนเดียวให้ครบทั้งบ้านอย่างมีลำดับ</a></h3>
+                    <p>มีงบก้อนเดียวแต่ต้องซื้อหลายอย่าง วิธีที่ได้ผลคือแบ่งงบเป็นสามก้อนตามห้อง แล้วใช้คำแนะนำฟรีของ LG กับเงื่อนไขส่งฟรีช่วยตัดสินใจ</p>
+                    <a href="articles/lg-specs-3.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/miofive-specs.html">Miofive dash cams: buy the install, not the camera</a></h3>
+                    <p>Three S1 dash cams with the camera prices held back and every accessory priced: which Miofive extras change how the footage turns out.</p>
+                    <a href="articles/miofive-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/misfitsmarket-specs.html">Misfits Market: building a first grocery box that lasts</a></h3>
+                    <p>Commitment-free organic grocery delivery sounds simple until the first order rots. How to split produce, pasta and small-maker finds across a week.</p>
+                    <a href="articles/misfitsmarket-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/mpb-specs.html">MPB: buy, sell or trade is three different decisions</a></h3>
+                    <p>The page offers three routes into the same catalogue: buy a listed item, sell your own, or trade it against a purchase. Choosing the right one is the </p>
+                    <a href="articles/mpb-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/normakamali-specs.html">Norma Kamali: two gowns, one name, a $160 gap</a></h3>
+                    <p>The Diana Gown is listed at $140 and the strapless version at $300. How to read the price ladder of the label before you buy a single piece.</p>
+                    <a href="articles/normakamali-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/northsails-specs-2.html">North Sails : le panier se calcule en deux moitiés</a></h3>
+                    <p>Jusqu'à 30 % sur l'apparel, 10 % fermes sur les One Design Sails : pourquoi ces deux chiffres ne se calculent pas dans le même panier.</p>
+                    <a href="articles/northsails-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/northsails-specs-3.html">North Sails: cuándo comprar velas y cuándo ropa</a></h3>
+                    <p>Las velas One Design tienen un 10% fijo y envío gratis; la ropa, hasta un 30%. Por qué son dos compras distintas y en qué orden hacerlas.</p>
+                    <a href="articles/northsails-specs-3.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/northsails-specs-4.html">North Sails: da dove entrare nel sito, in che ordine</a></h3>
+                    <p>Tre mondi, due blocchi trending e un selettore di paese: come orientarsi nella home di North Sails senza comprare la vetrina sbagliata.</p>
+                    <a href="articles/northsails-specs-4.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/northsails-specs-5.html">North Sails UK: what to buy first for a sailing winter</a></h3>
+                    <p>Apparel, sailing gear and One Design sails sit in one sale but behave differently. A buying order for a UK winter, from outer layer to sail.</p>
+                    <a href="articles/northsails-specs-5.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/global-specs.html">Olive Young グローバル版の買い方：通貨・配送先・セット・クーポンの順番</a></h3>
+                    <p>global.oliveyoung.comで失敗しないための実践ガイド。配送先と通貨の設定を先に決め、セットと単品を選び分け、4日間フラッシュセールとアプリ配布の15ドルOFFクーポンをどう使い分けるかを、実際の商品と価格を例に整理します。</p>
+                    <a href="articles/global-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs.html">Philips Österreich: Welches Gerät zuerst, und was der Preis verschweigt</a></h3>
+                    <p>Zahnbürste, Rasierer, Lumea oder Milchpumpe: wie Sie bei Philips.at nach Nutzungshäufigkeit kaufen, Versandkosten sparen und die Rückgabe nutzen.</p>
+                    <a href="articles/philips-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-2.html">Philips.at: Bad, Schlafzimmer, Küche – in welcher Reihenfolge kaufen</a></h3>
+                    <p>Zahnbürste, Lumea und Haushaltsgeräte bei Philips Österreich: welche Reihenfolge sich rechnet, was 45 Tage Rückgabe und 40 Euro Versandgrenze bedeuten</p>
+                    <a href="articles/philips-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-3.html">Philips.ch: 60 Tage Rückgabe als eigentliches Kaufargument</a></h3>
+                    <p>Philips Schweiz ohne Preise auf der Startseite, aber mit 60 Tagen Rückgabe und Versand ab 40 CHF: warum das Rückgabefenster die Auswahl entscheidet.</p>
+                    <a href="articles/philips-specs-3.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-4.html">Philips.de: zwei Jahre Garantie und was danach wirklich kostet</a></h3>
+                    <p>Philips Deutschland mit 2 Jahren Garantie, 45 Tagen Rückgabe und Versand ab 40 Euro: welche Folgekosten bei Zahnbürste, Lumea und Milchpumpe zählen.</p>
+                    <a href="articles/philips-specs-4.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-5.html">Philips España: la afeitadora primero y el 40 % después</a></h3>
+                    <p>Cómo comprar en philips.es sin dejarse llevar por el descuento: la afeitadora i9000 con SkinIQ Pro, el DiamondClean y lo que la página no dice.</p>
+                    <a href="articles/philips-specs-5.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-6.html">Prima la lista: come non spendere troppo su philips.it</a></h3>
+                    <p>Una lista scritta prima del Black Friday vale più di qualsiasi sconto: cosa chiedere alla pagina, dove sta la garanzia legale e perché il 40% non è un</p>
+                    <a href="articles/philips-specs-6.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-7.html">Philips Sweden: 100 kronor, 40 percent and what is left out</a></h3>
+                    <p>The Swedish Philips store is the leanest of the group: 100 kr off a first order, up to 40% on household products, Klarna, and no shipping or return te</p>
+                    <a href="articles/philips-specs-7.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/philips-specs-8.html">Philips UK: the 45-day window beats the Black Friday discount</a></h3>
+                    <p>Philips.co.uk combines a 45-day return with a two-year warranty and £10 off a first order: how to use the window, the £47.99 entry price and a type G </p>
+                    <a href="articles/philips-specs-8.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/polkaudio-specs.html">Polk Audio sound bars: build the system in the right order</a></h3>
+                    <p>A sound bar is a system, not a single box: how to sequence bar, subwoofer and rears, what the Magnifi 20% offer covers, and why the 30-day trial matte</p>
+                    <a href="articles/polkaudio-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/reebok-specs.html">ريبوك الإمارات: اقرأ الخصم الحقيقي قبل أن تدفع</a></h3>
+                    <p>كيف تفرّق في متجر ريبوك الإمارات بين خصم 58٪ على Club C 85 وسعر كامل على Nano X5 Edge، وكيف تصل سلة التسوق إلى حد التوصيل المجاني.</p>
+                    <a href="articles/reebok-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/scarletdarkness-specs.html">Scarlet Darkness: buying a corset dress by its bones</a></h3>
+                    <p>Boning, lacing and the discount tiers that actually save money: how to choose a corset dress at Scarlet Darkness without guessing your size twice.</p>
+                    <a href="articles/scarletdarkness-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/sodastream-specs.html">Sodastream Italia: scegliere il gasatore giusto senza pagare due volte</a></h3>
+                    <p>I gasatori in pagina vanno da 49,90 € a 169,90 €, ma il prezzo vero è la ricarica. Come leggere Value Pack, MegaPack e le famiglie Terra, Duo e Fresh.</p>
+                    <a href="articles/sodastream-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/splits59-specs.html">Splits59: Airweight, Supplex or French Terry — choose the fabric first</a></h3>
+                    <p>Splits59 sells the same legging in three fabrics at three prices: how to tell Airweight from Supplex and French Terry, and how to read the sale tiles.</p>
+                    <a href="articles/splits59-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/xtool-specs.html">Choosing a first xTool machine: start from the material, not the model</a></h3>
+                    <p>How to pick a first xTool laser or printer: which machine suits which material, why the fire safety set belongs in the same order, and how the demo wo</p>
+                    <a href="articles/xtool-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/yoek-specs.html">Yoek : composer une garde-robe avec la famille dolce</a></h3>
+                    <p>Comment acheter chez Yoek sans se tromper : le pantalon large à 100 €, la veste longue à 150 €, les volumes à choisir et les pièces à laisser en rayon</p>
+                    <a href="articles/yoek-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/zgallerie-specs.html">Z Gallerie: pick the anchor piece before the preview ends</a></h3>
+                    <p>How to buy a Z Gallerie room in the right order: sectional first, dining table second, decor last, with the prices the Black Friday preview is showing</p>
+                    <a href="articles/zgallerie-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-3.html">Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</a></h3>
+                    <p>アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。</p>
+                    <a href="articles/alexanderwang-specs-3.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-4.html">Alexander Wang for Korea: Let the Crystal Belt Loop Sort the Range</a></h3>
+                    <p>The crystal belt loop is the index to this store. How the hardware groups the tailoring, denim and evening pieces, and what a five-day rotation actual</p>
+                    <a href="articles/alexanderwang-specs-4.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/adidas-specs.html">adidas Philippines: Picking the Right Adizero Pair</a></h3>
+                    <p>A practical guide to adidas Philippines: race-day Adizero picks, the SL 72 Pro lifestyle shelf, the peso price ladder, and what to skip on a first ord</p>
+                    <a href="articles/adidas-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs.html">Alexander Wang Canada: Sets, Singles and the Cost of Each Bet</a></h3>
+                    <p>The crystal beltloop pieces form a set; the blazer dress and pre-styled mini are single bets. What each approach costs and how to choose between them.</p>
+                    <a href="articles/alexanderwang-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexanderwang-specs-2.html">Alexander Wang: How Short, How Wide, How Much Crystal</a></h3>
+                    <p>Every Alexander Wang piece is a combination of three dials: hem length, volume and hardware. How to set them in the right order, and what each move co</p>
+                    <a href="articles/alexanderwang-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alldatadiy-specs.html">ALLDATA DIY: Picking a Plan Length That Fits the Job</a></h3>
+                    <p>A practical look at ALLDATA DIY plans: the one-month, one-year and three-year options, what the 30,000-vehicle library includes, and when it pays off.</p>
+                    <a href="articles/alldatadiy-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alleven-specs.html">Alleven: Read the Shelf as a Stack, Not a Category</a></h3>
+                    <p>Alleven splits into treatment, preparation and colour. How the layers stack, where the $100 free-shipping line falls, and what to add when a discount </p>
+                    <a href="articles/alleven-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/amnutrition-specs.html">AM Nutrition : quelle whey choisir entre Essential, Isolate et Clear</a></h3>
+                    <p>Whey Essential à 22,90 €, Clear Whey à 34,90 €, Isolate à 42,90 € : comment choisir chez AM Nutrition, quels formats sont rentables et quoi éviter.</p>
+                    <a href="articles/amnutrition-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/deal-specs.html">Bioethanol fires: choose by room, clearance and safety</a></h3>
+                    <p>A bioethanol fire is bought for one room and one wall: how to size the output, check clearances, choose a burner and read delivery and return terms fi</p>
+                    <a href="articles/deal-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/bissell-specs.html">BISSELL Australia: Picking a Cleaner by Floor, Pet and Fabric</a></h3>
+                    <p>Match a BISSELL Australia machine to your floors, pets and upholstery: spot cleaners, CrossWave, PowerClean and HydroSteam, with listed prices and wha</p>
+                    <a href="articles/bissell-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/bruntworkwear-specs.html">Brunt Work Boots: Settle the Toe Before the Model</a></h3>
+                    <p>Brunt's finder runs on three questions: toe, waterproofing, lining. Answer them in that order and the boot model picks itself out of a short lineup.</p>
+                    <a href="articles/bruntworkwear-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/canvasback-specs.html">Canvasback Cargo Liners: Order the Right Fit Before the Trip</a></h3>
+                    <p>Made to order in 2-3 weeks, cut for your make, model and year: how to choose coverage, add the bumper flap, and order before the dogs and gear go in.</p>
+                    <a href="articles/canvasback-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/casadei-specs.html">Casadei: scegliere lo stivale e il tacco giusto per l'occasione</a></h3>
+                    <p>Sopra il ginocchio, al polpaccio o pump: come orientarsi tra Blade, Nadja e Mammouth, leggere i mezzi numeri e valutare la selezione in saldo.</p>
+                    <a href="articles/casadei-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/champion-direct-specs.html">Champion Direct : acheter l'outillage pro au bon moment</a></h3>
+                    <p>Prix HT, stock, compte pro et opérations datées : comment comparer les offres atelier, EPI et énergie avant d'équiper un chantier ou un atelier.</p>
+                    <a href="articles/champion-direct-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/deepdiscount-specs.html">DeepDiscount: Shopping Box Sets, Labels and the $25 Threshold</a></h3>
+                    <p>How to shop DeepDiscount: box sets against single titles, complete seasons priced side by side, label editions, vinyl, and the $25 free-shipping line.</p>
+                    <a href="articles/deepdiscount-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/direct-running-specs.html">Direct Running : route, trail et textile, dans quel ordre</a></h3>
+                    <p>Chaussures de route ou de trail, textile de pluie, code EXTRA et livraison offerte : comment composer un premier équipement chez Direct Running.</p>
+                    <a href="articles/direct-running-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/eataly-specs.html">Eataly: shop online, collect locally, or go?</a></h3>
+                    <p>Eataly splits into Shop Online, Local Delivery, Stores, Restaurants, Classes and Events. Which route to use for a gift, a dinner or a Thanksgiving ord</p>
+                    <a href="articles/eataly-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/endnote-specs.html">EndNote: six features, two very different buyers</a></h3>
+                    <p>EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route </p>
+                    <a href="articles/endnote-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/ethika-specs.html">Ethika: Buying Underwear by Fit, Not by Print</a></h3>
+                    <p>How to shop Ethika without guessing: the four men's fits and the Fit Kit, socks by activity, tees and hoodies, and how the sale rail and 20% code comb</p>
+                    <a href="articles/ethika-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/f-secure-specs.html">F-Secure: valitse yksi pilari, älä koko pakettia</a></h3>
+                    <p>F-Securen tuotevalikoima kolmen pilarin kautta: mitä Total, Internet Security, VPN, ID Protection ja Scam Protection maksavat ja milloin yhdistelmä on</p>
+                    <a href="articles/f-secure-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/hampdenclothing-specs.html">Hampden: one boutique, eleven dresses, one edit</a></h3>
+                    <p>Lemlem, Alemais, Staud, Max Mara and more at Hampden, from $245 to $895. How to shop a multi-label dress floor without buying by brand name.</p>
+                    <a href="articles/hampdenclothing-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/hollyskin-specs.html">HOLLYSKIN: як скласти догляд, а не купити три кислоти</a></h3>
+                    <p>Кислотна сироватка, Calamine, Axillait і SPF 50 від HOLLYSKIN: у якому порядку ставити засоби й чого не купувати першим, ціни від 322 грн.</p>
+                    <a href="articles/hollyskin-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/infobus-specs.html">INFOBUS: как выбрать автобус или поезд и не переплатить</a></h3>
+                    <p>Практический разбор покупки билета на INFOBUS: как сравнивать автобус и поезд, зачем читать отзывы о перевозчиках и что проверить до оплаты.</p>
+                    <a href="articles/infobus-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/instasmile-specs.html">Instasmile: Choose the Arches Before You Choose the Shade</a></h3>
+                    <p>How to buy Instasmile snap-on veneers: top or bottom versus both arches, why the impression kit decides the fit, and what the warranty and free shippi</p>
+                    <a href="articles/instasmile-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/itmag-specs.html">Itmag: як купувати техніку й добавки в одному каталозі</a></h3>
+                    <p>Як не помилитися в змішаному каталозі Itmag: навіщо звіряти артикул техніки, коли добавки варто брати і що перевіряти до оплати.</p>
+                    <a href="articles/itmag-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/jinsoon-specs.html">JINsoon: Four Clay Shades and a $2 Shipping Gap</a></h3>
+                    <p>How to build a small JINsoon order: the four clay shades, the trio that beats three singles, the treatment layer, and why one $18 bottle misses free s</p>
+                    <a href="articles/jinsoon-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/kassatex-specs.html">Kassatex Towels, Robes and Gift Sets: A Buying Order</a></h3>
+                    <p>Which Kassatex towels, robes and gift sets are worth it, what the prices actually buy, and the guest-room formula that works at $100 and up.</p>
+                    <a href="articles/kassatex-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/keds-specs.html">Keds: Reaching the $100 Tier Without Overbuying</a></h3>
+                    <p>Keds' GIFTMORE code steps up at $25, $50 and $100, and the effective rate climbs with each tier. Which lines to pair, and where the exclusions bite.</p>
+                    <a href="articles/keds-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/keepersecurity-specs.html">Keeper Security: Vault First or PAM First?</a></h3>
+                    <p>Keeper sells password management, KeeperPAM, Secrets Manager and self-managed Keeper. Decide by identity type, then let the certification list filter </p>
+                    <a href="articles/keepersecurity-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/keywestaloe-specs.html">Key West Aloe: The After-Sun Routine Worth Building Around</a></h3>
+                    <p>A practical order for shopping Key West Aloe: what Save A Tan actually won, which facial products to pair, and where the minis and sets fit.</p>
+                    <a href="articles/keywestaloe-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/kobo-specs.html">Kobo eReaders: The Ladder Is Not a Straight Line</a></h3>
+                    <p>Kobo's five eReaders run from $159.99 to $269.99 and the cheapest is not the smallest. Read the price ladder before the colour screen decides for you.</p>
+                    <a href="articles/kobo-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lahomedecor-specs.html">Lahome Washable Rugs: Choosing Pattern, Size and Room</a></h3>
+                    <p>How to pick a Lahome washable rug: pattern intensity by room, the sizes that actually fit, what the sale prices buy, and two rugs to avoid first.</p>
+                    <a href="articles/lahomedecor-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lancome-specs.html">Lancôme Polska: Black Friday -40% bez zbędnego koszyka</a></h3>
+                    <p>Rabat do -40% na wszystko kusi, ale najlepiej działa na to, co już znasz. Refille, zestawy i progi 312 September 20269 zł — jak poukładać jedno zamówienie w Black</p>
+                    <a href="articles/lancome-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/merrell-specs.html">Merrell winter boots for a Canadian city</a></h3>
+                    <p>Snow grip, thermal linings and GORE-TEX: which Merrell boot suits deep snow, which suits icy pavements, and which is only for the trail.</p>
+                    <a href="articles/merrell-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/merrell-specs-2.html">Merrell: trail shoe or town shoe, not both</a></h3>
+                    <p>One boot for wet trails, one for the school run, and a sale that cuts up to 40 per cent. How to split a Merrell order so each pair does one job.</p>
+                    <a href="articles/merrell-specs-2.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/miliboo-specs.html">Miliboo : la livraison décide de la commande</a></h3>
+                    <p>Livraison gratuite mais au rez-de-chaussée, expédition en 6 September 2026h et 10 % dès 200 € avec le code BLACK. Comment préparer une commande de meuble.</p>
+                    <a href="articles/miliboo-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/newbalance-specs.html">New Balance السعودية: أين الخصم الحقيقي بين 9060 و327</a></h3>
+                    <p>في متجر New Balance السعودية تتفاوت نسب الخصم بين 30% و62%. كيف تختار بين 9060 و1080 و327 و574، ومتى يستحق المقاس الكبير الانتظار.</p>
+                    <a href="articles/newbalance-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/northsails-specs.html">North Sails DACH: Segel und Apparel folgen zwei Regeln</a></h3>
+                    <p>Ein Shop, zwei Geschäfte: bis 30 % auf Apparel, 10 % auf One Design Segel. Wie du in Deutschland, Österreich und der Schweiz richtig auswählst.</p>
+                    <a href="articles/northsails-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/petstock-specs.html">Petstock: Buy Food and Parasite Control by Weight, Not by Sale</a></h3>
+                    <p>A practical Petstock guide: reading weight bands on parasite chews, choosing a dry food brand, and using Autoship, Click &amp; Collect and the price guara</p>
+                    <a href="articles/petstock-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/pond-planet-specs.html">Pond Planet: The Order to Buy Pond Gear in, and Why</a></h3>
+                    <p>Buy pond kit in the right order: volume first, then filtration and UV, then treatments and food. What Pond Planet's range and £49 threshold mean.</p>
+                    <a href="articles/pond-planet-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/relxnow-specs.html">RELX UK: Choosing a Device, Then the Right Pods</a></h3>
+                    <p>RELX's four devices, the 18mg/ml pod range and the running-cost maths, plus how the £39 shipping threshold, rewards and autoship actually work.</p>
+                    <a href="articles/relxnow-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/revo-specs.html">Revo Sunglasses: Lens, Frame and Face, in That Order</a></h3>
+                    <p>Fourteen pairs from $199 to $369, nine within $30 of each other. What the price bands do not tell you, how to size a frame, and when Care+ beats a spa</p>
+                    <a href="articles/revo-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/scalextric-specs.html">Scalextric UK: pick the right slot car set first</a></h3>
+                    <p>Which Scalextric set to buy in the UK: the £109.99 to £279.99 range compared, why the ARC AIR EU plug matters, and when a twin car set beats a full la</p>
+                    <a href="articles/scalextric-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/selfridges-specs.html">Selfridges gifts: what the “exclusive” label is really worth</a></h3>
+                    <p>A $9.50 chocolate bar next to a $2,980 necklace: how to read Selfridges gift pricing, the exclusive label and the sets that quote a “worth” figure.</p>
+                    <a href="articles/selfridges-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/shefit-specs.html">Shefit sports bras: match support to the workout</a></h3>
+                    <p>Shefit bras by support level and price — Flex at $69, Boss Longline at $54, Lounge at $34 — with the zip, cinch and lift adjustments explained before </p>
+                    <a href="articles/shefit-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/shopfavoritedaughter-specs.html">Favorite Daughter: buying The Major as one suit</a></h3>
+                    <p>The Major jacket and pant bought as a suit: matching two sizes, what the Cameron coat adds, and how 25% off and the $250 shipping line change the math</p>
+                    <a href="articles/shopfavoritedaughter-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/simonmillerusa-specs.html">Simon Miller: build one look, not five separate purchases</a></h3>
+                    <p>The Simon Miller homepage sells an outfit, not a grid. How to read the embellished coat, the taffeta skirt and the tassel bags before buying any of th</p>
+                    <a href="articles/simonmillerusa-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/sixityauto-specs.html">Sixity Auto: how to order the part that actually fits your car</a></h3>
+                    <p>Sixity Auto promises a fitment guarantee and fast dispatch from three US warehouses: how to use the vehicle selector, pick a house brand or OEM, and b</p>
+                    <a href="articles/sixityauto-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/love-specs.html">Spot pet insurance: what the three buckets cover</a></h3>
+                    <p>Illness, accidents and optional preventive care: how a Spot plan is built, what it reimburses, and which rules decide whether the policy is worth its </p>
+                    <a href="articles/love-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/statelinetack-specs.html">State Line Tack: What to Buy First for a Horse</a></h3>
+                    <p>Blankets, boots, helmets and stall gear: which categories to buy first, what the listed prices look like, and how rewards and returns actually work.</p>
+                    <a href="articles/statelinetack-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/thebodyshop-specs.html">The Body Shop: building a $75 holiday basket</a></h3>
+                    <p>Free shipping starts at $75, collections cost $40 or $65, limited editions run from $6 to $23: how to reach the threshold without a filler.</p>
+                    <a href="articles/thebodyshop-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/totallywicked-eliquid-specs.html">Totally Wicked: Pods, Kits and E-Liquid, in That Order</a></h3>
+                    <p>How to shop Totally Wicked without buying three devices: pods first, kits second, 10ml e-liquid last, plus where the NOV15 code and free UK delivery a</p>
+                    <a href="articles/totallywicked-eliquid-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/uriage-specs.html">Uriage : trois produits suffisent pour commencer</a></h3>
+                    <p>Eau thermale, crème d'eau, soin ciblé : quel ordre suivre chez Uriage, comment fonctionne l'offre Xemose C8+ et pourquoi le seuil de 49 € décide du pa</p>
+                    <a href="articles/uriage-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/velvet-tees-specs.html">Velvet Tees: Which Tee Earns Its Price Per Wear</a></h3>
+                    <p>Velvet by Graham &amp; Spencer prices tees from $67 to $145. Work out which rung you actually wear, then use the $250 free-shipping line to finish the bag</p>
+                    <a href="articles/velvet-tees-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/versedskin-specs.html">Versed Skin: A Starter Bag That Clears the $40 Line</a></h3>
+                    <p>Free shipping starts at $40 and the new gel cleanser costs exactly that. Build a first Versed bag around three jobs instead of the whole bestseller sh</p>
+                    <a href="articles/versedskin-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/welzo-specs.html">Welzo: Tests First, Supplements Second, Devices Last</a></h3>
+                    <p>Welzo sells blood tests, supplements and red-light devices under one sale. Spend in that order, and the 20% and 30% lines stop being confusing.</p>
+                    <a href="articles/welzo-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/youprice-specs.html">Comparer une offre d'énergie: les clauses qui comptent</a></h3>
+                    <p>Prix du kWh, abonnement, durée et frais: comment lire une fiche tarifaire, estimer la bonne puissance et éviter les options payées pour rien.</p>
+                    <a href="articles/youprice-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/desigual-it-specs.html">Desigual: quanta fantasia accanto ai basici, per occasione</a></h3>
+                    <p>Quanta stampa e quanti capi a tinta unita servono per un outfit che funziona: come scegliere la fantasia per occasione, cosa abbinare e cosa evitare.</p>
+                    <a href="articles/desigual-it-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/felina-specs.html">Felina: Pick the Cup, Then Pick the Cut for the Occasion</a></h3>
+                    <p>Felina covers bras to 44H and underwear to 3X, so size is rarely the problem. How to choose by occasion: T-shirt bra, convertible, cotton packs, lace.</p>
+                    <a href="articles/felina-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/victorias-secret-specs.html">Victoria's Secret UAE: Read the Band and the Cup First</a></h3>
+                    <p>The band is a circumference and the cup is a difference. Measure both, convert with sister sizes, then use free delivery over AED 199 and free returns</p>
+                    <a href="articles/victorias-secret-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/lysse-specs.html">Lyssé: How to Choose by Fabric Weight and Silhouette, Not Price</a></h3>
+                    <p>Which Lyssé pieces to buy first, how weight and volume decide season and occasion, and why one embellished piece per outfit is the rule.</p>
+                    <a href="articles/lysse-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/emergent-specs.html">Emergent: The Shortest Path From Idea to Working Prototype</a></h3>
+                    <p>How to use Emergent (app.emergent.sh) without wasting the free start: one screen, one prompt, four claims to verify, and the checks that prove it work</p>
+                    <a href="articles/emergent-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/busonlineticket-specs.html">Cross-Border Bus and Ferry Tickets: How to Choose the Route and the Time Slot</a></h3>
+                    <p>A practical guide to picking a departure that survives the border: which mode fits the corridor, how to read a cross-border timetable, and which booking details decide the price on</p>
+                    <a href="articles/busonlineticket-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/noflystore-specs.html">Moustiquaires et accessoires : dans quel ordre acheter pour la maison</a></h3>
+                    <p>Mesurer, choisir l'encombrement, puis seulement le modèle : l'ordre d'achat d'une moustiquaire sur mesure chez NoFlyStore, avec les modèles et les prix affichés en vitrine.</p>
+                    <a href="articles/noflystore-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/vix-paula-hermanny-specs.html">ViX Paula Hermanny: Match the Swimsuit to the Trip, Not the Trend</a></h3>
+                    <p>ViX files its resort swimwear by setting and coverage rather than by trend. How to pick a bikini top shape, choose a bottom off the coverage ladder, and layer the dress that finish</p>
+                    <a href="articles/vix-paula-hermanny-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/shop-vitality-specs.html">Shop Vitality: Read the Compression Tier, Then Build the Set</a></h3>
+                    <p>Vitality sells its training kit by compression level rather than by size number. What the low, medium-low and medium-high lines are for, how to pair a bra with a bottom, and what t</p>
+                    <a href="articles/shop-vitality-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/alexander-wang-specs.html">Alexander Wang: Read the Silhouette, Then Decide the Occasion</a></h3>
+                    <p>Alexander Wang sells shape before it sells price. How the cropped, draped and oversized pieces divide between day, commute and night, and which ones cross all three.</p>
+                    <a href="articles/alexander-wang-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/chow-sang-sang-specs.html">周生生官方網店選購指南：黃金、鑽飾與三個必看系列</a></h3>
+                    <p>999 黃金與 18K 金的分工、文化祝福與 Charme 等系列、鑽飾的切工與鑲嵌取捨，以及第一次下單該買什麼。</p>
+                    <a href="articles/chow-sang-sang-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+<article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Security</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/saucony-specs.html">Saucony: Pick the Rotation Slot, Not the Model Number</a></h3>
+                    <p>Endorphin Speed 6 at $180, Pro 5 at $240, Triumph 24 at $170 and last season's Speed 5 at $129.95.</p>
+                    <a href="articles/saucony-specs.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Gear</span>
+                        <span class="score">8.7<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/johnnie-o-fabric-specs-tested.html">Johnnie-O Spec Sheet: What $138&ndash;$1,298 Buys, Layer by Layer</a></h3>
+                    <p>Four shackets at $168, $188, $218 and $368, a $168 flannel, a $148 jean and a $1,298 wool jacket, sorted by what each one is actually for.</p>
+                    <a href="articles/johnnie-o-fabric-specs-tested.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Gear</span>
+                        <span class="score">8.8<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/adidas-adizero-line-explained.html">adidas 型號解碼：EVO、SL、PRO 到底在說什麼</a></h3>
+                    <p>五款型號、三個命名層級、一張對照表。價格從 HK$799 到 HK$1,299，差距反映用途而不是品質。</p>
+                    <a href="articles/adidas-adizero-line-explained.html" class="go">Read the review</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--orange)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--orange-soft); color:var(--orange)">Displays</span>
+                        <span class="score">9.1<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/budget-1440p-monitors.html">Budget 1440p Monitors, Benchmarked</a></h3>
+                    <p>Six panels through a colorimeter and a full working week. Two punched far above their price.</p>
+                    <a href="articles/budget-1440p-monitors.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--sky)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:var(--sky-soft); color:var(--sky)">Storage</span>
+                        <span class="score">9.3<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/nvme-ssd-speed-tested.html">NVMe SSDs: Real-World Speed Test</a></h3>
+                    <p>Spec sheets lie at queue depth. We measured the speeds you actually feel, boot to build.</p>
+                    <a href="articles/nvme-ssd-speed-tested.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--amber)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:#FFF4E0; color:#B8790A">Keyboards</span>
+                        <span class="score">8.9<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/mechanical-keyboards-tested.html">Mechanical Keyboards, Tested by Typing</a></h3>
+                    <p>Switch feel, flex and stabilisers judged over 200,000 recorded keystrokes.</p>
+                    <a href="articles/mechanical-keyboards-tested.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+            <article class="post">
+                <div class="band" style="background:var(--mint)"></div>
+                <div class="inner">
+                    <div class="meta">
+                        <span class="chip" style="background:#E4F8EE; color:#0B8A50">Audio</span>
+                        <span class="score">9.0<small>/10</small></span>
+                    </div>
+                    <h3><a href="articles/noise-cancelling-headphones.html">Noise-Cancelling Headphones, Measured</a></h3>
+                    <p>ANC depth in decibels on a cabin simulator, plus battery life and comfort.</p>
+                    <a href="articles/noise-cancelling-headphones.html" class="go">Read the review &rarr;</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="how">
+            <span class="eyebrow">Our method</span>
+            <h2>Every unit bought. Every number published. No exceptions.</h2>
+            <p>We fund our own test bench, so there are no loaned samples, no embargo deals and no vendor say in the score. If we cannot measure a claim, we say so plainly.</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="no">01</div>
+                    <b>Measure, then write</b>
+                    <span>Charts come from raw data, not first impressions.</span>
+                </div>
+                <div class="step">
+                    <div class="no">02</div>
+                    <b>Buy, never borrow</b>
+                    <span>Retail units only, tested exactly as sold.</span>
+                </div>
+                <div class="step">
+                    <div class="no">03</div>
+                    <b>Live with it</b>
+                    <span>At least two weeks of real daily use before scoring.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="padding-top:0;">
+    <div class="container">
+        <div class="stats">
+            <div class="stat"><div class="k">214</div><div class="l">Products reviewed</div></div>
+            <div class="stat"><div class="k">18M</div><div class="l">Measurements logged</div></div>
+            <div class="stat"><div class="k">0</div><div class="l">Sponsored scores</div></div>
+            <div class="stat"><div class="k">63K</div><div class="l">Monthly readers</div></div>
+        </div>
+    </div>
+</section>
+
+<section id="sub" style="padding-top:0;">
+    <div class="container">
+        <div class="sub">
+            <div>
+                <h2>The SpecSheet Weekly</h2>
+                <p>One friendly email a week: new reviews, buying advice and the best deals we have actually tested.</p>
+            </div>
+            <form class="sub-form">
+                <input type="email" placeholder="you@example.com">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America. Written by people who actually use the gear.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="#reads">Displays</a>
+                <a href="#reads">Storage</a>
+                <a href="#reads">Keyboards</a>
+                <a href="#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="#home">Home</a>
+                <a href="#reads">All Reviews</a>
+                <a href="#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>&copy; 2026 SpecSheet. All Rights Reserved.</span>
+            <span>Some links are affiliate links &mdash; at no extra cost to you.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+        var t = document.querySelector(this.getAttribute('href'));
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+    });
+});
+</script>
+</body>
+</html>

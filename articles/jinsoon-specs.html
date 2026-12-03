@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JINsoon: Four Clay Shades and a $2 Shipping Gap | SpecSheet</title>
+    <meta name="description" content="How to build a small JINsoon order: the four clay shades, the trio that beats three singles, the treatment layer, and why one $18 bottle misses free shipping.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 26 September 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>JINsoon: Four Clay Shades and a $2 Shipping Gap</h1>
+        <p>Four shades named after clays, a $20 free-shipping bar and a trio that costs less than three bottles: the JINsoon catalogue is small enough to plan in one sitting, which is exactly why it rewards planning. Most people buy one bottle of polish, pay the postage on it, and never touch the two treatment products that decide how long the colour lasts. Fix the order once and the rest of the range takes about ten minutes to shop.</p>
+        <h2>The clay family is the core of the range</h2>
+        <p>Four of the shades share a name and a price: Green Clay, Sea Clay, Earth Clay and Fire Clay, all listed at $18. That is the clearest signal in the catalogue. A four-shade family at one price is a palette, and a palette is bought as a set of jobs rather than as four favourites — a green, a blue, a neutral and a warm, each doing something the others do not.</p>
+        <p>If you only want one, pick by what you wear rather than by what looks best in the bottle. If you want two, pick a cool and a warm from the family and stop there, because the third and fourth will duplicate coverage you already have. Pixie, also $18, sits outside the clay group and is the one to add if you want something lighter than the clay finishes.</p>
+        <h2>Three bottles for $44 is the real deal</h2>
+        <p>The trio listed as Coquette + Audacity + Risque is priced at $44. At $18 a bottle, three singles cost $54, so the set saves $10 and clears the $20 shipping threshold twice over. If you are buying three colours anyway, buying them as a trio is the only version of that order that makes sense.</p>
+        <table>
+            <thead><tr><th>Buy this</th><th>Why</th><th>Listed price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Any single clay shade</td><td>The cheapest way to test the formula before committing to a palette</td><td>$18</td></tr>
+            <tr>
+            <td>Coquette + Audacity + Risque trio</td><td>Three bottles for less than three singles, and it clears the shipping line</td><td>$44</td></tr>
+            <tr>
+            <td>Camellia Glow Renewing Peeling Balm</td><td>The prep step: a polish is only as good as the nail it sits on</td><td>$35</td></tr>
+            <tr>
+            <td>Primrose + Honeysuckle Healing Cuticle Oil</td><td>The step most people skip, and the one that decides how long a manicure lasts</td><td>$35</td></tr>
+            <tr>
+            <td>Argan + Rose Moisturizing Hand Cream</td><td>The finishing layer, and the only product here used more than once a day</td><td>$45</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c1ceFHD6WZ8L2WNCmuPTPBBC1_afJm6IB6qWr_a8TxqGp2BIppiZyWXw6rN9_b5_aYdpqjyLvdaridIbgEcs5sHkSQe0wQhUQ7qyvdUwTg_c_c&new=https%3A%2F%2Fjinsoon.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jinsoon</a>.</p>
+        <h2>Build the order in three layers</h2>
+        <p>The catalogue splits cleanly into colour, prep and aftercare, and the mistake is to spend the whole budget on colour. A $44 trio with no prep and no oil is three bottles that chip in four days. A single shade with the peeling balm and the cuticle oil costs $88 and lasts far longer than four bottles used badly.</p>
+        <ul>
+            <li>Colour first if you have nothing: one shade from the clay family, or the trio if you want three.</li>
+            <li>Prep second: the peeling balm at $35 is the step that decides whether the colour sits smoothly.</li>
+            <li>Aftercare third: cuticle oil at $35 and the hand cream at $45, both used between manicures rather than during them.</li>
+            <li>Clear the $20 line deliberately — a second $18 shade does it, and so does any treatment product.</li>
+            <li>Do not buy four shades of the same family in one order; the fourth is the one that never gets opened.</li>
+        </ul>
+        <h2>The $20 threshold, exactly</h2>
+        <p>The store's free-shipping bar reads $20, which makes the order maths unusually simple — though the bar moves with what is already in your cart, so read it before checkout. One $18 bottle: two dollars short. Two bottles: $36, free shipping, and a second colour for less than the shipping would have cost. The trio at $44 clears it comfortably. So does the $35 cuticle oil, which is the better second item if you already own enough colour.</p>
+        <p>The trap is buying a fifth shade to reach a threshold you were already past. Once the basket clears $20, everything after it is a purchase rather than a saving, and the $18 that felt free is the one that never gets used.</p>
+        <h2>Shades, seasons and what to skip</h2>
+        <p>Limited combinations appear on the page as ready-made trios — Fire Clay + Earth Clay + Toff, Demure + Earth Clay + Toff — which is a useful way to see how the brand expects its shades to be combined: one warm, one neutral, one pale. If you like those combinations, buy them as listed; if you do not, build your own from the clay family and skip the curated sets.</p>
+        <p>Skip anything you would not wear twice a month. Shade fashions move faster than bottles empty, and a colour bought for one outfit is a colour you own for four years. Two shades and one treatment is a genuinely complete kit; six shades is a collection you maintain rather than use.</p>
+        <h2>Shelf life and the two-bottle rule</h2>
+        <p>Nail polish is the fastest-degrading product in a bathroom, and that fact should decide the size of your order. A bottle thickens long before it is empty, so five shades bought at once is five bottles ageing in parallel while you use one. The two-bottle rule — one shade you are wearing now, one you are about to want — keeps the collection current without turning it into storage.</p>
+        <p>The treatment layer is different, because it is used on skin rather than on nails and it finishes faster. Cuticle oil and hand cream are the two products here that get used daily, which makes them the ones worth buying in a second order rather than a third. That is also why the $35 oil is a better companion to an $18 shade than another $18 shade is: it costs more, it lasts longer, and it makes the colour look better.</p>
+        <blockquote><p>A polish is one bottle. A manicure is the prep, the colour and the oil that keeps it there.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Start with one clay shade at $18 or the trio at $44, add the cuticle oil at $35 if you want to clear the $20 shipping line properly, and buy the prep and hand cream on the second order once you know you like the formula. Every product here carries a single, visible price, so the basket maths is easy to check before checkout.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c1ceFHD6WZ8L2WNCmuPTPBBC1_afJm6IB6qWr_a8TxqGp2BIppiZyWXw6rN9_b5_aYdpqjyLvdaridIbgEcs5sHkSQe0wQhUQ7qyvdUwTg_c_c&new=https%3A%2F%2Fjinsoon.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop JINsoon</a></p>
+        </div>
+        <p>Product names, shade families and prices above come from the store's own listings. Stock, shades and prices change, so confirm the current figure on the product page.</p>
+        <p style="font-size:13px;color:#888;">Jinsoon 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c1ceFHD6WZ8L2WNCmuPTPBBC1_afJm6IB6qWr_a8TxqGp2BIppiZyWXw6rN9_b5_aYdpqjyLvdaridIbgEcs5sHkSQe0wQhUQ7qyvdUwTg_c_c&new=https%3A%2F%2Fjinsoon.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

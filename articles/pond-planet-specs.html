@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pond Planet: The Order to Buy Pond Gear in, and Why | SpecSheet</title>
+    <meta name="description" content="Buy pond kit in the right order: volume first, then filtration and UV, then treatments and food. What Pond Planet's range and £49 threshold mean.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Home & Living</div>
+    <div class="dateline">Published 29 August 2026</div>
+    <span class="chip">Home & Living</span>
+    <h1>Pond Planet: The Order to Buy Pond Gear in, and Why</h1>
+        <p>Every pond purchase sits downstream of one number, and it is not a price. It is the volume in litres. Get that wrong and the filter is undersized, the treatment dose is wrong, and the pump moves water it cannot clean. Pond Planet puts two calculators on its own homepage for exactly this reason – one for pond volume, one for liner and underlay – which tells you where the shop thinks the decision starts. It starts before the basket.</p>
+        <h2>Work out the litres before you look at filters</h2>
+        <p>The two calculators are not marketing extras; they are the only tools on the site that produce a number you will use three more times. Volume sets the filter rating, the treatment dose and, indirectly, how much food your stock actually needs. Liner maths sets the underlay and the shape of the hole, which is the one mistake that cannot be fixed by ordering again. Do those two sums first, write the figures down, and the rest of the catalogue becomes a shortlist instead of a browse.</p>
+        <p>The shop has been selling pond supplies long enough to describe itself as drawing on over 40 years of pond keeping experience, and its range is organised the way a pond is actually built: pumps, filters, liner and underlay, treatments and testing, fish food, pond and garden lighting. That order is also a sensible buying order. Anything bought out of sequence – food before filtration, lighting before the electrics are settled – tends to be bought twice.</p>
+        <h2>Filtration and UV do two different jobs</h2>
+        <p>A filter removes what it can trap; a UV clarifier deals with what it cannot. Pond Planet's own guide is blunt about the mechanism: a UV clarifier clumps single-celled algae so that the filter can then remove them. That is why buying a bigger filter does not clear green water on its own, and why a UV unit without decent mechanical filtration just moves the problem along. Treat them as a pair, and size both against the litres you calculated, not against the size of the pond in your head. A filter cover is the cheap addition most people skip, and it is the one that keeps leaves out of the media before they rot.</p>
+        <table>
+            <thead><tr><th>Job on the pond</th><th>What to look at</th><th>Why it comes at this point</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Know the volume</td><td>Volume and liner calculators</td><td>Every later number depends on it</td></tr>
+            <tr>
+            <td>Remove solids</td><td>Pond filters and filter covers</td><td>Sized against litres, not looks</td></tr>
+            <tr>
+            <td>Clear green water</td><td>UV clarifier matched to the filter</td><td>Clumps algae for the filter to catch</td></tr>
+            <tr>
+            <td>Fix water quality</td><td>Treatments and test kits</td><td>Only after a test says what is wrong</td></tr>
+            <tr>
+            <td>Feed the fish</td><td>Staple and colour foods</td><td>Last, because it follows the stocking level</td></tr>
+            <tr>
+            <td>Light the garden</td><td>Pond and garden lighting</td><td>Once the hard landscaping is settled</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a68_bFZxYe6RVtalwL3O4Frza3E6deAFJeD3VHarxbbFdpSFM_bYW98fb9MOpynz5k6yiYix4I4F7KcFDnDf0bCVHKnnF7qQhwpkJ_bg_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Pond Planet</a>.</p>
+        <h2>Fish food is where baskets quietly overspend</h2>
+        <p>The food shelf is the easiest place to spend money you did not plan to. Pond Planet lists Kockney Koi Bombay Mix from £6.49, Koi Cakes from £10.99 and Peaches and Cream from £13.99, while the specialist colour foods run from around £53.59 up to £62.69. That is a tenfold spread across products that all feed the same fish. The rational split is a staple food bought by weight as the everyday base, and a colour food used as a top-up for the fish you actually look at closely – not the other way round.</p>
+        <h2>The £49 threshold changes what a first order should be</h2>
+        <p>Delivery is free as standard on orders over £49, and there is a further £5 off a first order over £55. Put those two together and the arithmetic is unusually clear: a first basket at £55 or more clears both thresholds at once, so a £49 basket is the worst value on the site. If the pond needs a treatment, a test kit and a bag of food anyway, that combination is the natural way to land above the line without buying anything speculative. Same day dispatch means the timing is yours to choose, not the shop's.</p>
+        <ul>
+            <li>Volume in litres worked out and written down, not estimated.</li>
+            <li>Filter rated for that volume, with a UV clarifier sized to match it.</li>
+            <li>Test kit in the basket before any treatment, so the dose follows a reading.</li>
+            <li>Food bought as a staple first; colour food only as a deliberate extra.</li>
+            <li>Account opened before checkout – Pond Points pays 2 points for every £1 spent online.</li>
+            <li>Filter covers considered if the pond sits under trees.</li>
+        </ul>
+        <h2>Brands matter for one reason: spares</h2>
+        <p>Pond Planet describes itself as an official supplier for Oase, Laguna, Evolution Aqua, Pontec, NT Labs, Gordon Low, Nishikoi and Hozelock, which matters less at the moment of purchase than it does two years later. Filters need replacement media, UV units need lamps, pumps need seals. A pond built around a brand the shop stocks deeply is a pond you can maintain from one basket instead of three tabs. The Oase Organix aquarium food section and the Oase-branded pond range are the clearest example of that depth.</p>
+        <h2>What I would not buy yet</h2>
+        <p>Not a treatment before a test – the shop sells the test kits for a reason, and guessing at a dose is how ponds get worse. Not a second filter to solve green water, because the UV clarifier is the part that is missing. Not lighting until the planting and the electrics are settled, since pond and garden lighting is the last thing that should be positioned. And not a bulk bag of colour food for a pond whose stocking level you have not counted.</p>
+        <blockquote><p>The volume in litres decides the filter, the filter decides the UV, and the test decides the treatment. Buy in that order and the pond costs less than buying in any other.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a68_bFZxYe6RVtalwL3O4Frza3E6deAFJeD3VHarxbbFdpSFM_bYW98fb9MOpynz5k6yiYix4I4F7KcFDnDf0bCVHKnnF7qQhwpkJ_bg_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Pond Planet</a></p>
+        </div>
+        <p>Start with the two calculators, size the filter and UV against the result, keep a test kit in the cupboard, and treat food as a running cost rather than a purchase. Then check the basket against the £49 line before paying – the same pond, built in that order, is cheaper and easier to keep clear.</p>
+        <p style="font-size:13px;color:#888;">Pond Planet 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5a68_bFZxYe6RVtalwL3O4Frza3E6deAFJeD3VHarxbbFdpSFM_bYW98fb9MOpynz5k6yiYix4I4F7KcFDnDf0bCVHKnnF7qQhwpkJ_bg_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

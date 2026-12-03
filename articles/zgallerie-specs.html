@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z Gallerie: pick the anchor piece before the preview ends | SpecSheet</title>
+    <meta name="description" content="How to buy a Z Gallerie room in the right order: sectional first, dining table second, decor last, with the prices the Black Friday preview is showing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 3 August 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Z Gallerie: pick the anchor piece before the preview ends</h1>
+        <p>A living room is not bought in the order it is photographed. The preview page shows a styled corner — velvet chair, gold-leaf vase, framed foil art — but the piece that decides whether any of the rest fits is the largest one, and it is usually the last thing people choose. Z Gallerie's preview makes that mistake easy because everything is discounted at once. The method below buys in the opposite direction: the anchor first at full attention, the secondary pieces second, and the decor last, when the room's dimensions are already known.</p>
+        <h2>The anchor: one sectional, and only one</h2>
+        <p>Two sectionals dominate the high end of this page and they are priced a few hundred dollars apart: the Irene 3-Piece Black Chenille Sectional at $3,313.99, marked down from $3,899.00, and the Curvia 2-Piece Dark Chocolate Velvet Grand Sectional at $2,899.00. The cheaper one is the two-piece grand sectional, and it is worth understanding why before you assume the bigger price is the better sofa. Chenille is a woven, matte, forgiving fabric that hides daily wear; velvet is a pile fabric that catches light and shows every handprint and crush mark. In a room with children or a dog, that difference decides more than the $415 price gap does. In a room that is styled and rarely sat in, the velvet is the better-looking object.</p>
+        <h2>The measurements that actually decide the purchase</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Question it answers</th><th>When</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Irene Chenille Sectional, 3-piece</td><td>$3,313.99</td><td>Does the room take a three-piece footprint?</td><td>First</td></tr>
+            <tr>
+            <td>Curvia Velvet Grand Sectional, 2-piece</td><td>$2,899.00</td><td>Same seating, one fewer section?</td><td>Or this one</td></tr>
+            <tr>
+            <td>Stria Oval Reeded Oak Table, 82"</td><td>$1,758.99</td><td>Is there 82 inches of clear wall?</td><td>Second</td></tr>
+            <tr>
+            <td>Nara Boucle Chair, set of 2</td><td>$508.99</td><td>Two chairs or four?</td><td>With table</td></tr>
+            <tr>
+            <td>Aurea Soft Gold Coffee Table, set of 3</td><td>$3,197.00</td><td>Can the set spread to 57 inches?</td><td>After sofa</td></tr>
+            <tr>
+            <td>Romy Velvet Accent Chair</td><td>$999.00</td><td>Is a corner short one seat?</td><td>Last</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=600dL6Tp_b1kYAwYm_b0sSjfN7J_adRw9hV0cWz6ZFxAUlTDofhnAYIoWnRsfe_aQOwzrJQigS_baQqE8MTj08D2SZjqbFQ905fKzOvshDQ_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Zgallerie</a>.</p>
+        <p>Read the third column before the second. A sectional that does not fit through the stairwell, or a table that leaves 40 centimetres to walk past, is not a pricing problem you can solve later.</p>
+        <h2>The 82-inch table and the chair maths</h2>
+        <p>The dining side of the page is unusually clear. The Stria Oval Reeded White Oak Dining Table is 82 inches long and $1,758.99; the Nara Ivory Boucle Dining Chair comes as a set of two at $508.99. An 82-inch oval seats six comfortably and eight tightly, which means two chair sets take you to four seats for $1,017.98 and three sets take you to six for $1,526.97. That is the number to compare against the table, not the chair price on its own. Reeded oak is a textured finish, so it reads warmer than flat white oak and hides ring marks better; boucle is a looped fabric that pills where arms rub, which matters if the chairs are used daily rather than twice a year.</p>
+        <h2>Coffee tables, accent chairs and the nesting question</h2>
+        <p>The Aurea Soft Gold Coffee Table Set of 3 is listed at $3,197.00, and at that price the set has to earn its place. Three nesting tables spanning 32 to 57 inches solve a problem single tables do not: pull one out when guests arrive, tuck it back afterwards. If your sofa is the $2,899 Curvia, the coffee table set costs more than the seating, which is a ratio worth noticing. The Romy Charcoal Velvet Accent Chair at $999.00 is the cheaper way to add a seat and the easier piece to move between rooms, and charcoal velvet hides more than dark chocolate does.</p>
+        <h2>Decor under $100 is where the room gets finished</h2>
+        <p>The decor shelf prices are low enough that they are where an order quietly doubles. A Neve spotted faux fur pillow at $40.99, down from $49.00, an Encina embroidered velvet pillow at $74.99, a Rouche etched resin floor vase and bowl at $58.99 — none of these is a decision on its own, and six of them is $400. The pieces that deserve the higher spend are the ones that are hard to replace: the Accolade gold leaf resin floor vase at 48.75 inches and $403.99, and the Sand Storm framed gold foil wall art at 32 by 47 inches and $278.99. Both are sized to fill a wall, and both are what makes a room look deliberate rather than assembled.</p>
+        <ul>
+            <li>Measure the doorway, the stairwell and the turn at the top before ordering a sectional, not just the wall it will sit against.</li>
+            <li>Decide chenille versus velvet by who uses the room, not by which sofa is marked down further.</li>
+            <li>Buy the dining chairs as a set count — two sets is four seats, three sets is six — and compare that total to the table.</li>
+            <li>Keep the textile order to two pillows you have a place for, because faux fur and embroidery are the easiest things to overbuy.</li>
+            <li>Use the clearance section for decor and the preview pricing for furniture.</li>
+        </ul>
+        <h2>The two offers worth timing your order around</h2>
+        <p>The Black Friday preview is showing furniture with a struck-through original price, which is the cleanest kind of discount to judge: the Irene sectional is $3,313.99 instead of $3,899.00, and the pillow and wall art carry similar markdowns. Separately, buying three or more holiday gifts earns an extra 10% off, and that offer is worth planning around if your decor order is really a gift order. The rewards programme — 15% off on joining, $20 in rewards and 10% back on every order — only pays if you order twice, so join before the first order, not after it.</p>
+        <blockquote><p>Buy the piece the room is built around first; everything else is a decision you can still change.</p></blockquote>
+        <h2>What to skip in the preview</h2>
+        <p>Skip the second accent chair, and skip the coffee table set if the sofa is already at the top of your budget. Skip any decor item you cannot name a surface for, and skip the clearance rack until the anchor is chosen, since up to 60% off a lamp you did not need is still a lamp you did not need.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=600dL6Tp_b1kYAwYm_b0sSjfN7J_adRw9hV0cWz6ZFxAUlTDofhnAYIoWnRsfe_aQOwzrJQigS_baQqE8MTj08D2SZjqbFQ905fKzOvshDQ_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Z Gallerie</a></p>
+        </div>
+        <p>Preview pricing and clearance levels change during the event, so confirm the current figure on the product page before you order, and check the delivery window on large furniture before you commit a room to a date.</p>
+        <p style="font-size:13px;color:#888;">Zgallerie 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=600dL6Tp_b1kYAwYm_b0sSjfN7J_adRw9hV0cWz6ZFxAUlTDofhnAYIoWnRsfe_aQOwzrJQigS_baQqE8MTj08D2SZjqbFQ905fKzOvshDQ_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

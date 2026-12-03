@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helmut Lang: Buy the Wardrobe, Not the Lookbook | SpecSheet</title>
+    <meta name="description" content="Helmut Lang runs two doors at once: the Resort 2026 story and a permanent Wardrobe and denim system. The second door is where a first purchase belongs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 20 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Helmut Lang: Buy the Wardrobe, Not the Lookbook</h1>
+        <p>The Helmut Lang homepage opens on a lookbook and closes on a sale, which is the wrong order for anyone buying their first piece. Behind the Resort 2026 styling sits a smaller, more permanent system — a Wardrobe capsule, a denim line with its own fit guide, and a leather accessories shelf — and that system is the part the house is actually built on. Read the page backwards and the brand becomes far easier to buy from.</p>
+        <h2>Two Doors, and Only One of Them Opens on a Silhouette</h2>
+        <p>The seasonal door is labelled HOLIDAY/RESORT 2026 and exists to sell a mood: a scarf wrap top with a sheer tux skirt, satin, leather, a sculptural coat. The permanent door is the one labelled Wardrobe, and it sells the same few shapes in black and raw denim, season after season. A first order belongs behind the permanent door, because a piece styled for a January lookbook is chosen by whoever built the set, while a Wardrobe piece is chosen to survive a decade in a city.</p>
+        <h2>Start at the Denim Fit Guide, Not the New Arrivals</h2>
+        <p>The most useful sentence on the site is the one above the fit guide: <em>the right pair of jeans starts with the silhouette</em>. Helmut Lang sells denim in several cuts at once — wardrobe jeans in two very different washes, carpenter jeans, relaxed bootcut jeans — and the visual difference between them on a product grid is a matter of centimetres. Read the guide for the cut you already wear, not the cut the model wears, and only then open a product page. That single step removes most of the returns risk in the denim line.</p>
+        <h2>The Four Shelves Worth Learning</h2>
+        <table>
+            <thead><tr><th>Shelf</th><th>What sits on it</th><th>Buy from it when</th><th>Where it belongs</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Denim</td><td>Wardrobe Jeans, Carpenter Jeans, Relaxed Bootcut Jeans, Denim Shirt</td><td>You need one pair that actually fits</td><td>After the fit guide, before anything else</td></tr>
+            <tr>
+            <td>Tailoring and outerwear</td><td>Tuxedo Blazer Coat, Wardrobe Belted Blazer, Wardrobe Double-Breasted Blazer, Classic Overcoat, Fluid Trench Coat</td><td>You are replacing a coat, not adding one</td><td>The second purchase</td></tr>
+            <tr>
+            <td>Silk and occasion</td><td>Silk Voile Shirt, Scarf Wrap Top, Asymmetric Scarf Top, Asymmetric Satin Skirt, Sheer Tux Skirt</td><td>You have a specific evening in the calendar</td><td>Last, or never</td></tr>
+            <tr>
+            <td>Leather and accessories</td><td>Leather Jacket, Saddle Leather Jacket, Leather Moto Jacket, Bouee Bag, Crossbody Bag, Leather Case, Wardrobe Belt</td><td>One accent is enough</td><td>As the single purchase in an order</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8f5bnHxgcMK4Er5zMorr7tHzSUIURGEUDK5A9UrY4bT5gog9nXPGtFXbiYe5IflzQCxQeQelCBcHKUpkdsErHoEuVkeh8hLRNem3NQ_c_c&new=http%3A%2F%2Fwww.helmutlang.com" target="_blank" rel="sponsored nofollow noopener">Shop Helmutlang</a>.</p>
+        <h2>The Wardrobe Capsule Is the Value Argument</h2>
+        <p>The Wardrobe pieces are deliberately unremarkable — a belted blazer, a double-breasted blazer, a utility trouser, a belt, a jean. That is the point. A capsule is not cheaper piece by piece; it is cheaper per wear, because every item in it is designed to pair with the others rather than with one seasonal skirt. If you are buying a single Helmut Lang item, buy from this shelf, and buy the plainest thing on it. The wardrobe belt and the wardrobe jeans are the two pieces that make the rest of a wardrobe work.</p>
+        <h2>What the Sale Section Is Actually Telling You</h2>
+        <p>Black Friday labels run across the denim, the leather goods, the coats and the styled pieces, and the sale is organised by category rather than by size. That means the deepest markdowns sit in the categories the store over-bought, which in practice is outerwear and leather accessories — not the plain wardrobe pieces. If you have been waiting for a sculptural coat or a bouee bag, the sale page is where to look. If you want a pair of wardrobe jeans, the sale is unlikely to be the reason to buy them.</p>
+        <h2>How the Pieces Run</h2>
+        <p>The tailoring and the knitwear here are cut with room: pull-on wool trousers, a relaxed shirt, a high-neck bomber, a microfleece polo, a wool trucker. Two useful habits follow. First, resist sizing down out of vanity — a relaxed shirt cut to sit off the shoulder looks wrong when it is tight. Second, treat the trousers as the fit-critical purchase and the tops as the forgiving ones, which is the reverse of how most people shop and the reason so many wardrobes end up half right.</p>
+        <h2>Two Orders, Not One</h2>
+        <p>If the label is new to you, split the purchase. Order the denim alone, wear it for a week, and only then order the tailoring — the fit guide explains the cut but not how a rise sits on your frame, and denim is the one category where two centimetres decide whether a pair stays in rotation. The second order is also where you find out whether the sale page has the coat you wanted at a price that changes the decision. One order that tries everything at once produces returns; two orders that test one thing each produce a wardrobe.</p>
+        <h2>What to Skip</h2>
+        <p>Skip anything you would only wear with one other item in the same order. Skip the styled lookbook pieces bought as a set, because a scarf wrap top and a sheer tux skirt together are one outfit and separately are two awkward ones. Skip the second leather bag, and skip the seasonal colour — this house works in black, raw denim and one or two neutrals, and a fashion shade in a permanent shape is the most expensive compromise on the site.</p>
+        <h2>A Four-Piece Starting Point</h2>
+        <ul>
+            <li>One pair of jeans chosen through the fit guide, in the wash you would wear three times a week.</li>
+            <li>One Wardrobe blazer, plain, in the fabric that matches your climate rather than the lookbook.</li>
+            <li>One leather accent — the belt before the bag, because the belt is worn and the bag is carried.</li>
+            <li>Nothing in silk until the denim and the tailoring have earned their place in the rotation.</li>
+        </ul>
+        <blockquote><p>A lookbook sells you a season. A wardrobe sells you the next ten years of mornings.</p></blockquote>
+        <h2>The Order</h2>
+        <p>Denim, then a Wardrobe blazer or coat, then one leather accent, then — only if a date exists — a silk piece. That sequence is dull, and it is the one the site itself is arranged around once you stop reading the top of the page. Everything else on it is a variation on a slot you have already filled.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8f5bnHxgcMK4Er5zMorr7tHzSUIURGEUDK5A9UrY4bT5gog9nXPGtFXbiYe5IflzQCxQeQelCBcHKUpkdsErHoEuVkeh8hLRNem3NQ_c_c&new=http%3A%2F%2Fwww.helmutlang.com" target="_blank" rel="sponsored nofollow noopener">Shop Helmut Lang</a></p>
+        </div>
+        <p>The pieces and categories above were taken from the store at the time of writing; cuts, washes and sale participation change by season, so check the current product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Helmutlang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8f5bnHxgcMK4Er5zMorr7tHzSUIURGEUDK5A9UrY4bT5gog9nXPGtFXbiYe5IflzQCxQeQelCBcHKUpkdsErHoEuVkeh8hLRNem3NQ_c_c&new=http%3A%2F%2Fwww.helmutlang.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

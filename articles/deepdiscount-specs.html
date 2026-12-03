@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepDiscount: Shopping Box Sets, Labels and the $25 Threshold | SpecSheet</title>
+    <meta name="description" content="How to shop DeepDiscount: box sets against single titles, complete seasons priced side by side, label editions, vinyl, and the $25 free-shipping line.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 18 October 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>DeepDiscount: Shopping Box Sets, Labels and the $25 Threshold</h1>
+        <p>Discount media sites are usually shopped backwards. People arrive looking for one title, find it, buy it, and never notice that the same site sells the whole run of it for less than two single discs. DeepDiscount is worth approaching from the box set outwards: decide what you want to own in bulk, then use the single-title search to fill gaps. That order is what the site's own navigation implies — Collections, Fan Shops, Top 100 and Today's Deals all sit above the search box.</p>
+        <p>The second thing to understand is the shipping line. Free shipping starts at $25, which is deliberately close to the price of one box set and far above the price of one album. Almost every decision on this site is really a decision about how to reach $25 without buying something you did not want. A cart that lands at $23 is the most expensive cart on the site, because the shipping charge is the cost of the filler you were talked into.</p>
+        <h2>Box Sets Are the Product, Not the Upsell</h2>
+        <p>A Christmas Story 3-Film Collection at $24.98 is a single purchase that clears the shipping threshold on its own, which makes it the cleanest first order on the site. Collections in general do the work that a discount shop is supposed to do: they collapse three or five separate purchases into one line item. The trade-off is that you often get one film you would not have chosen, so a collection is worth it when the films inside it are ones you would rewatch, and not when it is cheaper than the one title you actually wanted. Three films you will watch twice beats five you will watch once.</p>
+        <h2>Complete-Series Maths for Television</h2>
+        <p>The South Park seasons are the clearest illustration of how the pricing works. Seasons 1–5 and 16–20 are both listed at $36.99, while 11–15 sits at $50.99. The lesson is not that one run is better value than another; it is that the per-season cost changes with the set, so the only sensible way to buy television is to price the run you want rather than to assume the bigger number means more episodes.</p>
+        <table>
+            <thead><tr><th>Pick</th><th>Listed price</th><th>Worth it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A Christmas Story 3-Film Collection</td><td>$24.98</td><td>You want one order that clears $25</td></tr>
+            <tr>
+            <td>South Park: Seasons 1–5</td><td>$36.99</td><td>You are starting from the beginning</td></tr>
+            <tr>
+            <td>South Park: Seasons 16–20</td><td>$36.99</td><td>You want the later run at the same money</td></tr>
+            <tr>
+            <td>South Park: Seasons 11–15</td><td>$50.99</td><td>The middle run is the one you will rewatch</td></tr>
+            <tr>
+            <td>The Greatest Show on Earth, Paramount Presents</td><td>$15.99</td><td>You want the label edition, not the bargain bin</td></tr>
+            <tr>
+            <td>48 Hrs., Paramount Presents</td><td>$14.99</td><td>A single title to push an order over the line</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1c6fG4vk0qm3hH8ouNNZE_aR3644RYyYeRdxsBQA3LqOQQDM4D_bCfdoK5ot6qXtsmy4ifAIqPm_bVyil1DfpIVVGtAOF65y1rLO6HH9A_c_c&new=http%3A%2F%2Fwww.deepdiscount.com" target="_blank" rel="sponsored nofollow noopener">Shop Deepdiscount</a>.</p>
+        <p>Read the table by the third column. The prices are close enough that the deciding factor is almost never the money — it is whether you will watch the run again or whether you are buying it because the number looked small.</p>
+        <h2>Label Editions Are a Different Purchase</h2>
+        <p>Paramount Presents titles — The Greatest Show on Earth at $15.99, 48 Hrs. at $14.99 — sit in the catalogue as label editions rather than as cheap catalogue filler. They are the right buy when the edition is the point, and the wrong buy when you simply want the film as cheaply as possible. Two of them together clears the $25 threshold, which is a better use of the shipping line than adding a fourth title you are indifferent to, and it is the pattern worth copying for any order that needs a nudge.</p>
+        <h2>Vinyl and CDs Are the Quiet Third Category</h2>
+        <p>Music is where the site is easiest to overspend, because individual prices look trivial: Imaginal Disk at $14.54, Carrie and Lowell at $13.85. Two records do not clear $25, so the temptation is to add a third, and a third is how a $28 order becomes a $45 one. The hedge is to pair music with a film you actually want, or to accept that the shipping charge is cheaper than the record you were about to add for the threshold.</p>
+        <h2>The MERRY Code and the Winter Sale</h2>
+        <p>The site-wide winter sale coupon is worth reading closely: an extra 15% off in-stock items with the code MERRY. In-stock is the operative phrase. A code that applies to what is on the shelf rewards buying what is available now rather than pre-ordering the thing you are most excited about, and it means the discount is best used on a cart you could ship today.</p>
+        <h2>What Not to Buy</h2>
+        <ul>
+            <li>A third title added only to reach $25. The shipping charge is smaller than the thing you did not want.</li>
+            <li>A complete-series set you have already seen once. Discount television is cheap because it is being bought twice.</li>
+            <li>A label edition as a gift for someone who just wants the film.</li>
+            <li>Two records instead of one record and a film you would actually rewatch.</li>
+            <li>Anything from Today's Deals at full attention. Check the Top 100 and the Fan Shops before assuming the deal rail is the floor.</li>
+            <li>A pre-order while the MERRY code is live. The discount applies to in-stock items.</li>
+        </ul>
+        <blockquote><p>The cheapest order on a discount site is not the one with the biggest saving. It is the one where every line is something you would have bought at full price.</p></blockquote>
+        <h2>Drama, Deals and the Deep Deal Grabber</h2>
+        <p>The seasonal drama collection is the section most worth a look if you are buying for someone else: it gathers titles that are easy to give and rarely wrong, and the prices there are pitched at gift level rather than collector level. The Deep Deal Grabber and More Deep Deals rotate, so the useful habit is to check them after you have built a cart rather than before — a deal rail is a way to improve an order, not a way to plan one.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1c6fG4vk0qm3hH8ouNNZE_aR3644RYyYeRdxsBQA3LqOQQDM4D_bCfdoK5ot6qXtsmy4ifAIqPm_bVyil1DfpIVVGtAOF65y1rLO6HH9A_c_c&new=http%3A%2F%2Fwww.deepdiscount.com" target="_blank" rel="sponsored nofollow noopener">Shop DeepDiscount</a></p>
+        </div>
+        <p>Start with the run you want to own, price the set, then use a single title to clear $25. That is the whole method, and it turns a site full of small numbers into a shop where the total at checkout is the only number that matters.</p>
+        <p style="font-size:13px;color:#888;">Deepdiscount 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1c6fG4vk0qm3hH8ouNNZE_aR3644RYyYeRdxsBQA3LqOQQDM4D_bCfdoK5ot6qXtsmy4ifAIqPm_bVyil1DfpIVVGtAOF65y1rLO6HH9A_c_c&new=http%3A%2F%2Fwww.deepdiscount.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

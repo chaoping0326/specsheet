@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross-Border Bus and Ferry Tickets: How to Choose the Route and the Time Slot | SpecSheet</title>
+    <meta name="description" content="A practical guide to picking a departure that survives the border: which mode fits the corridor, how to read a cross-border timetable, and which booking details decide the price on BusOnlineTicket.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Travel</div>
+    <div class="dateline">Published 9 November 2026</div>
+    <span class="chip">Travel</span>
+    <h1>Cross-Border Bus and Ferry Tickets: How to Choose the Route and the Time Slot</h1>
+        <p>The cheapest ticket on the wrong departure is still a bad ticket. That is the whole problem with cross-border travel in Malaysia and Singapore: the fare is visible, the queue is visible, and the delay at a checkpoint is not. BusOnlineTicket sells bus, KTM/ETS train and ferry seats across both countries, and the search results reward the traveller who chooses the route and the time before choosing the operator.</p>
+        <h2>Decide the mode before the route</h2>
+        <p>The same city pair can be a bus, a train or a boat, and each one fails differently. A bus from Kuala Lumpur to Malacca or to Johor Bahru runs on the road and keeps its schedule only as well as the traffic allows. The KTM ETS train from Kuala Lumpur to Ipoh, Butterworth or Alor Setar runs on rails and is far less exposed to a jam at the causeway. A ferry from Mersing or Kuala Besut to the islands, or from Penang to Langkawi, is the only way across the water and has no alternative when the sea turns.</p>
+        <p>So the order is corridor, then mode, then departure. Searching the destination first and the mode second is how people end up on a long bus ride for a journey the train covers faster, or on a boat when a bridge would have done.</p>
+        <h2>Read the timetable as a chain, not a time</h2>
+        <p>A departure time is when the vehicle leaves, not when you arrive. On a cross-border run you are buying a chain of links: reach the terminal, clear the counter or the gate, board, cross the border, clear immigration, and then cover the last stretch to the actual address. That last link is the one people forget. Build the arrival backwards from the appointment you have to keep, and put the buffer at the checkpoint rather than at the destination.</p>
+        <p>Two rules follow from that. Never book the last departure of the day for anything that matters, and never book a connection that assumes the border will be empty. A morning slot absorbs a delay; an evening slot passes it straight on to your hotel check-in.</p>
+        <h2>Route first, operator second</h2>
+        <p>The portal lists the busy corridors by name, which makes the shortlist easy. On the bus side: Kuala Lumpur to Malacca, Johor Bahru, Ipoh, Kota Bharu, Kuala Terengganu, Seremban and Alor Setar. On the ETS side: Kuala Lumpur to Ipoh, Butterworth, Alor Setar, Sungai Petani, Gemas, Batu Gajah and Bukit Mertajam. On the water: Mersing or Tanjung Gemok to Tioman, Kuala Besut to Perhentian, Penang to Langkawi, and Marina South Pier to St John or Kusu Island.</p>
+        <p>Within a corridor, the operator and the seat are what change — not the road. Compare the departure time and the drop-off point before you compare the fare, because a cheaper ticket that lands you at a terminal two kilometres from your hotel is not cheaper by the time you have paid for the last leg.</p>
+        <h2>The comparison that actually decides it</h2>
+        <table>
+            <thead><tr><th>Mode</th><th>Where it wins</th><th>Where it hurts</th><th>What to book</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Express bus</td><td>Direct city pairs, frequent departures, a seat you can pick on the layout</td><td>Traffic and the checkpoint queue</td><td>A morning departure, with the seat chosen rather than assigned</td></tr>
+            <tr>
+            <td>KTM ETS train</td><td>Predictable running times on the Kuala Lumpur–Ipoh–Butterworth–Alor Setar line</td><td>Fewer departures, and station to station only</td><td>A slot that leaves you daylight at the far end</td></tr>
+            <tr>
+            <td>Ferry</td><td>The only way to Tioman, Perhentian, Langkawi, St John and Kusu</td><td>Weather, and the last boat of the day</td><td>An early crossing, plus a plan B for the return</td></tr>
+            </tbody>
+        </table>
+        <p>Routes and live fares: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a0f6FG_ajx7adwomveZM3w4qkx0NnEs92mJpDKtvAomB6qCxlvW7dYALBmANyV5NdUb3adz7mu7BdEyE_bklWfU253VcPmCmx8T3s6vg_c_c&new=https%3A%2F%2Fwww.busonlineticket.com%2F" target="_blank" rel="sponsored nofollow noopener">Book on BusOnlineTicket</a>.</p>
+        <h2>Choosing the time slot</h2>
+        <p>Book the slot by what happens when it slips, not by what looks convenient on the clock. If the trip crosses the border, aim to clear it before the afternoon peak. If it involves a ferry, <strong>the first crossing of the day</strong> is the one with room to recover, and the last crossing is the one that strands you on the wrong island. If it is a night bus, accept that you are trading a hotel night for a schedule you cannot renegotiate.</p>
+        <h2>What the booking page gives you</h2>
+        <ul>
+            <li>Counter price matching, so the online fare is checked against the price at the counter.</li>
+            <li>Monthly promotions and a new-member reward, both listed on the offers page rather than at checkout.</li>
+            <li>BOT Miles on bus, ETS, KTM and ferry bookings, redeemable against a later ticket.</li>
+            <li>QR-code boarding, so the ticket lives on the phone instead of in a printout.</li>
+            <li>Reschedule and cancellation options on eligible tickets — check the condition before paying.</li>
+            <li>Payment by card, e-wallet, internet banking and Alipay, covering PayNow, GrabPay, Touch 'n Go, Boost, ShopeePay, Maybank2u, CIMB Clicks, RHB and Atome.</li>
+            <li>A professional help line, listed among the site's booking benefits, for corridors that do not appear in the results.</li>
+        </ul>
+        <p>One thing the homepage will not tell you: there is no fixed fare to quote. Prices appear per departure once you run a search, so the only number that matters is the one on the results page for your date and passenger count.</p>
+        <h2>Book in this order</h2>
+        <p>Pick the corridor, pick the mode, pick the departure, pick the seat, then pay. Add the return leg in the same session when the dates are fixed, because the return is where the good slots disappear first. Keep the booking number and the seat numbers — that is what the operator's staff will ask for at the gate, along with the QR code.</p>
+        <blockquote><p>The right departure is the one you would still choose if the ticket next to it cost exactly the same.</p></blockquote>
+        <h2>When the plan moves</h2>
+        <p>Plans move, and the difference between a recoverable change and a lost fare is usually the ticket condition, not the operator. Reschedule and cancel flows exist for eligible tickets, so read the condition on the results page before you pay, and buy the flexible option when the trip depends on someone else's schedule rather than your own.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a0f6FG_ajx7adwomveZM3w4qkx0NnEs92mJpDKtvAomB6qCxlvW7dYALBmANyV5NdUb3adz7mu7BdEyE_bklWfU253VcPmCmx8T3s6vg_c_c&new=https%3A%2F%2Fwww.busonlineticket.com%2F" target="_blank" rel="sponsored nofollow noopener">Search bus, train and ferry routes</a></p>
+        </div>
+        <p style="font-size:13px;color:#888;">BusOnlineTicket.com 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a0f6FG_ajx7adwomveZM3w4qkx0NnEs92mJpDKtvAomB6qCxlvW7dYALBmANyV5NdUb3adz7mu7BdEyE_bklWfU253VcPmCmx8T3s6vg_c_c&new=https%3A%2F%2Fwww.busonlineticket.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

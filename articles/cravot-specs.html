@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cravot hitch racks: choose by bike count, not price | SpecSheet</title>
+    <meta name="description" content="Cravot lists four hitch racks from $249 to $479 plus a repair stand. How to choose between the CyberRack E1, the folding MagRack X2 MAX and the discounted E2.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 24 October 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Cravot hitch racks: choose by bike count, not price</h1>
+        <p>A hitch rack is one of the few purchases where the cheap version is easiest to regret, because the failure mode is not cosmetic: it happens at motorway speed with two bikes hanging off the back. Cravot keeps its range deliberately small — a handful of racks between $249 and $479, plus a repair stand at $329 — so the decision is less about browsing than about answering two questions honestly. How many bikes travel at once, and how much of the year does the rack stay bolted to the car? Get either wrong and the money saved on the cheaper model gets spent again a season later.</p>
+        <h2>Start with the bike count, not the discount</h2>
+        <p>The page puts the CyberRack E1 (25) at $249 and the E2 (25) at $329, with the E2 carrying $120 off. The MagRack X2 MAX Foldable sits at $479, which makes it the most expensive rack on the page and the only one whose name advertises folding as the feature. That naming is the useful clue: the E1 and E2 are straightforward hitch racks, while the X2 MAX is built to come off and fold away. If the rack lives on the car from spring to autumn, folding buys you almost nothing and the $249 rack does the same job. If it comes off after every ride — shared car, tight garage, a reversing camera that matters — then the folding mechanism is the thing you are actually paying for.</p>
+        <h2>What the $120 off the E2 really changes</h2>
+        <p>The E2 (25) is shown at $329 with a $120 saving, and a $359 figure also appears on the page, which reads as the reference price the discount is measured against. Treat that honestly: a $120 cut on a rack that normally sits near $359 is a real reduction, but it does not make the E2 cheaper than the CyberRack E1 at $249. The gap between the two is $80, and the question is whether the E2 solves a problem the E1 does not — how many bikes it carries, how it clamps them, how easy it is to load alone. The page does not answer that in the headline; the product page does.</p>
+        <h2>Folding, weight and the hallway test</h2>
+        <p>A rack is stored more often than it is admired. Before choosing the X2 MAX over the cheaper fixed racks, walk the route the rack will take: from the hitch to the garage shelf, through the door width, past the bike it will sit next to. Folding racks solve that route, but they still weigh what they weigh, and lifting a folded rack off a receiver is a two-handed job on a wet evening. The honest test is the tenth time you do it in the rain: if that picture makes you sigh, buy the folding model; if it makes you shrug, save the money.</p>
+        <table>
+            <thead><tr><th>Model on the page</th><th>Format</th><th>Figure shown</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>CyberRack E1 (25) Hitch Bike Rack</td><td>Hitch rack, fixed format</td><td>$249.00</td></tr>
+            <tr>
+            <td>E2 (25)</td><td>Hitch rack, current promotion</td><td>$329 with $120 off; $359 also shown</td></tr>
+            <tr>
+            <td>MagRack X2 MAX Foldable Hitch Bike Rack</td><td>Folding hitch rack</td><td>$479.00</td></tr>
+            <tr>
+            <td>Plus</td><td>Rack listed alongside the X2 MAX</td><td>$479.00</td></tr>
+            <tr>
+            <td>Repair Stand</td><td>Workshop stand, limited stock</td><td>$329.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9b6ca7RP2yl6LJKREmlNinZS2Ko0cxG4dlP10lBk_aRPSMcJ_aNQitq55CQY30NJmDq5WqOsLFHrS_aR8wh4dr3dzJ7kM5EtkbYVpYPdw_c_c&new=https%3A%2F%2Fcravot.com" target="_blank" rel="sponsored nofollow noopener">Shop Cravot</a>.</p>
+        <h2>The repair stand is not an accessory</h2>
+        <p>The Repair Stand at $329 is the odd item on a page full of car racks, and it is flagged as limited stock. Its logic is different: a rack carries bikes, a stand lets you keep them worth carrying. If you already adjust gears, swap a chain or true a wheel at home, a stand converts an hour of kneeling on concrete into twenty minutes at working height, and it lasts through several cars and several racks. If you take the bike to a shop for everything, skip it — a stand earns its price only if maintenance happens in your garage. The stock note is worth respecting: items like this tend to disappear and return at a different price.</p>
+        <h2>Free shipping, a phone number and three policy pages</h2>
+        <p>Cravot states free shipping on every order and publishes a support line, (209) 600-7676, next to the promise that buying from the official site comes with guaranteed support. That combination matters: hitch racks fail on fit, not on fashion, and a call before ordering settles what a photograph cannot. The site also carries separate refund, shipping and warranty pages. Read the warranty page before you buy rather than after something cracks, and use the shipping page to check what happens if the rack arrives while you are away. Three policy pages in the footer suggest the seller expects fit problems.</p>
+        <h2>Five checks before you build a basket</h2>
+        <ul>
+            <li>Count the bikes that will actually travel together, including a child's bike, not the number you would like to carry.</li>
+            <li>Measure the folded or stored footprint against the shelf, hallway or cupboard where the rack will live.</li>
+            <li>Confirm the receiver on your vehicle against the rack's stated fit before ordering — the page sells racks, not adapters.</li>
+            <li>Decide how many months a year the rack stays mounted; that single answer separates the folding model from the fixed ones.</li>
+            <li>Read the warranty and refund pages, and note the support number, before the first ride rather than after it.</li>
+        </ul>
+        <blockquote><p>A rack you leave on because removing it is a chore is a rack you will quietly stop using.</p></blockquote>
+        <h2>What the homepage leaves out</h2>
+        <p>The page is strong on feeling — “Built For Every Journey”, “Strong, Compact & Easy”, a wall of rider testimonials under “Recommended by Riders” — and thin on the numbers that decide a purchase. There is no weight per rack, no stated bike limit, no receiver class, and no folded dimension anywhere in the headlines; the section that comes closest, “Start With Your Bike and Vehicle”, is advice rather than specification. Reviews are useful for one thing only: finding out whether other owners with your kind of car and your kind of bike were happy. Everything else has to be read off the individual product pages, and anything still unclear is a question for the phone line.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9b6ca7RP2yl6LJKREmlNinZS2Ko0cxG4dlP10lBk_aRPSMcJ_aNQitq55CQY30NJmDq5WqOsLFHrS_aR8wh4dr3dzJ7kM5EtkbYVpYPdw_c_c&new=https%3A%2F%2Fcravot.com" target="_blank" rel="sponsored nofollow noopener">Shop Cravot racks</a></p>
+        </div>
+        <p>The shortest route through the range: a rack that stays mounted all season points at the CyberRack E1 at $249; a rack that comes off weekly points at the folding MagRack X2 MAX at $479; the E2 at $329 is the middle answer and the one to compare spec by spec rather than by discount. Add the Repair Stand only if you service bikes yourself. Then check the receiver, the bike count and the warranty page in that order.</p>
+        <p style="font-size:13px;color:#888;">Cravot 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9b6ca7RP2yl6LJKREmlNinZS2Ko0cxG4dlP10lBk_aRPSMcJ_aNQitq55CQY30NJmDq5WqOsLFHrS_aR8wh4dr3dzJ7kM5EtkbYVpYPdw_c_c&new=https%3A%2F%2Fcravot.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

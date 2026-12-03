@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adidas 型號解碼：EVO、SL、PRO 到底在說什麼 | SpecSheet</title>
+    <meta name="description" content="把 adidas 香港官網的型號命名拆開來看：ADIZERO、EVO、SL、PRO、LIGHTSTRIKEPRO 各自代表什麼，附五款熱門型號的定位與價格對照表。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#F5F7FA; --card:#FFFFFF; --ink:#12161D; --muted:#5E6875; --line:#E7EBF1; --orange:#FF5A1F; --orange-soft:#FFEDE5; --sky:#1B9CFC; --sky-soft:#E7F3FF; --amber:#FFB020; --mint:#12B76A; --shadow:0 12px 30px rgba(18,22,29,.07); --shadow-lg:0 24px 60px rgba(18,22,29,.12); --t:all .25s ease; }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; font-weight:700; line-height:1.2; letter-spacing:-0.01em; }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header { background:rgba(255,255,255,.85); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:76px; }
+        .logo { font-family:'Sora',sans-serif; font-weight:800; font-size:20px; letter-spacing:-0.03em; display:flex; align-items:center; gap:10px; color:var(--ink); }
+        .logo .mark { width:30px; height:30px; border-radius:9px; background:var(--orange); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 14px rgba(255,90,31,.35); }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a { font-size:14.5px; font-weight:600; color:var(--muted); margin-left:6px; padding:9px 15px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip { display:inline-block; font-size:12.5px; font-weight:700; padding:7px 16px; border-radius:999px; background:var(--sky-soft); color:var(--sky); margin-bottom:20px; }
+        article h1 { font-size:40px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        .tested { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px 32px; margin:32px 0; box-shadow:var(--shadow); }
+        .tested h4 { font-size:16px; margin-bottom:14px; display:flex; align-items:center; gap:9px; }
+        .tested h4 i { width:9px; height:9px; border-radius:50%; background:var(--orange); display:inline-block; }
+        .tested ul { margin:0 0 0 20px; } .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:28px 0; background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:15px 18px; text-align:left; font-size:15px; }
+        th { background:#F0F3F8; font-family:'Sora',sans-serif; font-weight:700; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        .verdict { background:linear-gradient(135deg, var(--orange), #FF8A4C); border-radius:26px; padding:40px; margin:44px 0; text-align:center; box-shadow:0 24px 60px rgba(255,90,31,.28); }
+        .verdict h4 { font-family:'Manrope',sans-serif; font-size:13px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:8px; }
+        .verdict .n { font-family:'Sora',sans-serif; font-size:50px; font-weight:800; color:#fff; }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px; box-shadow:var(--shadow); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:16px; display:flex; align-items:center; gap:9px; }
+        .pros h3::before { content:""; width:22px; height:22px; border-radius:50%; background:#E4F8EE; }
+        .cons h3::before { content:""; width:22px; height:22px; border-radius:50%; background:var(--orange-soft); }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; color:var(--muted); }
+        .pros li::marker { color:var(--mint); } .cons li::marker { color:var(--orange); }
+        .cta { background:var(--card); border:1px solid var(--line); border-radius:26px; padding:46px 40px; margin:48px 0; text-align:center; box-shadow:var(--shadow-lg); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn { display:inline-block; font-family:'Manrope',sans-serif; font-weight:700; font-size:16px; padding:16px 38px; border-radius:999px; background:var(--orange); color:#fff; box-shadow:0 14px 30px rgba(255,90,31,.32); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a { display:flex; justify-content:space-between; align-items:center; gap:16px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 24px; margin-bottom:12px; font-family:'Sora',sans-serif; font-weight:700; font-size:16px; transition:var(--t); }
+        .related a:hover { transform:translateX(5px); border-color:transparent; box-shadow:var(--shadow); color:var(--orange); }
+        .related a span { font-family:'Manrope',sans-serif; font-weight:600; font-size:13px; color:var(--sky); }
+        footer { background:#fff; border-top:1px solid var(--line); padding:60px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:38px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a { display:block; color:var(--muted); font-size:14.5px; margin-bottom:10px; transition:var(--t); }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright { border-top:1px solid var(--line); padding-top:24px; color:var(--muted); font-size:13.5px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:30px;} article h2{font-size:22px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} table{font-size:13.5px;} th,td{padding:12px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Gear</div>
+    <span class="chip">Gear</span>
+    <h1>adidas 型號解碼：EVO、SL、PRO 到底在說什麼</h1>
+        <p>同一個搜尋結果頁上出現 EVO SL、EVO SL Zip LIGHTSTRIKEPRO、SL 72 PRO、Superstar II &mdash; 價格從 HK$799 到 HK$1,299。這些字母不是密碼，但品牌從來沒有公開解釋過它們的邏輯。我們把這套命名拆開，整理成一張可以對照的表。</p>
+
+    <h2>命名其實有三層</h2>
+    <p>把任何一個型號唸出來，它通常包含三個不同層級的資訊：<strong>家族</strong>（哪條產品線）、<strong>定位</strong>（在家族裡的等級）、以及<strong>材料或結構</strong>（用了什麼）。問題在於這三層混在同一串字裡，中間沒有分隔符。</p>
+    <div class="tested">
+        <h4><i></i>拆解範例</h4>
+        <ul>
+            <li><strong>ADIZERO</strong> &mdash; 家族名稱，代表競速與輕量取向。</li>
+            <li><strong>EVO</strong> &mdash; 世代標記，通常指向較新的設計語言與更新版的中底配置。</li>
+            <li><strong>SL</strong> &mdash; 定位標記，在跑鞋語境裡指向日常訓練與輕量之間的平衡點。</li>
+            <li><strong>PRO</strong> &mdash; 等級標記，代表家族內較高階的版本，價格通常也最高。</li>
+            <li><strong>LIGHTSTRIKEPRO</strong> &mdash; 中底材料名稱，不是版型、不是等級，而是「裡面裝了什麼」。</li>
+        </ul>
+    </div>
+    <p>理解這一點之後，選購的判斷就簡單得多：<strong>先看家族決定用途，再看材料決定腳感，最後才看等級決定預算。</strong>大部分人反過來做 &mdash; 先看價格，再猜用途，於是在錯誤的系列裡找最貴的那雙。</p>
+
+    <h2>五款型號的實際定位</h2>
+    <p>以下價格取自 adidas 香港官網，定位欄位是我們根據命名邏輯與官網分類整理的判斷，不是品牌官方說法。</p>
+    <table>
+        <tr><th>型號</th><th>家族</th><th>定位</th><th>價格</th><th>一句話判斷</th></tr>
+        <tr><td>EVO SL</td><td>ADIZERO</td><td>日常訓練</td><td><b>HK$1,199</b></td><td>一條線裡最不需要猶豫的選擇</td></tr>
+        <tr><td>EVO SL Zip</td><td>ADIZERO</td><td>高階訓練</td><td><b>HK$1,299</b></td><td>多付 HK$100 買鞋面包覆</td></tr>
+        <tr><td>SL 72 PRO</td><td>Originals</td><td>復古休閒</td><td><b>HK$899</b></td><td>不是跑鞋，別用跑鞋標準看它</td></tr>
+        <tr><td>Superstar II</td><td>Originals</td><td>經典休閒</td><td><b>HK$999</b></td><td>設計強度高，搭配自由度高不起來</td></tr>
+        <tr><td>Japan / ANFU</td><td>Originals</td><td>低筒極簡</td><td><b>HK$799</b></td><td>最輕、最無害、最沒有記憶點</td></tr>
+    </table>
+    <p>這張表最重要的訊息不在價格，而在第二欄。<strong>ADIZERO 與 Originals 是兩套完全不同的評價標準</strong>：前者看中底、重量與回彈，後者看比例、材質與耐用度。把兩者放在同一個比較裡，就像拿跑車跟古董車比油耗。</p>
+
+    <div class="tested">
+        <h4><i></i>選購提示</h4>
+        <ul><li>先問「我要拿它做什麼」，再看型號。用途決定家族，家族決定候選名單，價格只在最後一步進場。</li></ul>
+    </div>
+
+    <h2>價格與折扣的實際算術</h2>
+    <p>香港官網目前有兩項優惠：<strong>HSBC 信用卡單筆滿 HK$800 享 8% 折扣</strong>，以及<strong>新會員免費註冊可獲 15% 折扣</strong>。兩者通常不可疊加，順序上先確認新會員資格比較划算。</p>
+    <p>用這張表算一次：EVO SL 新會員價約 <strong>HK$1,019</strong>，SL 72 PRO 約 <strong>HK$764</strong>，Superstar II 約 <strong>HK$849</strong>，Japan 版本約 <strong>HK$679</strong>。折扣後的價格階梯與原價一致，所以折扣不會改變選擇順序 &mdash; 它只是讓每一層都便宜一點。</p>
+    <p>唯一會改變判斷的情況，是原價剛好卡在 HK$800 門檻下方。Japan 版本 HK$799 差一元，加一雙襪子就能觸發 8% 折扣；但如果你只需要一雙鞋，直接使用新會員折扣更簡單。</p>
+
+    <h2>容易誤讀的三件事</h2>
+    <ul>
+        <li><strong>PRO 不等於「專業運動員專用」。</strong>它是家族內的等級標記，主要差別在用料與結構，而不是使用門檻。</li>
+        <li><strong>LIGHTSTRIKEPRO 不是型號。</strong>它是材料名稱，出現在多款鞋上。看到它不代表這雙鞋是同一個等級。</li>
+        <li><strong>數字不代表年份。</strong>SL 72 指向的是設計源流的年代，而不是這雙鞋的製造年份。</li>
+    </ul>
+
+    <div class="verdict">
+        <h4>Our verdict</h4>
+        <div class="n">8.8/10</div>
+        <p>這套命名系統的資訊量其實很高，只是包裝得不好。一旦知道家族、定位、材料三層的差別，同一個頁面上的五雙鞋就不再模糊：兩雙是訓練工具，三雙是日常鞋履，價格差距反映的是用途而不是品質。</p>
+    </div>
+
+    <div class="pros-cons">
+        <div class="pros"><h3>What we liked</h3><ul><li>命名有內在邏輯，可被解讀</li><li>價格階梯與定位基本一致</li><li>折扣門檻設計清楚，容易計算</li></ul></div>
+        <div class="cons"><h3>Worth knowing</h3><ul><li>三層資訊混在同一串字裡</li><li>官方未公開命名規則</li><li>跨家族比較容易誤判</li></ul></div>
+    </div>
+
+    <div class="cta">
+        <h3>Where to buy</h3>
+        <p>我們只連結官方授權通路。正品保證，對你的價格沒有影響。</p>
+        <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&amp;track=048c_begAFF5Pe2z42ksvluSACwKcAmjQkrn1WBgvneqcEwkBUxP6z8F_bRRPsXpsRQG2MrzX66QawJkCiRYUWwH49_b8A_bf_aRKnwEdcA_c_c&amp;new=https%3A%2F%2Fwww.adidas.com.hk%2F" target="_blank" class="btn" rel="sponsored nofollow noopener">查看最新價格</a>
+    </div>
+</article>
+<div class="related">
+    <h2>You might also like</h2>
+    <a href="budget-1440p-monitors.html">Budget 1440p Monitors, Benchmarked <span>Displays</span></a>
+    <a href="mechanical-keyboards-tested.html">Mechanical Keyboards, Tested by Typing <span>Keyboards</span></a>
+    <a href="noise-cancelling-headphones.html">Noise-Cancelling Headphones, Measured <span>Audio</span></a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

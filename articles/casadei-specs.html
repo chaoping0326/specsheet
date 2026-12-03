@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casadei: scegliere lo stivale e il tacco giusto per l'occasione | SpecSheet</title>
+    <meta name="description" content="Sopra il ginocchio, al polpaccio o pump: come orientarsi tra Blade, Nadja e Mammouth, leggere i mezzi numeri e valutare la selezione in saldo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Footwear</div>
+    <div class="dateline">Published 22 October 2026</div>
+    <span class="chip">Footwear</span>
+    <h1>Casadei: scegliere lo stivale e il tacco giusto per l'occasione</h1>
+        <p>Il primo errore, quando si compra un paio di scarpe alte online, non è scegliere il tacco sbagliato: è scegliere la lunghezza sbagliata. Uno stivale sopra il ginocchio e uno stivaletto al polpaccio rispondono a due esigenze diverse, si portano con due guardaroba diversi e, soprattutto, richiedono due misure diverse del polpaccio. Casadei lavora su entrambe le famiglie – Blade Nomad Over The Knee, Blade Nomad Boot, Mammouth Boot – più le pump e i sandali. Partire dalla lunghezza, e non dal modello, dimezza il tempo di scelta.</p>
+        <h2>Prima l'occasione, poi il tacco</h2>
+        <p>Un tacco alto si giustifica in tre situazioni: una serata seduta, un evento fotografico, un ufficio dove si sta in piedi poco. Fuori da queste, il tacco diventa un oggetto che si porta in mano a metà serata. Vale la pena decidere prima se il paio servirà per camminare o per stare: nel primo caso conviene uno stivaletto con tacco pieno o un sandalo con plateau, nel secondo una pump. La differenza non è estetica, è la distanza che si è disposti a percorrere dal taxi alla porta. Se la risposta è «poca», il tacco pieno è la scelta giusta e non c'è nulla da giustificare.</p>
+        <h2>Tre famiglie, tre diverse misure da controllare</h2>
+        <p>La famiglia Blade dà il nome a buona parte dei modelli – Blade Nomad Over The Knee, Blade Nomad Boot, Blade Kitana Pump, Blade Goldfinger Pump – e si riconosce per una costruzione che torna in più stagioni. La linea Nadja raccoglie pump e sandali, con varianti Shiny e On Fire Tiffany. La Mammouth è lo stivale pieno, proposto in forest, nero e bianco. Ognuna ha una misura critica: il polpaccio per lo stivale alto, il collo del piede per la pump, la caviglia per lo stivaletto.</p>
+        <table>
+            <thead><tr><th>Occasione</th><th>Modello da guardare</th><th>Cosa verificare prima</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Serata elegante, si sta seduti</td><td>Blade Kitana Pump, Blade Goldfinger Pump</td><td>Altezza del tacco e vestibilità del collo del piede</td></tr>
+            <tr>
+            <td>Inverno in città, si cammina</td><td>Blade Nomad Boot, Mammouth Boot</td><td>Circonferenza del polpaccio e suola</td></tr>
+            <tr>
+            <td>Gonna o abito sopra il ginocchio</td><td>Blade Nomad Over The Knee</td><td>Tenuta della gamba: non deve scendere camminando</td></tr>
+            <tr>
+            <td>Cerimonia estiva</td><td>Nadja Shiny Sandal</td><td>Cinturino alla caviglia e plateau</td></tr>
+            <tr>
+            <td>Serata con tacco alto ma stabile</td><td>Nadja On Fire Tiffany Pump</td><td>Altezza reale e appoggio del tallone</td></tr>
+            <tr>
+            <td>Ufficio, uso frequente</td><td>Nadja Shiny Pump</td><td>Comfort dopo due ore in piedi</td></tr>
+            <tr>
+            <td>Look monocromatico</td><td>Mammouth Boot bianco o nero</td><td>Come si comporta la tomaia con l'uso quotidiano</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5ffan_bXGhiA8aU4ko_b2ApLIK8a_bAOhyt_aS5wncIfEXaaH3fUb59zNWrndAHNRxSQ1wRWPfL18npsCzuZ5iT34DmugeixOb8YBnwOkQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">Shop Casadei</a>.</p>
+        <h2>Il mezzo numero conta più del numero</h2>
+        <p>Il sito propone le taglie dal 5 al 9.5 con i mezzi numeri, e questa è l'informazione più utile di tutta la scheda. In una scarpa col tacco il mezzo numero cambia l'appoggio: se il piede scivola in avanti, il peso finisce sulle dita e la scarpa diventa inutilizzabile dopo un'ora. Meglio un mezzo numero in meno se il tallone esce, un mezzo in più se le dita toccano la punta. Se siete tra due misure, scegliete quella che tiene il tallone, non quella che sembra più comoda da nuova.</p>
+        <h2>Leggere il saldo senza farsi ingannare</h2>
+        <p>La pagina segnala una selezione con sconti fino al 40% sui modelli della stagione. Nel listino consultato i prezzi vanno da 437,50 a 1.725 dollari, e i valori più bassi corrispondono agli articoli in saldo: è la ragione per cui due modelli simili possono stare a 400 e a 1.500. Prima di acquistare, verificate se il prezzo pieno è ancora indicato accanto a quello scontato e se la taglia disponibile è la vostra: un saldo su una taglia sbagliata non è un affare, è una restituzione.</p>
+        <h2>Made in Italy e heritage: cosa cambia davvero</h2>
+        <p>Il sito dedica una sezione al Made in Italy e una all'heritage del marchio, oltre a una pagina intitolata al mondo di Casadei. Per chi compra, queste pagine servono a due cose concrete: capire se un modello appartiene a una linea storica, quindi pensata per restare in produzione, e sapere che la scarpa è costruita in Italia, il che influisce sulla possibilità di ripararla invece di sostituirla. Non servono, invece, a giustificare da sole un prezzo: quello lo fa la costruzione, che si giudica in mano. Un paio che si può risuolare e ritacchettare vale più di un paio che dopo due stagioni va buttato, anche se il primo costa il doppio.</p>
+        <h2>Cura: le tre cose che allungano la vita del paio</h2>
+        <p>Ruotare i tacchi è la prima: un paio portato due giorni di fila si consuma più di due paia portati a giorni alterni. La seconda è il tacco: quando lo strato di gomma sotto il tacco si consuma in modo asimmetrico, la scarpa cammina storta e va rifatto subito, non a fine stagione. La terza è la forma: riporre lo stivale alto con un supporto evita che la gamba si pieghi e si crepi lungo la piega. Sono tre abitudini, non tre prodotti.</p>
+        <ul>
+            <li>Scegliere la lunghezza dello stivale prima del modello.</li>
+            <li>Misurare il polpaccio per lo stivale alto e il collo del piede per la pump.</li>
+            <li>Provare il mezzo numero in meno e in più prima di decidere.</li>
+            <li>Controllare se il prezzo pieno è indicato accanto a quello in saldo.</li>
+            <li>Verificare la disponibilità della propria taglia prima di innamorarsi del modello.</li>
+            <li>Far rifare il tacco appena si consuma in modo asimmetrico.</li>
+        </ul>
+        <blockquote><p>Un tacco giusto è quello che si dimentica di avere ai piedi: tutto il resto è una scelta di lunghezza.</p></blockquote>
+        <h2>In sintesi</h2>
+        <p>Per camminare, uno stivaletto della famiglia Blade Nomad o la Mammouth; per stare seduti, una pump Blade o Nadja; per l'estate, il sandalo Nadja. Se il budget è la variabile principale, partite dalla selezione in saldo e verificate la taglia prima del prezzo. Se invece dovete scegliere un solo paio per molte occasioni, lo stivaletto al polpaccio è la scelta più flessibile: si porta con pantaloni, con gonna e con abito, e non richiede la misura del polpaccio dello stivale alto.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5ffan_bXGhiA8aU4ko_b2ApLIK8a_bAOhyt_aS5wncIfEXaaH3fUb59zNWrndAHNRxSQ1wRWPfL18npsCzuZ5iT34DmugeixOb8YBnwOkQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">Vai allo shop Casadei</a></p>
+        </div>
+        <p>I prezzi citati sono quelli del listino internazionale in dollari consultato sul sito in versione en-US al momento della ricerca, e cambiano con la stagione, la valuta e la selezione in saldo. Verificate prezzo, taglia disponibile e condizioni di reso sulla scheda del singolo modello prima di ordinare.</p>
+        <p style="font-size:13px;color:#888;">Casadei 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5ffan_bXGhiA8aU4ko_b2ApLIK8a_bAOhyt_aS5wncIfEXaaH3fUb59zNWrndAHNRxSQ1wRWPfL18npsCzuZ5iT34DmugeixOb8YBnwOkQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

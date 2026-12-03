@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F-Secure: match the plan to the incident, not the list | SpecSheet</title>
+    <meta name="description" content="Three products, one free tool: choosing between F-Secure Total, Internet Security and Scam Protection by naming the problem and counting devices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Software</div>
+    <div class="dateline">Published 1 November 2026</div>
+    <span class="chip">Software</span>
+    <h1>F-Secure: match the plan to the incident, not the list</h1>
+        <p>Security software is sold like insurance and bought like a panic. The F-Secure front page is built to interrupt that: before any plan appears it names what it defends against — malware, scams, cyber threats, tracking and surveillance — and only then offers three products. Reading it in that order turns a vague worry into a shortlist, because each product answers one of those sentences rather than all of them at once.</p>
+        <h2>Name the incident, not the product</h2>
+        <p>Before opening a pricing page, write down the last thing that actually worried you. Was it a text message asking you to confirm a delivery, a link that looked like your bank, a warning that your device was infected, or the feeling that everything you search for follows you into an advert? Those are four different problems and they do not live in the same product. The site's own headings are the map: <em>Defend against malware, scams, and cyber threats</em> covers the first three, <em>Protect your online activities from tracking and surveillance</em> covers the fourth.</p>
+        <h2>Three products, three jobs</h2>
+        <p>The range is short enough to read in full, which is unusual in this category. The shortlist looks like this.</p>
+        <table>
+            <thead><tr><th>Product</th><th>What the page positions it for</th><th>Buy it if</th><th>Skip it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>F-Secure Total</td><td>All of the above, across several devices</td><td>A laptop, a phone and at least one more device in the household</td><td>You will only install it on the machine you are typing on</td></tr>
+            <tr>
+            <td>F-Secure Internet Security</td><td>Malware, scams and threats on the device you use</td><td>One computer carries the risk and the rest is already covered</td><td>You also want the tracking and surveillance side</td></tr>
+            <tr>
+            <td>F-Secure Scam Protection</td><td>Scam messages and fraudulent contact specifically</td><td>The worry is a message, not a virus</td><td>You have no plan for the device itself</td></tr>
+            <tr>
+            <td>F-Secure Deepfake Detector</td><td>A free tool for checking whether an image or video is AI-made</td><td>You were sent something and you are not sure</td><td>You want ongoing cover rather than a single check</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ed3eylLFBfjlMj_b15P3umhscLxFI7S9ohzRczN8x0JON56N1P_bALlwx0yb9ODLod6w_bnYsL0SobmmseYbMCB_aX6TBD59fWR9GweuLQ_c_c&new=https%3A%2F%2Fwww.f-secure.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop F Secure</a>.</p>
+        <h2>Count the devices before you choose a tier</h2>
+        <p>The most expensive mistake in this category is buying a multi-device product for one device, or a single-device product for a household. Total is described as protection across multiple devices, and it only makes sense if you install it on all of them; an unprotected laptop on the same home network undoes the point of the phone being covered. Count first: the phone, the tablet, the computer you work on, the one in a drawer, and anyone else's device you are paying for. That number, not the feature list, decides the tier.</p>
+        <p>The page promises that online security is made easy, and for the purchase that is true. The part that is not easy is the second evening: installing it everywhere, signing the household in, and remembering which device was left out. A plan is only as strong as the device you forgot, which is why the count is worth doing on paper before the comparison begins.</p>
+        <h2>Use the free tool before you pay for anything</h2>
+        <p>The most useful entry point on the site costs nothing: a Deepfake Detector, presented at the top of the page as a new free tool. If what sent you looking was a video or a photograph someone sent you, put it through the tool first. It will not tell you whether your laptop is infected and it is not a substitute for a plan, but it answers the question that started the search — which is worth doing before a checkout page answers a different one.</p>
+        <h2>Choose the country before you read a price</h2>
+        <p>The first thing the site asks is which country you are in. That is not a cookie banner: the choice sets currency, price, billing and the support channel, and the figures visible before choosing may not be the ones you end up paying. Pick the country first, then read the number. If you move between two countries, decide which one will be billing you for the next twelve months, because switching later is a cancellation and a new purchase rather than a preference.</p>
+        <h2>The partner report is aimed at you too</h2>
+        <p>F-Secure publishes a Scam Intelligence and Impacts Report 2026 for partners, and the consumer version of its finding is worth keeping: a modern scam does not look criminal, it looks like marketing. That is why scam protection is the feature to prioritise when you are buying only one thing, and why malware cover alone is a half-answer to a problem that now arrives as a message rather than as a file. It is also the reason to check the free tool before choosing a tier: the message is the attack, and the file is only what comes next.</p>
+        <ul>
+            <li>The last incident, written down, before any product name.</li>
+            <li>The number of devices, before the tier.</li>
+            <li>Whether the country version matches the country you will be billed in.</li>
+            <li>Whether a free check already answers your question, so you do not buy for the wrong reason.</li>
+            <li>The renewal terms as printed on the page, before the first payment.</li>
+        </ul>
+        <blockquote><p>A plan installed on one device is not protection. It is one protected device standing next to an unprotected one.</p></blockquote>
+        <h2>What I would not pay for</h2>
+        <p>A second product that overlaps with the first. A subscription for a device you do not use daily. A tier chosen because its feature list was longest, before you knew which of the four sentences was your problem. And a purchase made in the hour after a suspicious message: that hour is the worst moment to compare plans, and a plan chosen in it tends to be the most expensive one, because fear compares nothing. That is exactly why the free tool sits at the top of the page and the country selector comes before the prices.</p>
+        <h2>An order that holds for a year</h2>
+        <p>Write the incident, count the devices, open the country version, choose the product that covers the incident, and install it on every device you counted, on the same evening. Then put the renewal date in the calendar with a reminder a month early, because the only thing worse than choosing the wrong tier is paying for the right one twice.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ed3eylLFBfjlMj_b15P3umhscLxFI7S9ohzRczN8x0JON56N1P_bALlwx0yb9ODLod6w_bnYsL0SobmmseYbMCB_aX6TBD59fWR9GweuLQ_c_c&new=https%3A%2F%2Fwww.f-secure.com%2F" target="_blank" rel="sponsored nofollow noopener">Explore F-Secure</a></p>
+        </div>
+        <p>Prices and plan names change, so the figure that applies is the one on your country's page at checkout. The order does not change: incident, devices, country, product. <strong>Choose the sentence you need answered and the plan chooses itself.</strong></p>
+        <p style="font-size:13px;color:#888;">F Secure 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ed3eylLFBfjlMj_b15P3umhscLxFI7S9ohzRczN8x0JON56N1P_bALlwx0yb9ODLod6w_bnYsL0SobmmseYbMCB_aX6TBD59fWR9GweuLQ_c_c&new=https%3A%2F%2Fwww.f-secure.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusto: When Payroll Deserves to Leave the Spreadsheet | SpecSheet</title>
+    <meta name="description" content="The signals that a homemade payroll has stopped working, the files to assemble before switching, and how to compare tiers without being sold the top one.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 8 October 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Gusto: When Payroll Deserves to Leave the Spreadsheet</h1>
+        <p>Nobody decides to change payroll on a good day. The decision usually arrives during a bad one: a direct deposit that did not clear, a contractor who was paid as an employee, a tax notice that no one can explain. By then the spreadsheet has been quietly failing for months, and the reason is always the same — payroll is a process with deadlines, and a spreadsheet has no memory of them. Gusto's pitch is built around that gap, and the interesting question is not whether the software is good but whether your current setup has already crossed the line.</p>
+        <h2>The Signals You Are Past the Line</h2>
+        <p>Three situations are decisive. The first is a second state: the moment you employ someone who lives somewhere else, tax registration stops being a one-off task. The second is a second worker type, meaning contractors alongside employees, because misclassification is the most expensive administrative mistake a small company makes. The third is the point where one person is the only person who understands the spreadsheet, which is a risk rather than a process.</p>
+        <table>
+            <thead><tr><th>Signal</th><th>What it is costing you</th><th>What to check before switching</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Employees in more than one state</td><td>Registration and filing in each jurisdiction</td><td>Which states the platform handles end to end</td></tr>
+            <tr>
+            <td>Contractors and employees together</td><td>Misclassification and paperwork errors</td><td>How contractor payments are recorded separately</td></tr>
+            <tr>
+            <td>One person knows the spreadsheet</td><td>Every pay run is a single point of failure</td><td>Whether the setup can be documented and shared</td></tr>
+            <tr>
+            <td>Hours tracked on paper</td><td>Reconciliation before every pay run</td><td>Whether time tracking feeds payroll directly</td></tr>
+            <tr>
+            <td>Benefits handled by email</td><td>Enrolment windows quietly missed</td><td>If benefits enrolment sits in the same system</td></tr>
+            <tr>
+            <td>Pay runs take an afternoon</td><td>A day a month, plus the errors it hides</td><td>What the first two cycles realistically require</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=95ecEFE_aZHOm3ffbfkOGX_aA05xgL_bUVkfN7Ua_bNL9SmemXFPwxD5B8rQCgsnMq4eXA6UvZUZifV_azVb_a4H9PzXqDNt3vocgGpfps3A_c_c&new=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gusto</a>.</p>
+        <p>Two of these rows describing your company is enough to justify the switch. Six describing your company means the switch is late.</p>
+        <h2>What to Gather First</h2>
+        <p>Switching payroll is mostly a data exercise, and the data lives in more places than you expect: the current payroll reports, each employee's tax forms, bank details, benefit elections, and any state registrations you have accumulated. Gather all of it before the trial rather than during it, because the trial is where you find out what is missing. Companies that switch badly are almost always companies that discovered a gap on the day the first pay run was due.</p>
+        <h2>Payroll in Five Minutes, Later</h2>
+        <p>The page advertises running payroll in five minutes flat, and every honest review of any payroll product says the same thing: the first cycles are never fast. Setup, opening balances and the first set of filings take the time they take. The five-minute figure is a statement about the steady state, so judge the product on the third or fourth run. If the routine run is still slow after that, the problem is the data feeding it, not the software.</p>
+        <h2>The Modules You Actually Need</h2>
+        <p>Gusto presents hiring tools, onboarding, time tracking, benefits and compliance support as one platform, which is convenient and also a sales technique. A company of four does not need all of it on day one. What a small company does need is a pay run that cannot be forgotten, a record of who was paid what, and a way to add someone without rebuilding the sheet. Everything else is a second-order improvement, and each module you switch on adds a system to keep current.</p>
+        <h2>Comparing Tiers Without Being Upsold</h2>
+        <p>The site offers a plan comparison and a route to talk to sales. Use both, in that order, and take a specific list of questions to the conversation rather than an open-ended enquiry. Ask what the tier you are considering does not include, what happens at renewal, and what it costs to add a state or an employee mid-year. A sales conversation with no questions ends with the middle tier and a feature you will never open.</p>
+        <h2>Four Things to Confirm in Writing</h2>
+        <ul>
+            <li>Which states are covered for registration and filing.</li>
+            <li>How contractor payments are separated from employee payroll.</li>
+            <li>What the first two pay cycles involve, and who does what.</li>
+            <li>What the renewal price is, not just the introductory one.</li>
+        </ul>
+        <h2>What Not to Do</h2>
+        <p>Do not run the old spreadsheet and the new system in parallel for a quarter, because two sources of truth is how errors become permanent. Do not migrate mid-quarter if you can avoid it, since opening balances get messy. Do not switch to save a monthly fee if the switch costs you two days of unbilled work. And do not assume the software handles compliance for you: the page lists compliance tools, not a guarantee that everything is filed for you in every state.</p>
+        <h2>The Cost Nobody Adds Up</h2>
+        <p>Switching costs are quoted in monthly fees and felt in hours. Add the day spent exporting data, the two cycles of parallel checking, and the week of answering questions from employees about a payslip that looks different. Those hours are the real price, and they are worth paying once. They are not worth paying every eighteen months, because a company that keeps switching to save a small monthly amount ends up spending more on switches than on payroll.</p>
+        <p>There is one more line in that column that nobody prices: your bookkeeper. If the accountant already receives a report that reconciles cleanly every month, ask what the new system exports before you sign anything. A cheaper platform that produces a file nobody can reconcile is more expensive than the one you already have, and the discovery is usually made in the fourth month.</p>
+        <blockquote><p>Payroll is not hard because the maths is hard. It is hard because it cannot be late, and a spreadsheet does not know what day it is.</p></blockquote>
+        <h2>The Switch, in Order</h2>
+        <p>Name the signals that apply to you, gather the data, run the comparison, and ask sales the four questions above. Then pick a pay period boundary, do one clean cutover, and keep the old records read-only rather than live. The page's own framing — five hundred thousand businesses, five-minute payroll — is a claim about scale, not about your first month. Plan the first month properly and the promise has a chance of becoming true in the second.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=95ecEFE_aZHOm3ffbfkOGX_aA05xgL_bUVkfN7Ua_bNL9SmemXFPwxD5B8rQCgsnMq4eXA6UvZUZifV_azVb_a4H9PzXqDNt3vocgGpfps3A_c_c&new=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gusto</a></p>
+        </div>
+        <p>Plans and fees change, so compare the current tiers and confirm the renewal terms before you switch.</p>
+        <p style="font-size:13px;color:#888;">Gusto 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=95ecEFE_aZHOm3ffbfkOGX_aA05xgL_bUVkfN7Ua_bNL9SmemXFPwxD5B8rQCgsnMq4eXA6UvZUZifV_azVb_a4H9PzXqDNt3vocgGpfps3A_c_c&new=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

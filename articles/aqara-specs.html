@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqara: Buy the Hub Before the Lock, Then Add One Camera | SpecSheet</title>
+    <meta name="description" content="Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for later.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 1 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Aqara: Buy the Hub Before the Lock, Then Add One Camera</h1>
+        <p>Buy the hub before the lock. That one ordering decision prevents most of the regret in a smart-home build, because every device on this page is worth more once something is holding the automations together. The shop is arranged around locks, cameras, sensors and heating, and those categories are not alternatives to each other. They are stages, and the first stage is the one most people skip.</p>
+        <h2>The Hub Is the First Purchase, Not the Last</h2>
+        <p>Hub M3 at $159.99 is what turns a shelf of gadgets into a system: it gives every device one place to report and one place for the automations to live. A lock that reports to a hub can turn on a light; a lock without one is a lock with a phone app. The thermostat is the second consideration here, because its own name puts hub duty in the product - if heating is already on your list, compare the Thermostat Hub W200 at $159.99 against a separate hub instead of buying both on assumption.</p>
+        <h2>Locks: U400 and U600</h2>
+        <p>Smart Lock U400 at $269.99 is the flagship on this page, and the U600 is the other lock listed - its price and stock sit on its own product page rather than the front one, so check there before assuming the two are interchangeable. The practical difference between any two locks is rarely the app: it is whether the lock replaces the deadbolt you have or needs a new bore, and whether the door frame lines up with the strike without a carpenter. The store also publishes guidance on resetting a lock and changing a code, which matters more than it sounds - a code you have forgotten should never become a service call.</p>
+        <h2>Cameras and Doorbells: Wired or Not</h2>
+        <p>Doorbell Camera G400 is listed as wired at $99.99, and that word decides the installation: wired means it draws power from existing doorbell wiring, which is cheaper to live with and impossible if there is no wiring to draw from. Camera Hub G5 Pro at $199.99 carries hub duty in its name, so it can anchor a small setup on its own; Camera G100 and Camera Hub G2H Pro fill the cheaper and indoor ends of the same shelf. Buy one camera for the door and one for the room you worry about, not four for a coverage map you will never look at.</p>
+        <h2>The First Four Devices</h2>
+        <table>
+            <thead><tr><th>Device</th><th>Price</th><th>What it solves</th><th>Add it after</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hub M3</td><td>$159.99</td><td>Holds the automations together</td><td>Nothing - start here</td></tr>
+            <tr>
+            <td>Smart Lock U400</td><td>$269.99</td><td>Keyless entry, codes you control</td><td>The hub</td></tr>
+            <tr>
+            <td>Doorbell Camera G400 (Wired)</td><td>$99.99</td><td>Seeing who is at the door</td><td>Checking your wiring</td></tr>
+            <tr>
+            <td>Camera Hub G5 Pro</td><td>$199.99</td><td>Watching a room or a path</td><td>The hub, or instead of one</td></tr>
+            <tr>
+            <td>Thermostat Hub W200</td><td>$159.99</td><td>Heating schedule plus hub duty</td><td>Deciding on a hub</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1ff7DySRYEkZuEvoHBMP_asLE0Nl3W3tRJAaFQkYqXcEoQhFxubdw6oyYG5UHps8KVRs6JCSMfgHYI3DiWZf8Mzj2MTwFhFjHD50B5A_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a>.</p>
+        <p>Read that table as a queue rather than a menu. Each row assumes the row above it exists, which is why the total on the first order should stay small: a hub and one lock teach you more about the system in a fortnight than four devices installed in one weekend.</p>
+        <h2>Sensors Do the Work the App Cannot</h2>
+        <p>A Door and Window Sensor and a Presence Sensor FP2 are the cheapest way to make a smart home feel automatic rather than remote-controlled, because they give the system something to react to. The store's own guidance on Zigbee presence sensors is worth reading before you choose one, since presence detection is the difference between a light that turns on when you walk in and a light that turns on when you wave at a switch. Sensors also fail quietly: a battery that dies at month eight looks exactly like a broken automation, so put the battery date in the calendar the day you install them.</p>
+        <h2>Heating, Including the Renter's Version</h2>
+        <p>The heating shelf is where the store is most useful to people who do not own the building. A Radiator Thermostat W600 fits an existing radiator valve, which means it can be removed when the tenancy ends, while a thermostat wired into a boiler is a permanent change. If you rent, buy the radiator version and leave the boiler alone. If you own, decide whether the thermostat's hub duty is part of the plan before buying a separate hub.</p>
+        <h2>What to Check Before the First Order</h2>
+        <ul>
+            <li>Measure the door and the existing deadbolt before choosing a lock.</li>
+            <li>Confirm whether the doorbell position has wiring, or plan for a battery model.</li>
+            <li>Check the hub you choose covers the devices you actually plan to add.</li>
+            <li>Set a battery reminder for every sensor on the day it is installed.</li>
+            <li>Add devices one at a time, naming each one in the app as you go.</li>
+            <li>Keep the old keys and the old doorbell for the first month.</li>
+        </ul>
+        <h2>What to Skip in the First Order</h2>
+        <p>Skip the extra cameras, skip the sensor for the room you never use, and skip any device whose job can be done by one you already bought. A camera that watches a corridor nobody walks through is a subscription to nothing. The homepage offers free shipping on eligible orders, easy returns and a one-year limited warranty, so the cost of correcting one wrong device is low - but the cost of correcting five is a weekend.</p>
+        <blockquote><p>Hub first, lock second, camera third, sensors fourth - and only then the devices that make the system look clever.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Anchor the system with Hub M3, add one lock you have measured for, then one camera, then the sensors that give it something to react to. Heating comes last, and the radiator version is the one to choose if you rent. Everything on this page depends on the hub, so the hub is the purchase that should never be postponed.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1ff7DySRYEkZuEvoHBMP_asLE0Nl3W3tRJAaFQkYqXcEoQhFxubdw6oyYG5UHps8KVRs6JCSMfgHYI3DiWZf8Mzj2MTwFhFjHD50B5A_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a></p>
+        </div>
+        <p>Prices and stock vary by product page, and compatibility with Apple Home and with the rest of the range is stated per device - confirm both for the model you are buying rather than for the family.</p>
+        <p style="font-size:13px;color:#888;">Aqara 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1ff7DySRYEkZuEvoHBMP_asLE0Nl3W3tRJAaFQkYqXcEoQhFxubdw6oyYG5UHps8KVRs6JCSMfgHYI3DiWZf8Mzj2MTwFhFjHD50B5A_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

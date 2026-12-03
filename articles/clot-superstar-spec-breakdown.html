@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOT Superstar: The Four-Version Spec Breakdown | SpecSheet</title>
+    <meta name="description" content="CLOT Superstar by Edison Chen broken down the spec-sheet way: Tan, Orange (FW26), the BAPE&reg; white pair and Patchwork Multi, plus Gazelle and Qi Flow, compared on colourway, design direction, collaborator and who each one suits.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#F5F7FA; --card:#FFFFFF; --ink:#12161D; --muted:#5E6875; --line:#E7EBF1; --orange:#FF5A1F; --orange-soft:#FFEDE5; --sky:#1B9CFC; --sky-soft:#E7F3FF; --amber:#FFB020; --mint:#12B76A; --shadow:0 12px 30px rgba(18,22,29,.07); --shadow-lg:0 24px 60px rgba(18,22,29,.12); --t:all .25s ease; }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; font-weight:700; line-height:1.15; letter-spacing:-0.02em; }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header { background:rgba(255,255,255,.85); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:76px; }
+        .logo { font-family:'Sora',sans-serif; font-weight:800; font-size:20px; letter-spacing:-0.03em; display:flex; align-items:center; gap:10px; color:var(--ink); }
+        .logo .mark { width:30px; height:30px; border-radius:9px; background:var(--orange); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 14px rgba(255,90,31,.35); }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a { font-size:14.5px; font-weight:600; color:var(--muted); margin-left:6px; padding:9px 15px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip { display:inline-block; font-size:12.5px; font-weight:700; padding:7px 16px; border-radius:999px; background:var(--sky-soft); color:var(--sky); margin-bottom:20px; }
+        .dateline { font-family:'Sora',sans-serif; font-size:12.5px; font-weight:600; color:var(--muted); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:14px; }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a { color:var(--orange); font-weight:700; border-bottom:1px solid var(--orange-soft); }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px 32px; margin:32px 0; box-shadow:var(--shadow); }
+        .tested h4 { font-size:16px; margin-bottom:14px; display:flex; align-items:center; gap:9px; }
+        .tested h4 i { width:9px; height:9px; border-radius:50%; background:var(--orange); display:inline-block; }
+        .tested ul { margin:0 0 0 20px; } .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:28px 0; background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:15px 18px; text-align:left; font-size:15px; vertical-align:top; }
+        th { background:#F0F3F8; font-family:'Sora',sans-serif; font-weight:700; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict { background:linear-gradient(135deg, var(--orange), #FF8A4C); border-radius:26px; padding:40px; margin:44px 0; text-align:center; box-shadow:0 24px 60px rgba(255,90,31,.28); }
+        .verdict h4 { font-family:'Manrope',sans-serif; font-size:13px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:8px; }
+        .verdict .n { font-family:'Sora',sans-serif; font-size:58px; font-weight:800; color:#fff; }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px; box-shadow:var(--shadow); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:16px; display:flex; align-items:center; gap:9px; }
+        .pros h3::before { content:""; width:22px; height:22px; border-radius:50%; background:#E4F8EE; }
+        .cons h3::before { content:""; width:22px; height:22px; border-radius:50%; background:var(--orange-soft); }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; color:var(--muted); }
+        .pros li::marker { color:var(--mint); } .cons li::marker { color:var(--orange); }
+        .cta { background:var(--card); border:1px solid var(--line); border-radius:26px; padding:46px 40px; margin:48px 0; text-align:center; box-shadow:var(--shadow-lg); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn { display:inline-block; font-family:'Manrope',sans-serif; font-weight:700; font-size:16px; padding:16px 38px; border-radius:999px; background:var(--orange); color:#fff; box-shadow:0 14px 30px rgba(255,90,31,.32); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a { display:flex; justify-content:space-between; align-items:center; gap:16px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 24px; margin-bottom:12px; font-family:'Sora',sans-serif; font-weight:700; font-size:16px; transition:var(--t); }
+        .related a:hover { transform:translateX(5px); border-color:transparent; box-shadow:var(--shadow); color:var(--orange); }
+        .related a span { font-family:'Manrope',sans-serif; font-weight:600; font-size:13px; color:var(--sky); }
+        footer { background:#fff; border-top:1px solid var(--line); padding:60px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:38px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a { display:block; color:var(--muted); font-size:14.5px; margin-bottom:10px; transition:var(--t); }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright { border-top:1px solid var(--line); padding-top:24px; color:var(--muted); font-size:13.5px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:31px;} article h2{font-size:23px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} table{font-size:13.5px;} th,td{padding:12px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Gear</div>
+    <div class="dateline">Published 10 November 2026</div>
+    <span class="chip">Gear</span>
+    <h1>CLOT Superstar: The Four-Version Spec Breakdown</h1>
+
+    <p>The CLOT Superstar is not one shoe and it is not one release. JUICESTORE currently lists it as four distinct versions &mdash; Tan, Orange, a white pair made with BAPE&reg; and a Patchwork Multi &mdash; plus a Gazelle and the Qi Flow sitting alongside them under the adidas Originals by EDC banner. Most comparisons treat that lineup as a colour choice. It is closer to a specification sheet: same family, same collaborator, four different briefs. <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ca4a2RykP4J3_bTxDtXTJVk2xQ4uRbBCkTeonCQqJ6Fh2B7ny2_aiHRiSty5YsuAz9_b_azH4Vy_a5dQcYVfNMqkp31pzdGIFY1hqGNkIiw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow noopener">The full CLOT listing is here</a>, and one honest caveat before the tables: the retailer does not publish upper composition for these pairs, so the material column below describes design direction &mdash; what the version is doing &mdash; rather than a fibre percentage we cannot verify.</p>
+
+    <h2>All Four Superstars, Side by Side</h2>
+    <table>
+        <tr><th>Version</th><th>Colourway</th><th>Design direction</th><th>Collaborator</th><th>Style read</th></tr>
+        <tr><td>CLOT Superstar by Edison Chen</td><td><b>Tan</b></td><td>Single-tone, quietest treatment in the group</td><td>CLOT</td><td>Everyday</td></tr>
+        <tr><td>CLOT Superstar by Edison Chen</td><td><b>Orange</b> (FW26)</td><td>Single-tone, loudest colour; newest colourway of the four</td><td>CLOT</td><td>Statement</td></tr>
+        <tr><td>CLOT x BAPE&reg; Superstar by Edison Chen</td><td><b>White</b></td><td>White base with a second brand on the shoe</td><td>CLOT &times; BAPE&reg;</td><td>Collector</td></tr>
+        <tr><td>CLOT Patchwork Superstar by Edison Chen</td><td><b>Multi</b></td><td>Mixed panels; the surface is the idea</td><td>CLOT</td><td>Loudest</td></tr>
+    </table>
+    <p class="note">Colourway and collaborator data from the retailer's listing. Design direction is our reading of the version, not a published material spec.</p>
+    <p>Read the table down the second column and the logic appears: the family is built on one silhouette and four levels of visual noise. Tan is the zero point. Orange pushes one step. Patchwork Multi pushes furthest. BAPE&reg; White is a different axis entirely &mdash; it is not louder than Tan, it is more specific, because the second logo carries the meaning rather than the colour.</p>
+
+    <h2>What Actually Differs Between Them</h2>
+    <ul>
+        <li><strong>Colourway, not construction.</strong> Tan and Orange are the same brief in two tones. If you are choosing between those two, you are choosing between a shoe that disappears into a wardrobe and a shoe that is the outfit.</li>
+        <li><strong>The collaborator is the product.</strong> BAPE&reg; White is the only third-party name on a Superstar in this group. That makes it a different purchase: the pairing is the point, and for a collector the pairing is the whole reason to pick it over a plain Tan pair.</li>
+        <li><strong>Surface treatment is the variable.</strong> Patchwork Multi is the one version where the upper itself is the design argument. The other three read as colour-blocked, single-treatment shoes; Multi is the one you notice from across a room.</li>
+        <li><strong>Season matters for Orange.</strong> Orange is the FW26 colourway, which makes it the newest colour of the four rather than a re-run. Tan reads as the core colourway and the safest to buy late.</li>
+    </ul>
+
+    <h2>The Rest of the Line: Gazelle, Qi Flow, Track Top</h2>
+    <p>The Superstar gets the attention, but three other names in the same listing do more work for a normal wardrobe. They are not interchangeable with the Superstar and should not be graded on the same scale.</p>
+    <table>
+        <tr><th>Name</th><th>Type</th><th>Listed colourway</th><th>Status</th><th>Style read</th></tr>
+        <tr><td>CLOT Gazelle by Edison Chen</td><td>Footwear</td><td><b>Linen Khaki / Blue</b></td><td>Listed now</td><td>The quiet entry point</td></tr>
+        <tr><td>CLOT Qi Flow by Edison Chen</td><td>Footwear</td><td><b>Black</b></td><td>SS26</td><td>A newer name in the group</td></tr>
+        <tr><td>CLOT Track Top</td><td>Apparel</td><td><b>Black</b></td><td>Listed now</td><td>The piece that completes a fit</td></tr>
+    </table>
+    <p>Gazelle takes two colourways, Linen Khaki and Blue, and both are quieter than the Superstar options above &mdash; this is the pair you can wear with anything and nobody asks about it. Qi Flow is a newer name, a black SS26 release, and it is the one to look at if you already own a Superstar and want the family without repeating it. Track Top is the only apparel piece in this shortlist, in black, and it is the simplest way to make the rest of the outfit behave like part of the same project.</p>
+
+    <h2>Who Should Buy Which</h2>
+    <table>
+        <tr><th>If you are&hellip;</th><th>Buy</th><th>Why</th></tr>
+        <tr><td>Buying your first CLOT pair</td><td><b>Tan Superstar</b></td><td>Single tone, core colourway, works with denim and with tailoring.</td></tr>
+        <tr><td>Buying one pair that gets noticed</td><td><b>Orange Superstar (FW26)</b></td><td>The colour does all the talking; the silhouette stays familiar.</td></tr>
+        <tr><td>Buying for the collection</td><td><b>BAPE&reg; White Superstar</b></td><td>A two-brand object with a name attached, not a colourway.</td></tr>
+        <tr><td>Dressing loudly on purpose</td><td><b>Patchwork Multi Superstar</b></td><td>Mixed panels; the shoe leads and the outfit follows.</td></tr>
+        <tr><td>Wanting the family quietly</td><td><b>Gazelle (Linen Khaki / Blue)</b></td><td>Lowest-contrast option in the listing.</td></tr>
+        <tr><td>Wanting a different silhouette</td><td><b>Qi Flow (Black, SS26)</b></td><td>Different shape, single colour, easy to wear.</td></tr>
+    </table>
+
+    <h2>What the Spec Sheet Cannot Tell You</h2>
+    <p>Three things, and they all matter at checkout. First, composition and weight are not published for any of these pairs, so any claim about what the upper is made of &mdash; ours or anyone else's &mdash; is inference rather than spec. Second, no price appears in the listing data we worked from, so we are not quoting one; <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ca4a2RykP4J3_bTxDtXTJVk2xQ4uRbBCkTeonCQqJ6Fh2B7ny2_aiHRiSty5YsuAz9_b_azH4Vy_a5dQcYVfNMqkp31pzdGIFY1hqGNkIiw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow noopener">the live product pages carry the price</a>, and that price moves with the sale calendar. Third, sizing: check the size chart on the product page for the silhouette you pick, because Superstar, Gazelle and Qi Flow are three different shapes and one size does not translate cleanly across them.</p>
+    <div class="tested">
+        <h4><i></i>Before you check out</h4>
+        <ul>
+            <li><strong>Shipping threshold:</strong> Hong Kong free shipping applies over HK$800 but excludes sale, collaboration and special items &mdash; and a CLOT pair is a collaboration item, so check the threshold before you assume it applies. US orders ship free over $300.</li>
+            <li><strong>Discount expectations:</strong> the store's badges run from about -9% to -65% across the catalogue, but collaboration pairs are usually at the shallow end. Waiting for a deep cut on a CLOT Superstar is not a strategy.</li>
+            <li><strong>Stock:</strong> the listing carries a LIMITED STOCK flag on selected items. If your size is there, treat it as there now.</li>
+            <li><strong>Aftercare:</strong> the store runs a loyalty programme and has physical locations, so a sizing question can be answered in person before you order.</li>
+        </ul>
+    </div>
+    <p>There is also an 11.11 sale section on the site, and it is worth saying plainly what it is: a promotional window with mixed discounts, not a guarantee that the pair you want is cheaper this week. Compare the live price against the rest of the year, not against the badge.</p>
+
+    <div class="verdict">
+        <h4>Our verdict</h4>
+        <div class="n">8.5/10</div>
+        <p>A genuinely legible family: four Superstars that differ by colour, collaborator and surface rather than by hidden spec, then a Gazelle and a Qi Flow for people who want the project without the logo weight. The weak point is disclosure &mdash; no composition and no price in the listing data &mdash; so the buying decision rests on how much noise you actually want on your feet. Tan if you want none. Patchwork if you want all of it.</p>
+    </div>
+
+    <div class="pros-cons">
+        <div class="pros"><h3>What we liked</h3><ul><li>Four versions with clearly different jobs</li><li>BAPE&reg; collab is a distinct object, not a recolour</li><li>Gazelle and Qi Flow broaden the line sensibly</li></ul></div>
+        <div class="cons"><h3>Worth knowing</h3><ul><li>No published upper composition</li><li>No price in the listing data</li><li>Collab items excluded from HK free shipping</li></ul></div>
+    </div>
+
+    <div class="cta">
+        <h3>Where to buy</h3>
+        <p>We only link to the official JUICESTORE listing. Colourway availability and price are whatever the page shows today.</p>
+        <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ca4a2RykP4J3_bTxDtXTJVk2xQ4uRbBCkTeonCQqJ6Fh2B7ny2_aiHRiSty5YsuAz9_b_azH4Vy_a5dQcYVfNMqkp31pzdGIFY1hqGNkIiw_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" class="btn" rel="sponsored nofollow noopener">Check Latest Price</a>
+    </div>
+</article>
+<div class="related">
+    <h2>You might also like</h2>
+    <a href="johnnie-o-fabric-specs-tested.html">Johnnie-O Spec Sheet: What $138&ndash;$1,298 Buys <span>Gear</span></a>
+    <a href="nvme-ssd-speed-tested.html">NVMe SSDs: Real-World Speed Test <span>Storage</span></a>
+    <a href="noise-cancelling-headphones.html">Noise-Cancelling Headphones, Measured <span>Audio</span></a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

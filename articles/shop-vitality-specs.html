@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Vitality: Read the Compression Tier, Then Build the Set | SpecSheet</title>
+    <meta name="description" content="Vitality sells its training kit by compression level rather than by size number. What the low, medium-low and medium-high lines are for, how to pair a bra with a bottom, and what the sale prices are worth.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Wellness</div>
+    <div class="dateline">Published 3 November 2026</div>
+    <span class="chip">Wellness</span>
+    <h1>Shop Vitality: Read the Compression Tier, Then Build the Set</h1>
+        <p>Most training-kit mistakes are not sizing mistakes; they are compression mistakes. A bra that is right in the band and wrong in the compression will still ride up on the third mile, and a short that fits the waist but not the intention will still be wrong by the warm-up. Vitality labels its women's lines with a compression tier, and once you know which tier the session needs, the rest of the shopping is pairing: which bra with which bottom, which tank with which legging, and how much fabric you want between the two.</p>
+        <h2>Compression Is the First Spec</h2>
+        <p>Cloud II is the medium-low tier — the everywear fabric the brand calls its all-time top-rated, most-repurchased line — and it is pitched between comfort and performance. Daydream is low compression: feather-light, buttery-soft, and aimed at low-impact sessions and the hours either side of them. Pulse is medium-high: sweat-wicking, antimicrobial, UPF 50+, built for the sessions where you are actually working. Read those three as a scale and most of the confusion goes away. Pilates and yoga belong at the low end, lifting and studio classes in the middle, running and anything that soaks your shirt at the top.</p>
+        <h2>The Three Tiers, Priced</h2>
+        <table>
+            <thead><tr><th>Tier</th><th>Line</th><th>What it is for</th><th>Price seen</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Low compression</td><td>Daydream</td><td>Low-impact work and the hours around it</td><td>X Bra $38</td></tr>
+            <tr>
+            <td>Medium-low</td><td>Cloud II</td><td>Everywear: lift, walk, errands, travel</td><td>Classic Bra $39</td></tr>
+            <tr>
+            <td>Medium-high</td><td>Pulse</td><td>High-intensity sessions, sweat, sun</td><td>on the line page</td></tr>
+            <tr>
+            <td>Breathable, hybrid</td><td>Breeze</td><td>Running and changeable weather</td><td>Running Short $45</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e494GPwpvj2o2xnWg1Mb1zDo_aXj6GYe_aZ2eOppuFjHAlWSTQ_bP0QSHuO1HgzpJeJJ86O6sySozO004fsGiCPll0Z9NGow1FPE2XLGQ_c_c&new=https%3A%2F%2Fshopvitality.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Vitality</a>.</p>
+        <p>Those are the sale prices currently shown against regular ones — $39 against $56 for the Classic Bra, $43 against $62 for the Volley Short — so the gap between two neighbouring tiers is a few dollars, while the discount on either is more than a third of the price.</p>
+        <h2>Pairing a Bra With a Bottom</h2>
+        <p>Two rules cover most of the pairing. First, keep the tier: a low-compression Daydream bra over a medium-low Cloud II short is a mismatch you feel at the waistband, because the two fabrics move at different rates. Second, decide the coverage ratio before you buy. A high-neck tank with the Volley Short reads as one outfit; a micro halter bra with the same short reads as two, which is a different intention and a different afternoon. The site makes this easy because the Cloud II bras, tanks and shorts share a fabric and a colour card, so a set can be assembled from three product pages instead of bought as a bundle. The <strong>Classic Bra</strong> at $39 with the <strong>Volley Short</strong> at $43 is where most people should start: it is the brand's best-reviewed pairing and it works for lifting, walking and a class. If you would rather make one decision than two, the <strong>Cloud II Jumpsuit</strong> at $87 does the pairing for you.</p>
+        <h2>Where the Fabric Lines Differ</h2>
+        <p>The rest of the range divides by fabric rather than by compression, and it is worth knowing which is which. Basis is the cotton-heavy staple line — soft, stretchy, tailored — the tee you wear to the gym and keep on at lunch. Breeze is the breathable, transitional line, built around the running short and a windbreaker. Kinetic is the technical tee and tank line: 100% recycled, sweat-wicking, fast-drying, UPF 50+, with microperforations where you want airflow. The men's side follows the same logic, with Vital using a cellulose fabric from beech and Adapt a lighter four-way-stretch jersey.</p>
+        <h2>Inseam and the Size Range</h2>
+        <p>The pants and trousers come in three lengths — Regular, Short and Long — and the size run is 2XS to 4XL, which is wider than most athletic brands manage in one line. If you have bought a pair that fit the waist and pooled at the ankle, the length option is the fix, and it is the measurement the size chart does not cover. Start with your usual size in the Regular, then move to Short or Long rather than sizing up or down, because the waist is the one thing the length options do not change. On the top half, the brand's own claim is that a size XXS and a size 4XL should both get a good fit, and the compression tiers are how it delivers that: a 2XS in Daydream and a 2XS in Pulse are not the same garment, so judge fit at the band and the waistband, not at the tag.</p>
+        <h2>What the Sale Is Worth</h2>
+        <p>Black Friday is running at up to 60% off, and the discount appears on each product page as a sale price beside a struck-through regular price: Classic Bra $39 from $56, Volley Short $43 from $62, High Neck Tank $45 from $64, Jumpsuit $87 from $124, Relaxed Trouser $69 from $98. The trap is buying a tier you never train in because it is cheap. The safe purchase is a second set of the tier you already own, in a neutral colour, because that is the purchase that gets worn weekly rather than once.</p>
+        <h2>The Whole Order in Five Lines</h2>
+        <ul>
+            <li>Yoga, pilates, recovery: Daydream, low compression, X Bra at $38.</li>
+            <li>Lifting, studio classes, walking: Cloud II, Classic Bra $39 with Volley Short $43.</li>
+            <li>Running or a heavy session: Pulse for the work, Breeze for the run itself.</li>
+            <li>Off-duty: Basis tees, and the Flow Wrap Top at $36.</li>
+            <li>Cold mornings: the Puffer Vest at $69 and the Knit Oversized Crewneck at $62.</li>
+        </ul>
+        <blockquote><p>Buy the compression you will actually train in. The rest of the outfit is a matching problem, not a shopping problem.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Decide the session, pick the tier, then pair a bra and a bottom from the same fabric family so they move together. Vitality has been at this since two sisters started it in a garage, and the brand now counts 375,000 customers, more than a million orders and 150,000 five-star reviews — which is a lot of second opinions on the same bras and shorts.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e494GPwpvj2o2xnWg1Mb1zDo_aXj6GYe_aZ2eOppuFjHAlWSTQ_bP0QSHuO1HgzpJeJJ86O6sySozO004fsGiCPll0Z9NGow1FPE2XLGQ_c_c&new=https%3A%2F%2Fshopvitality.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Vitality</a></p>
+        </div>
+        <p>Line names, tiers and prices were checked against the Shop Vitality store. Sale pricing and stock change, so confirm the current listing before ordering.</p>
+        <p style="font-size:13px;color:#888;">Shop Vitality 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e494GPwpvj2o2xnWg1Mb1zDo_aXj6GYe_aZ2eOppuFjHAlWSTQ_bP0QSHuO1HgzpJeJJ86O6sySozO004fsGiCPll0Z9NGow1FPE2XLGQ_c_c&new=https%3A%2F%2Fshopvitality.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

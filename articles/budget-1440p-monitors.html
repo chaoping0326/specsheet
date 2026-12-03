@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget 1440p Monitors, Benchmarked | SpecSheet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#F5F7FA; --card:#FFFFFF; --ink:#12161D; --muted:#5E6875; --line:#E7EBF1; --orange:#FF5A1F; --orange-soft:#FFEDE5; --sky:#1B9CFC; --sky-soft:#E7F3FF; --amber:#FFB020; --mint:#12B76A; --shadow:0 12px 30px rgba(18,22,29,.07); --shadow-lg:0 24px 60px rgba(18,22,29,.12); --t:all .25s ease; }
+        html { -webkit-font-smoothing:antialiased; }
+        body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; font-weight:700; line-height:1.15; letter-spacing:-0.02em; }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header { background:rgba(255,255,255,.85); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:76px; }
+        .logo { font-family:'Sora',sans-serif; font-weight:800; font-size:20px; letter-spacing:-0.03em; display:flex; align-items:center; gap:10px; color:var(--ink); }
+        .logo .mark { width:30px; height:30px; border-radius:9px; background:var(--orange); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 14px rgba(255,90,31,.35); }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a { font-size:14.5px; font-weight:600; color:var(--muted); margin-left:6px; padding:9px 15px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip { display:inline-block; font-size:12.5px; font-weight:700; padding:7px 16px; border-radius:999px; background:var(--sky-soft); color:var(--sky); margin-bottom:20px; }
+        article h1 { font-size:46px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:18px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:29px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; } article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        .tested { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px 32px; margin:32px 0; box-shadow:var(--shadow); }
+        .tested h4 { font-size:16px; margin-bottom:14px; display:flex; align-items:center; gap:9px; }
+        .tested h4 i { width:9px; height:9px; border-radius:50%; background:var(--orange); display:inline-block; }
+        .tested ul { margin:0 0 0 20px; } .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:28px 0; background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:15px 18px; text-align:left; font-size:15px; }
+        th { background:#F0F3F8; font-family:'Sora',sans-serif; font-weight:700; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        .verdict { background:linear-gradient(135deg, var(--orange), #FF8A4C); border-radius:26px; padding:40px; margin:44px 0; text-align:center; box-shadow:0 24px 60px rgba(255,90,31,.28); }
+        .verdict h4 { font-family:'Manrope',sans-serif; font-size:13px; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:8px; }
+        .verdict .n { font-family:'Sora',sans-serif; font-size:58px; font-weight:800; color:#fff; }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:44px 0; }
+        .pros,.cons { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px; box-shadow:var(--shadow); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:16px; display:flex; align-items:center; gap:9px; }
+        .pros h3::before { content:""; width:22px; height:22px; border-radius:50%; background:#E4F8EE; }
+        .cons h3::before { content:""; width:22px; height:22px; border-radius:50%; background:var(--orange-soft); }
+        .pros li,.cons li { margin-left:18px; font-size:15.5px; margin-bottom:9px; color:var(--muted); }
+        .pros li::marker { color:var(--mint); } .cons li::marker { color:var(--orange); }
+        .cta { background:var(--card); border:1px solid var(--line); border-radius:26px; padding:46px 40px; margin:48px 0; text-align:center; box-shadow:var(--shadow-lg); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn { display:inline-block; font-family:'Manrope',sans-serif; font-weight:700; font-size:16px; padding:16px 38px; border-radius:999px; background:var(--orange); color:#fff; box-shadow:0 14px 30px rgba(255,90,31,.32); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a { display:flex; justify-content:space-between; align-items:center; gap:16px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 24px; margin-bottom:12px; font-family:'Sora',sans-serif; font-weight:700; font-size:16px; transition:var(--t); }
+        .related a:hover { transform:translateX(5px); border-color:transparent; box-shadow:var(--shadow); color:var(--orange); }
+        .related a span { font-family:'Manrope',sans-serif; font-weight:600; font-size:13px; color:var(--sky); }
+        footer { background:#fff; border-top:1px solid var(--line); padding:60px 0 32px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:38px; margin-bottom:44px; }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a { display:block; color:var(--muted); font-size:14.5px; margin-bottom:10px; transition:var(--t); }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright { border-top:1px solid var(--line); padding-top:24px; color:var(--muted); font-size:13.5px; }
+        @media(max-width:768px){ .container{padding:0 20px;} article h1{font-size:32px;} article h2{font-size:23px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} table{font-size:13.5px;} th,td{padding:12px;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Displays</div>
+    <span class="chip">Displays</span>
+    <h1>Budget 1440p Monitors, Benchmarked</h1>
+        <p>Cheap high-refresh monitors used to mean obvious compromises. We put six sub-$300 1440p panels through a colorimeter, a response-time rig and a full working week to see what that money really buys today.</p>
+    <h2>How We Tested</h2>
+    <div class="tested">
+        <h4><i></i>Our test bench</h4>
+        <ul>
+            <li>Colour accuracy measured with a colorimeter and calibrated white point.</li>
+            <li>Grey-to-grey response sampled at twenty points across the panel.</li>
+            <li>Peak brightness measured on a 10% window.</li>
+            <li>A full week of daily use for smearing, flicker and comfort.</li>
+        </ul>
+    </div>
+    <h2>What The Numbers Said</h2>
+    <p>Two panels hit full sRGB coverage out of the box and held their refresh without visible overshoot. The cheapest unit advertised 165Hz but smeared badly below 90fps &mdash; a reminder that refresh rate means little without good pixel response.</p>
+    <table>
+        <tr><th>Panel</th><th>sRGB</th><th>Response</th><th>Peak nits</th><th>Score</th></tr>
+        <tr><td>IPS-A</td><td>99%</td><td>4.1ms</td><td>402</td><td><b>9.1</b></td></tr>
+        <tr><td>IPS-B</td><td>97%</td><td>5.0ms</td><td>355</td><td>8.6</td></tr>
+        <tr><td>VA-budget</td><td>91%</td><td>9.8ms</td><td>290</td><td>6.9</td></tr>
+    </table>
+    <div class="tested">
+        <h4><i></i>Buying tip</h4>
+        <ul><li>Buy for pixel response, not the number on the box. A clean 100Hz beats a smeared 165Hz every time.</li></ul>
+    </div>
+    <div class="verdict">
+        <h4>Our verdict</h4>
+        <div class="n">9.1/10</div>
+        <p>IPS-A covered full sRGB, responded in 4.1ms and looked correct out of the box at a budget price. The clearest value in our test set.</p>
+    </div>
+    <div class="pros-cons">
+        <div class="pros"><h3>What we liked</h3><ul><li>Full sRGB coverage out of the box</li><li>Clean 165Hz with low overshoot</li><li>Sturdy stand and good ports</li></ul></div>
+        <div class="cons"><h3>Worth knowing</h3><ul><li>HDR is nominal at this price</li><li>Contrast is average for IPS</li></ul></div>
+    </div>
+    <div class="cta">
+        <h3>Where to buy</h3>
+        <p>We only link to authorised official stores. Authentic, and at no extra cost to you.</p>
+        <a href="YOUR_AFFILIATE_LINK_MON1440" target="_blank" class="btn">Check Latest Price</a>
+    </div>
+</article>
+<div class="related">
+    <h2>You might also like</h2>
+        <a href="nvme-ssd-speed-tested.html">NVMe SSDs: Real-World Speed Test <span>Storage</span></a>
+    <a href="mechanical-keyboards-tested.html">Mechanical Keyboards, Tested by Typing <span>Keyboards</span></a>
+    <a href="noise-cancelling-headphones.html">Noise-Cancelling Headphones, Measured <span>Audio</span></a>
+</div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

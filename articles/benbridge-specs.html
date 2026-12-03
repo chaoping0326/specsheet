@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ben Bridge: How to Use a Jeweler's Appointment Properly | SpecSheet</title>
+    <meta name="description" content="A jeweler that has called itself your personal jeweler since 1912 is selling a conversation, not a catalogue. What to decide before you go, and what to ask.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 30 October 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Ben Bridge: How to Use a Jeweler's Appointment Properly</h1>
+        <p>A jeweller's website is the least informative part of the purchase, and that is not a criticism of the site — it is how the trade works. The page leads with a claim rather than a pitch: <em>your personal jeweller since 1912</em>. That sentence describes a service model, meaning the store expects to know you across years and purchases rather than to close one order. So the useful preparation is not browsing a grid of rings. It is deciding, in advance, which single decision you want that relationship to solve.</p>
+        <h2>Decide the Job Before You Enter</h2>
+        <p>Jewellery purchases fall into four jobs, and they need different briefs. An engagement purchase needs a stone decision and a setting decision, and the two should be separated in the conversation. A wedding-band purchase needs metal, width and fit, and it is the one place where a millimetre genuinely matters. An everyday piece — a chain, a pair of studs, a signet — needs durability more than beauty. A service job needs a bench assessment. Walk in with one of those four jobs, not with a budget and an open mind, because an open brief is what turns a two-item visit into a four-item one.</p>
+        <h2>Read the Site as a Storefront, Not a Stock List</h2>
+        <p>What the site establishes is longevity and a service posture; what it cannot establish is whether a specific piece exists in a specific size and metal. Treat any listing as an indication that the house deals in that category, and treat availability, sizing and current price as questions for the appointment. Heritage tells you the bench and the repair relationship are likely to outlast you; it tells you nothing about whether today's stock suits you.</p>
+        <h2>A Purchase Order That Avoids Duplicates</h2>
+        <table>
+            <thead><tr><th>Stage</th><th>The real decision</th><th>Confirm first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Anchor piece</td><td>Which single item you wear most, in which metal</td><td>Sizing window and resizing limits</td></tr>
+            <tr>
+            <td>2. Companion</td><td>The band, chain or studs that pair with it</td><td>That metal and finish match, in daylight</td></tr>
+            <tr>
+            <td>3. Service</td><td>Cleaning, re-tipping, re-rhodium, a new clasp</td><td>Turnaround, and whether the work is in-house</td></tr>
+            <tr>
+            <td>4. Upgrade</td><td>A second stone or a heavier chain, later</td><td>Trade-in or credit terms, in writing</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d651X115YAQLJ36IuDFXtr7Es8GVOulzZ0A03qG_b035x_bsbp38wEao_a6WTu_bKIp8fO_bn97Il6be6uI8tbY19IUq9zSTJn55ROSIpFg_c_c&new=https%3A%2F%2Fwww.benbridge.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Benbridge</a>.</p>
+        <p>The order matters more than the items. Buyers who start with the companion piece — the band, the chain, the studs — usually end up with two pieces that do not match the thing they eventually love, because the anchor is the piece that takes the longest to decide. Buyers who start with the service relationship get the cheapest possible introduction to the bench, and learn how the store works before the expensive decision is on the table.</p>
+        <h2>The Four Questions Worth Asking Out Loud</h2>
+        <p>First, the metal: ask what the piece is actually made of, not what it is plated with, and ask whether white gold will need re-rhodium and how often. Second, the stone: ask whether the stone is natural or lab-grown, ask for the measurements in millimetres rather than carats alone, and ask whether the piece comes with an independent lab report. Third, the setting: ask how many prongs hold the stone and how the gallery is finished underneath, because that is where cheap work shows. Fourth, the paperwork: ask what the warranty covers and what it explicitly does not — sizing, loss, and accidental damage are usually three different answers.</p>
+        <h2>Sizing Is a Measurement, Not a Guess</h2>
+        <p>Have the finger measured at the end of the day, when it is at its largest, and have the knuckle measured as well as the base, because a ring has to pass one and sit on the other. A wide band — anything around six millimetres or more — usually needs a size up from the narrow-band measurement, and a ring that is bought loose to allow for summer swelling will spin in winter. Ask what happens if the size is wrong: whether the piece can be resized, how many sizes it can move, and whether the setting survives the operation. For a full-eternity band, the answer is often that it cannot be resized at all, which is a reason to be measured twice.</p>
+        <h2>What Not to Buy First</h2>
+        <p>Do not buy the matched set on the first visit. Sets are sold as a discount and they lock the second and third decision to the first one. Do not buy a piece because it is described as an investment: metal and stone prices move, but the resale value of a setting you chose for taste is not a financial instrument. Do not order a custom piece before you have seen a drawing or a render, and do not accept a verbal timeline for it. And do not buy earrings as a gift for someone whose piercing, metal sensitivity and everyday style you have not checked — that is the most common expensive mistake in the category.</p>
+        <blockquote><p>A jeweller is not a shop you visit once. It is a bench you return to, so the first appointment should be small and the questions should be large.</p></blockquote>
+        <h2>How to Prepare for the Visit</h2>
+        <ul>
+            <li>Bring three photographs of what you like and one of what you do not — the negative example saves more time than the positive one.</li>
+            <li>Write down the metal, size and stone shape you want before you go, and leave the budget as a range rather than a number.</li>
+            <li>Ask for the item number or model reference of anything you are shown, so a phone call later can find the same piece.</li>
+            <li>Ask for a photograph in daylight, not under the counter lights, before any stone is chosen.</li>
+            <li>Get the sizing, warranty and return terms in writing or by email, since those are the terms you will need after the sale.</li>
+        </ul>
+        <p>None of this requires knowing the trade. It requires knowing which of the four jobs you are there for, and refusing to let the second begin before the first is written down. A house that has described itself as a personal jeweller since 1912 is set up for returning customers, which means a considered first purchase is worth more than a large one.</p>
+        <h2>The Short Version</h2>
+        <p>Choose one job, buy the anchor piece before the companion, and treat metal, stone, setting and paperwork as four separate questions rather than one price. Confirm availability, sizing and current pricing directly with the store, because the site is a storefront and the counter is the catalogue.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d651X115YAQLJ36IuDFXtr7Es8GVOulzZ0A03qG_b035x_bsbp38wEao_a6WTu_bKIp8fO_bn97Il6be6uI8tbY19IUq9zSTJn55ROSIpFg_c_c&new=https%3A%2F%2Fwww.benbridge.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ben Bridge</a></p>
+        </div>
+        <p>The store description and the line about personal service since 1912 were taken from benbridge.com. Specific pieces, metals, stock and prices are not stated here because they were not listed on the page; confirm them with the store before committing to a purchase.</p>
+        <p style="font-size:13px;color:#888;">Benbridge 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d651X115YAQLJ36IuDFXtr7Es8GVOulzZ0A03qG_b035x_bsbp38wEao_a6WTu_bKIp8fO_bn97Il6be6uI8tbY19IUq9zSTJn55ROSIpFg_c_c&new=https%3A%2F%2Fwww.benbridge.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>
