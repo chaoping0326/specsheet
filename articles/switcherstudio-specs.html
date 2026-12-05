@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switcher Studio: Build the Live Setup Your Stream Needs | SpecSheet</title>
+    <meta name="description" content="How to size a Switcher Studio build by stream complexity: angles, overlays, destinations, backup recording, devices, network and accessories.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 2 December 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Switcher Studio: Build the Live Setup Your Stream Needs</h1>
+        <p>The choice that shapes a Switcher Studio setup is not the plan name but how complicated your next broadcast is. One presenter talking into a phone needs almost nothing. A service with three angles, a scoreboard, a remote guest and two destinations is a different production with different failure points. Decide the shape of the stream first, and let the software, devices and accessories follow.</p>
+        <h2>Count angles before you count cameras</h2>
+        <p>Switcher runs on gear you already own: iPhones, iPads, Macs and Android devices sync into one multicamera production, with up to nine angles available. Every angle you add is another device to charge, mount, focus and babysit, and another thing that can drop mid-broadcast. Choose the number of angles you can cut between without losing the thread. Two is usually enough to make a static subject feel alive — a wide shot plus a close-up. Three is comfortable for a service or a match. Past four, you are no longer buying cameras; you are hiring a director.</p>
+        <h2>The single-camera stream: one phone, one job</h2>
+        <p>A talking-head stream, a tutorial, a solo creator working a chat: one device does this well, and a second camera is often wasted effort. What a single angle lacks is texture — something for the eye to do. Switcher fills that gap with graphics, titles, overlays, slides and pre-recorded video, plus music and sound effects, rather than with hardware. If it still feels flat, the cheapest upgrade is a second device you already own, not a new lens. Run one real broadcast on one camera and watch where attention goes.</p>
+        <h2>Multicam: what two to nine angles asks of you</h2>
+        <p>Once you cross into multicamera, the constraint moves from gear to attention. Someone has to switch angles live, watch comments, cue the replay and notice the camera that just went dark. Switcher puts that on one screen — switch angles, add graphics and bring in remote guests from a single interface — with up to five remote guests live, so a guest's connection becomes part of your production. Instant Replay, the last 10, 20 or 30 seconds of the stream, changes how an event feels more than any other feature, and the one most often forgotten. Name an operator before you name the angles.</p>
+        <h2>Overlays, titles and picture-in-picture: compose the frame</h2>
+        <p>Layers are where a competent multicam stream becomes a watchable one. Switcher's multimedia layer covers custom graphics, titles, overlays, slides and scoreboards; the usual pattern is a base angle with a lower third and a small picture-in-picture window for a guest or a second view. Keep the lower third clear of the scoreboard zone. Judge text size on a phone screen, not on the laptop you produce from. And treat every overlay as part of the run of show, because a title that appears four seconds late reads as a mistake.</p>
+        <h2>Pick destinations before you pick a plan</h2>
+        <p>Multistreaming is why many teams arrive here: one broadcast to YouTube, Facebook, Instagram, TikTok, X and others at once, plus an embed on your own site. Comments from Facebook and YouTube can be read in one place, which matters once three platforms are live. Answer these before you commit:</p>
+        <ul>
+            <li>Which platforms must be live at once, and do your account permissions cover all of them?</li>
+            <li>Does the stream need to sit on your own site, ad-free and without related-video recommendations?</li>
+            <li>Who reads chat, and on which platform, while the switcher runs the show?</li>
+            <li>Which destination is the master — the one whose framing you optimise for?</li>
+        </ul>
+        <h2>Match the setup to the stream</h2>
+        <table>
+            <thead><tr><th>Stream shape</th><th>Angles</th><th>Layers and extras</th><th>Destinations</th><th>Operator load</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Solo talking head</td><td>One device</td><td>Lower third, slides, pre-recorded clips</td><td>One platform, or a site embed</td><td>Presenter runs it alone</td></tr>
+            <tr>
+            <td>Interview or panel</td><td>Two to three</td><td>Titles, picture-in-picture, five remote guests</td><td>Two or three at once</td><td>One switcher, one chat reader</td></tr>
+            <tr>
+            <td>Service, match or event</td><td>Three to six</td><td>Scoreboard, overlays, instant replay</td><td>Several at once, plus site embed</td><td>Switcher plus a second pair of eyes</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=01702JgzUgiOeXioB_ad9TUn3EP4V10WyadMh6LZ5jXuOzclCwd6sHN9cKPbuaFOQzhj4ja1NQkgjQgbMGSw_bcLS_aqRNhvKn_bE_bmj1w_c_c&new=https%3A%2F%2Fwww.switcherstudio.com" target="_blank" rel="sponsored nofollow noopener">Shop Switcherstudio</a>.</p>
+        <h2>Recording, replay and the file you keep</h2>
+        <p>A stream that exists only on someone else's platform is not a recording you own. Switcher keeps video files, edits and brand assets together in the same dashboard as the broadcast, and instant replay already depends on those seconds being buffered. Plan the archive with the broadcast: decide what the master file is, who downloads it, how fast it can be reposted as a clip, and assign it to a person. Pulling it from the platform afterwards means a lower-quality copy and a delay.</p>
+        <h2>Devices, network and power: the unglamorous half</h2>
+        <p>Multicamera work lives or dies on the network. Every synced device sends video over the local wireless link while every destination receives a stream, so crowded venue Wi-Fi can fail a production that tested perfectly at home. Treat the connection as equipment: test it in the room, at the hour you will stream, and keep a fallback. Batteries behave the same way — a phone on a tripod with the screen awake for ninety minutes will not finish on a partial charge. iOS, iPadOS, macOS and Android devices can all join one production, but somebody still has to track which device is charged and pointed at what.</p>
+        <h2>Subscriptions and accessories: buy the smallest kit</h2>
+        <p>The commercial argument is consolidation: one subscription in place of separate streaming software, a multistreaming service, a hosting platform and a monetization tool, with no dedicated hardware required. The page frames the saving as $2,000–$10,000+ in gear costs, and that is the honest frame — a phone-based studio is cheap because the cameras already exist. Tiers and current pricing are listed on the page, so compare them against your own angle count instead of assuming you need the largest option. Monetization costs $0.99 per transaction rather than a percentage of sales. Spend on accessories in this order: audio, mounts and tripods, power, and only then another camera. A fourth angle with bad sound is worth less than two angles that are easy to hear. Use the 14-day free trial to load-test the setup you actually plan to run, guests and all.</p>
+        <blockquote><p>What a brilliant invention. A sat truck, a cameraman, a graphics system, a video server, a director, and vision mixer all in your pocket.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=01702JgzUgiOeXioB_ad9TUn3EP4V10WyadMh6LZ5jXuOzclCwd6sHN9cKPbuaFOQzhj4ja1NQkgjQgbMGSw_bcLS_aqRNhvKn_bE_bmj1w_c_c&new=https%3A%2F%2Fwww.switcherstudio.com" target="_blank" rel="sponsored nofollow noopener">Start your 14-day free trial</a></p>
+        </div>
+        <p>The pattern holds across every shape: the production sets the kit, not the other way round. Count the angles, name the operator, choose the destinations, decide where the master file lands — then buy only that.</p>
+        <p style="font-size:13px;color:#888;">Switcherstudio 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=01702JgzUgiOeXioB_ad9TUn3EP4V10WyadMh6LZ5jXuOzclCwd6sHN9cKPbuaFOQzhj4ja1NQkgjQgbMGSw_bcLS_aqRNhvKn_bE_bmj1w_c_c&new=https%3A%2F%2Fwww.switcherstudio.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>
