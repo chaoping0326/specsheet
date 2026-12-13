@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrale Brico : bien acheter chauffage et outillage | SpecSheet</title>
+    <meta name="description" content="Guide d'achat Centrale Brico : choisir un chauffage d'appoint, lire les remises, éviter les faux bons plans et comprendre la livraison gratuite ou à la carte.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; DIY</div>
+    <div class="dateline">Published 30 November 2026</div>
+    <span class="chip">DIY</span>
+    <h1>Centrale Brico : bien acheter chauffage et outillage</h1>
+        <p>Centrale Brico n'est pas une quincaillerie de quartier : c'est un catalogue de bricolage et de jardin organisé autour de deux saisons. L'hiver, la boutique met en avant le chauffage — poêles à pétrole, poêles à bois, radiateurs, cheminées électriques — et l'été, elle bascule vers le jardin, la tondeuse et l'arrosage. Entre les deux, l'outillage électroportatif, la peinture et l'éclairage assurent le fond de rayon. Comprendre cette alternance est la première chose utile à savoir, parce qu'elle explique les remises : les plus fortes portent presque toujours sur ce qui doit sortir du stock avant la saison suivante.</p>
+        <h2>Ce que la boutique couvre vraiment</h2>
+        <p>Cinq rayons structurent le catalogue. Le chauffage et le traitement de l'air regroupent cheminées électriques, poêles à bois et à granulés, poêles à pétrole, radiateurs électriques fixes, sèche-serviettes et fumisterie. L'électroportatif couvre perceuses-visseuses, compresseurs, scies stationnaires, coupe-carrelage et chargeurs. Le jardin va de la tondeuse et de la débroussailleuse au broyeur de végétaux, au taille-haie, au souffleur, en passant par les cuves extérieures, la micro-irrigation et les programmateurs d'arrosage. La peinture et la droguerie proposent lasures, peintures pour murs et plafonds, peintures pour bois et traitements d'étanchéité. Enfin l'éclairage, des spots encastrables aux suspensions et à l'éclairage extérieur.</p>
+        <h2>Trois achats qui tiennent la saison</h2>
+        <table>
+            <thead><tr><th>Produit</th><th>Pourquoi celui-là</th><th>Prix affiché</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Poêle à pétrole Inverter 7748, 4650 W</td><td>Programmable à la semaine, réservoir 7,2 L, annoncé pour 76 m².</td><td>599 € puis 545,21 €</td></tr>
+            <tr>
+            <td>Débroussailleuse thermique EINHELL GC-BC 36-4 S</td><td>37,7 cm³, 1 kW, manche démontable : le bon compromis pour un terrain moyen.</td><td>197,95 € puis 172,09 €</td></tr>
+            <tr>
+            <td>Radiateur vertical Noirot RAD NEO, 1500 W</td><td>Aluminium monobloc, détection de fenêtre ouverte, 44 x 105,7 cm.</td><td>286,90 € puis 253,91 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a3wFQetq5APzIQSYS6gB_bnAm2AdFA6kh5iEBofP7j3Q5rIy8D7dfnr_b4WItXZgxylfHtu3o_ay0uY0HqTrIsrIPjJsMyP1j_bBFvmQ_c_c&new=https%3A%2F%2Fwww.centrale-brico.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Centrale Brico</a>.</p>
+        <p>Ces trois références montrent les trois usages que la boutique sert le mieux : chauffer une pièce sans toucher à l'installation, entretenir un terrain de taille moyenne, et remplacer un radiateur fixe sans refaire l'électricité. Le poêle à pétrole est le seul des trois qui demande une pièce ventilée et un réservoir rempli proprement, deux contraintes à accepter avant d'acheter. Le radiateur, lui, se choisit à la puissance et à l'encombrement : 1500 W pour une pièce correctement isolée, et la hauteur avant la largeur si le mur est étroit.</p>
+        <h2>Lire les prix et les remises</h2>
+        <ul>
+            <li>Chaque fiche affiche deux prix : l'ancien barré et le prix remisé, avec le pourcentage de baisse.</li>
+            <li>Les remises visibles vont de 5 à 23 %, les plus fortes concernant le gros matériel de saison.</li>
+            <li>La mention livraison gratuite s'applique au produit, pas au panier entier : vérifiez-la fiche par fiche.</li>
+            <li>Certaines références ne sont livrables qu'en France, d'autres aussi en Belgique, selon le drapeau affiché.</li>
+        </ul>
+        <p>La bonne méthode consiste à comparer le prix remisé, jamais le pourcentage. Une remise de 23 % sur une tondeuse thermique représente plusieurs dizaines d'euros, alors qu'une remise de 5 % sur une cuve de 650 litres ne change presque rien à la décision. Regardez aussi ce que le prix inclut : un produit livré gratuitement et un produit livré à la carte ne se comparent pas sur le seul montant affiché, et c'est souvent la livraison qui fait la différence sur un poêle ou une pergola volumineuse.</p>
+        <h2>Le chauffage d'abord</h2>
+        <p>Si vous cherchez une solution pour cet hiver, la hiérarchie est simple. Une cheminée électrique encastrable, comme la TAGU Powerflame 23 pouces à 249 €, donne un foyer visible sans conduit et se pilote à la télécommande. Un poêle à pétrole électronique chauffe plus fort pour un budget proche, mais impose de stocker du combustible. Un poêle à bois ou à granulés demande un conduit et un entretien, et ne se choisit pas en un après-midi. La pergola bioclimatique HABRITA à 1 254,94 € et l'amphore GRAF de 600 litres à 683,91 € sont d'autres chantiers : elles se planifient, elles ne s'improvisent pas.</p>
+        <blockquote><p>La remise n'est un bon plan que si le produit règle un problème que vous avez déjà.</p></blockquote>
+        <h2>Le jardin, un chantier de printemps</h2>
+        <p>Le rayon jardin se lit en surface plutôt qu'en marque. La tondeuse thermique GC-PM 56/2 S HW d'EINHELL annonce une coupe de 56 cm, 2,8 kW et cinq fonctions pour un terrain allant jusqu'à 2 200 m² : c'est le format d'un grand jardin plat, pas d'une pelouse de ville. En dessous, une débroussailleuse et un taille-haie couvrent les bordures et les haies, tandis qu'un broyeur de végétaux règle la question des branchages. Pour l'arrosage, la cuve murale SLIM de GRAF en 650 litres se fixe au mur et se raccorde à l'arrosoir ou au goutte-à-goutte. Mesurez votre terrain et votre mur avant de commander, pas après.</p>
+        <h2>Ce qu'il faut éviter</h2>
+        <p>Évitez d'acheter un poêle à pétrole pour une pièce mal ventilée ou occupée par de jeunes enfants, même à prix cassé : ce n'est pas un radiateur comme les autres. Évitez la tondeuse thermique si votre terrain est petit et plat, une tondeuse électrique suffit et demande moins d'entretien. Évitez les accessoires ajoutés au dernier moment, tuyau, enrouleur ou pulvérisateur, quand vous n'avez pas encore mesuré la longueur nécessaire. Et évitez de profiter d'une remise pour changer un appareil qui fonctionne : le déstockage est fait pour vider un stock, pas pour résoudre un problème de confort.</p>
+        <h2>Livraison et emballages abîmés</h2>
+        <p>La boutique affiche un paiement sécurisé, une garantie satisfait ou remboursé, et une livraison à la carte en plus de la livraison gratuite sur une partie du catalogue. Elle propose aussi des produits neufs dont l'emballage est abîmé, une catégorie souvent oubliée qui permet d'acheter le même appareil moins cher quand seul le carton a souffert. C'est un bon terrain pour un outil que vous utiliserez peu, à condition de vérifier que le produit lui-même est complet et garanti. Pour un appareil de chauffage, préférez le neuf sous emballage d'origine : le retour est plus simple si un défaut apparaît.</p>
+        <h2>L'essentiel</h2>
+        <p>Choisissez d'abord l'usage, ensuite la puissance, et regardez le prix remisé plutôt que le pourcentage. Vérifiez la livraison fiche par fiche, acceptez la contrainte de ventilation si vous prenez un poêle à pétrole, et gardez les achats d'accessoires pour un second panier. Les prix et les stocks évoluent, donc confirmez la fiche produit avant de commander.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a3wFQetq5APzIQSYS6gB_bnAm2AdFA6kh5iEBofP7j3Q5rIy8D7dfnr_b4WItXZgxylfHtu3o_ay0uY0HqTrIsrIPjJsMyP1j_bBFvmQ_c_c&new=https%3A%2F%2Fwww.centrale-brico.com%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Centrale Brico</a></p>
+        </div>
+        <p>Un catalogue saisonnier récompense celui qui sait ce qu'il vient chercher : un chauffage d'appoint, une tondeuse adaptée à son terrain, un radiateur au bon format. Vérifiez la remise réelle, la livraison et la disponibilité sur la fiche, puis commandez la référence qui correspond à votre pièce.</p>
+        <p style="font-size:13px;color:#888;">Centrale Brico 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e3a3wFQetq5APzIQSYS6gB_bnAm2AdFA6kh5iEBofP7j3Q5rIy8D7dfnr_b4WItXZgxylfHtu3o_ay0uY0HqTrIsrIPjJsMyP1j_bBFvmQ_c_c&new=https%3A%2F%2Fwww.centrale-brico.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

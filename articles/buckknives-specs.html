@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buck Knives: Which Model to Buy First, and Why | SpecSheet</title>
+    <meta name="description" content="A buying guide to Buck knives: the 110 versus the 112, how the price ladder works, which handle to choose, and when the free-shipping threshold pays.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Outdoor</div>
+    <div class="dateline">Published 6 November 2026</div>
+    <span class="chip">Outdoor</span>
+    <h1>Buck Knives: Which Model to Buy First, and Why</h1>
+        <p>Buck sells one idea in fourteen shapes: a lockback folding knife built to be used rather than admired. The catalogue is organised around that idea, with a Classics section that carries the models most people recognise, an Everyday Carry section for the smaller ones, and separate lines for hunting, camping, fishing and the kitchen. The consequence for a buyer is that the decision is almost never about which knife is better. It is about which size you will actually carry, and the price ladder is tight enough that the answer is usually the model that fits your pocket rather than the model at the top of the page.</p>
+        <h2>The classic, and the smaller classic</h2>
+        <p>The 110 Folding Hunter is the reference point at $89.99, and the 112 Ranger at $79.99 is the same pattern in a shorter, lighter package. That ten-dollar gap decides most first purchases. If the knife will live in a pocket, take the 112: it is the one that gets carried, and a carried knife beats a better knife left in a drawer. If it will live in a glovebox, a tool bag or a hunting pack, take the 110, because the extra handle length is what makes it comfortable for longer cutting. The 055 The 55 is the smallest of the traditional shapes at $84.99, which makes it the right pick for a suit pocket or a handbag.</p>
+        <h2>Three models worth starting with</h2>
+        <table>
+            <thead><tr><th>Model</th><th>Best use</th><th>Current price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>722 Spitfire</td><td>The cheapest way into the range, and the lightest to carry.</td><td>$59.99</td></tr>
+            <tr>
+            <td>112 Ranger</td><td>The classic pattern in the size people actually pocket.</td><td>$79.99</td></tr>
+            <tr>
+            <td>110 Folding Hunter</td><td>The reference knife: longer handle, more leverage, desk or pack.</td><td>$89.99</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dfccozD5MI_aTtC9FrrqDizzAjRiLsv0PzslHAk5vZKkJMVqLqacOwwB89bRTh8aTrX83LIEGkCkAiRe1WV27ZQsH2HZdpHKV0WNIYQ_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">Shop Buckknives</a>.</p>
+        <p>Those three cover the ordinary cases, and the Spitfire is the one to think about if you have never carried a knife and are not sure you will. It costs less than the Ranger, it is the model the store lists among its top sellers, and it tells you within a week whether a knife in your pocket is a habit or a novelty. The other two are the same family in two lengths, so once you know which length you reach for, the rest of the Classics line is a matter of handle material rather than function.</p>
+        <h2>When the price ladder stops being about size</h2>
+        <p>Above about a hundred and eighty dollars the range changes character. The 110 and 112 Crossbar Elite models at $254.99 and $244.99, the 110 Slim Heritage Elite at $204.99, the 112 Slim Heritage Elite at $184.99 and the Range Elite family from $224.99 to $240.99 are not better versions of the same working knife; they are the same pattern in premium finishes, aimed at people who already own the working version. The 119 Special at $99.99 and the 192 Vanguard at $129.99 sit in between and are the models to look at if you want one knife for hunting rather than for a pocket. Buy in the Elite tier only after you know the pattern suits your hand, because the premium is in the finish, not in the function.</p>
+        <h2>Handles, customising and the gift angle</h2>
+        <ul>
+            <li>Handle options vary by model, with black phenolic and a cocobolo heritage wood among the choices shown on the product pages.</li>
+            <li>Some models offer a standard or finger-grooved handle, which changes how the knife sits in the hand more than it changes the look.</li>
+            <li>The store has a customise section that lets you build a knife rather than pick one from the shelf.</li>
+            <li>Web exclusives and special releases are limited runs, so a model you like may not be restocked in the same finish.</li>
+        </ul>
+        <p>The customise section is the part of the site worth visiting before you buy a second knife. Choosing the handle, the finish and the engraving turns a standard model into something you will keep, and it is also the honest answer to the gift question: a knife is a personal object, and a personalised one lands better than a more expensive stock model. The holiday gift guide groups the same catalogue by recipient, and the stocking-stuffer end of it is where the smaller traditional shapes sit. Buy a gift card only if you genuinely do not know whether the recipient wants a folder or a fixed blade.</p>
+        <blockquote><p>Buy the knife you will carry, not the knife you would display.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the top of the price ladder on a first purchase. A $250 Elite model does not cut better than a $90 Folding Hunter, and the difference only becomes visible to someone who has used the base model long enough to want a nicer version of it. Skip the very small traditional shapes if your hands are large, because a tiny handle is uncomfortable under load no matter how well the blade is made. Skip buying two knives in the same length, and skip the limited runs unless you have already decided the pattern works for you.</p>
+        <h2>Shipping, timing and the threshold</h2>
+        <p>Shipping is free on U.S. orders over ninety-nine dollars, which is a threshold most single knives do not reach. The 110 Folding Hunter at $89.99 misses it by ten dollars, and the 112 Ranger misses it by twenty, so a lone purchase usually pays postage. That is worth planning around: if you are buying a knife and a sharpener, or two knives, the second item often costs less than the shipping you would otherwise pay. Stock on the special releases moves quickly, and the model pages show whether a finish is still available, so check before you plan a purchase around a particular handle.</p>
+        <h2>The short version</h2>
+        <p>Choose the size by where the knife will live, the model by the job, and only then look at the finish. Start with the 722 or the 112 if you are unsure, move to the 110 when you know you want a longer handle, and treat the Elite tier as a second purchase for someone who already owns the working model. Prices, finishes and availability move, so check the model page before you buy.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dfccozD5MI_aTtC9FrrqDizzAjRiLsv0PzslHAk5vZKkJMVqLqacOwwB89bRTh8aTrX83LIEGkCkAiRe1WV27ZQsH2HZdpHKV0WNIYQ_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">Shop Buck Knives</a></p>
+        </div>
+        <p>A good working knife is a long purchase, not an impressive one, and this range is priced so that the sensible choice is also the cheap one. Check the current price and the available handles, then buy the model that matches how you will actually carry it.</p>
+        <p style="font-size:13px;color:#888;">Buckknives 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dfccozD5MI_aTtC9FrrqDizzAjRiLsv0PzslHAk5vZKkJMVqLqacOwwB89bRTh8aTrX83LIEGkCkAiRe1WV27ZQsH2HZdpHKV0WNIYQ_c_c&new=https%3A%2F%2Fbuckknives.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

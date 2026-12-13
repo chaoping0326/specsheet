@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixbook: How to Order Photo Books Before the Cutoff | SpecSheet</title>
+    <meta name="description" content="A practical Mixbook guide: the two shipping deadlines that matter, which format to pick, how the $79 free-shipping line changes your basket, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 2 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Mixbook: How to Order Photo Books Before the Cutoff</h1>
+        <p>Every photo-book order in December fails for the same reason: the editing takes longer than the shipping. Mixbook's own page makes that tension visible by running a countdown next to a shipping table. Standard shipping has to be ordered by Tuesday 12/15 to arrive for Christmas, and foil cards and lay-flat photo books need one extra day, so those have to be in by Monday 12/14. If you are reading this with an unfinished book in your drafts folder, the deadline is the first decision, not the cover material.</p>
+        <h2>Two deadlines, not one</h2>
+        <p>The page lists three cut-offs rather than one, and they are worth writing down separately. Standard shipping closes on Tuesday 12/15; expedited closes on Wednesday 12/16; rush closes on Thursday 12/17. All three run to 11:59pm PT. The line most people miss is the small print about production: foil cards and lay-flat photo books need one extra day in the queue, which pushes the standard-shipping date back to Monday 12/14 and moves the other two dates back by a day as well.</p>
+        <p>That single extra day is the difference between a gift and an apology, so it should drive the format choice. If your book has to be a lay-flat, work backwards from 12/14 and treat the weekend before it as the real deadline. A standard hardcover simply gives you until 12/15.</p>
+        <h2>Pick the format before you open the editor</h2>
+        <p>Mixbook's catalogue splits into photo books, calendars, Christmas cards and canvas prints, and the sub-collections inside photo books do most of the choosing for you: family, travel, year in review, wedding, coffee table. Starting from the collection rather than from a blank project is faster because the themes are already matched to the kind of photos you have. A year-in-review book wants one photo per month and a lot of white space; a travel book wants dense spreads and captions; a wedding book wants full-bleed images and almost no text.</p>
+        <p>Two format notes are easy to overlook. Calendars are sold for the year ahead, and the 2027 calendars are already on the page at 55% off, which makes them the cheapest thing to add to an order that is already close to free shipping. And books can run up to 400 pages, which the site points out is close to double what competitor photo books allow. For a family archive rather than a gift, that page count changes both the price and the number of evenings it takes.</p>
+        <table>
+            <thead><tr><th>Format</th><th>Best for</th><th>Lead-time note</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Standard photo book</td><td>Gifts, year in review, family books</td><td>Order by Tue 12/15 for Christmas</td></tr>
+            <tr>
+            <td>Lay-flat photo book</td><td>Weddings, travel, full-bleed spreads</td><td>Needs one extra day: order by Mon 12/14</td></tr>
+            <tr>
+            <td>Calendar</td><td>Cheap add-on, grandparent gifts</td><td>2027 calendars currently 55% off</td></tr>
+            <tr>
+            <td>Christmas cards</td><td>Bulk sending, one strong photo</td><td>Foil cards need the extra day too</td></tr>
+            <tr>
+            <td>Canvas print</td><td>Wall piece from a single image</td><td>Not part of the book production queue</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e56851lldhao1NZuwVPlxsTBBd91oxxdkPOMOM8rTF8VGRvfeGwYFQkj4wOf0oFYpYwdncoc_an4wIVRb4bLCioG4NWKyIpbh5Ts2Bg_c_c&new=https%3A%2F%2Fmixbook.com" target="_blank" rel="sponsored nofollow noopener">Shop Mixbook</a>.</p>
+        <h2>Where the $79 threshold changes the maths</h2>
+        <p>The current promotion is 45-55% off almost everything plus free shipping on orders of $79 or more, with the code NOWGIFT. The discount is the headline, but the $79 line is the part that should shape your basket. A single small photo book often lands under the threshold, and paying shipping on a discounted order eats a good share of the saving. Adding a 2027 calendar, which is separately discounted at 55%, is usually the cheapest way to cross the line without buying something you did not want.</p>
+        <p>Orders of ten or more photo books or calendars unlock extra savings, which is aimed squarely at the group-order case rather than the single gift. If two households are ordering together, combining into one basket is worth the coordination, because ten books at a discount beat five books bought twice.</p>
+        <h2>Group books and the tools that make them bearable</h2>
+        <p>Mixbook Studio is the browser editor: pick a free theme, upload the photos, then either arrange them yourself or let Auto-Create place them before you add text and stickers. Multiple people can work on one project by invitation, and the project owner controls permissions, so contributors can add photos and edit the design without being able to reorder the final copy. That is the right setting for a family book, where the risk is not bad design but someone quietly replacing the photos you chose.</p>
+        <p>Two smaller features save real time. Story Mode, the AI-assisted builder, asks a few questions, takes your photos and produces a first draft, which is useful when you have 300 images and no idea where to start. And if you have ordered before, you can copy a previous book or calendar and swap in new photos, which turns an annual project into an hour's work rather than a weekend's.</p>
+        <h2>What to skip</h2>
+        <p>Skip the upgrade you cannot see in a photograph. Foil and specialty covers photograph beautifully in marketing and read as a detail on a shelf; they are worth it on a wedding book that will be handled, and hard to justify on a calendar that gets thrown away in January. Skip the 400-page maximum unless the content genuinely exists; a padded book costs more and looks thinner. And skip ordering two sizes of the same book to compare: one order over $79 already clears the threshold, so the second size is just money.</p>
+        <ul>
+            <li>Write the shipping date on the calendar first, then work backwards to the editing deadline.</li>
+            <li>If you want lay-flat or foil, assume you have lost a day and order on 12/14 at the latest.</li>
+            <li>Build the basket to just over $79, not just under it; a discounted calendar is the cheapest way across.</li>
+            <li>Use Auto-Create or Story Mode for the first draft, then fix the ten spreads that matter.</li>
+            <li>Invite collaborators as editors, not owners, if the book is a family project.</li>
+        </ul>
+        <blockquote><p>The page quotes Wirecutter of the New York Times calling Mixbook the best photo book you can buy for the money, and repeats its own claim of being the top-rated service in the category. Treat both as marketing you can test: order one small book before you commit the family archive to it.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e56851lldhao1NZuwVPlxsTBBd91oxxdkPOMOM8rTF8VGRvfeGwYFQkj4wOf0oFYpYwdncoc_an4wIVRb4bLCioG4NWKyIpbh5Ts2Bg_c_c&new=https%3A%2F%2Fmixbook.com" target="_blank" rel="sponsored nofollow noopener">Start your Mixbook</a></p>
+        </div>
+        <p>The order of operations is unglamorous but it works. Choose the format from the deadline, choose the collection from the photos, build the basket to clear $79 with a discounted calendar, and let the editor draft before you spend an evening on it. Support runs around the clock, so the real failure is starting on 12/16 with a lay-flat book.</p>
+        <p style="font-size:13px;color:#888;">Mixbook 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e56851lldhao1NZuwVPlxsTBBd91oxxdkPOMOM8rTF8VGRvfeGwYFQkj4wOf0oFYpYwdncoc_an4wIVRb4bLCioG4NWKyIpbh5Ts2Bg_c_c&new=https%3A%2F%2Fmixbook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAC holiday gifts by budget: $25, $60 and $175 | SpecSheet</title>
+    <meta name="description" content="A spend-tier plan for MAC’s holiday sets: what $25 buys, why $55 on brushes beats a third lip kit, and the per-item maths behind the $175 calendar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Beauty</div>
+    <div class="dateline">Published 29 October 2026</div>
+    <span class="chip">Beauty</span>
+    <h1>MAC holiday gifts by budget: $25, $60 and $175</h1>
+        <p>Set the number before you open the page. Gift shopping on a makeup site goes wrong in one predictable way: you start with a person in mind, the page shows you eleven sets, and you finish with three of them and no idea what you spent. MAC’s holiday range is easier to handle from the other direction. Decide a figure per person, then look only at the sets that sit under it.</p>
+        <h2>Under $25: the trios and the small combos</h2>
+        <p>This is where most gifts should land, and the range is deep enough that you do not have to repeat yourself. The lip trios sit at $22.75 and $22.40, the Teddy Love lip combo at $21.00, the Plumping Powerhouses combo at $24.50. At those prices a trio works out around $7.50 per shade, so the third shade is effectively the gift. The condition is the same for every set here: two of the three shades have to be wearable, or you have bought one lipstick and two ornaments.</p>
+        <h2>Around $30 to $40: where the choice gets interesting</h2>
+        <p>Three sets sit in the middle band, and they suit three different people. The eye duo at $30.80 is for someone with a routine already; two shades extend it. The crayon duo at $27.30 is for someone who does not like brushes. The eye shadow palette at $34.30 is the only set in this band that replaces something rather than adding to it, which makes it the safest gift for a person whose makeup bag you have never seen. If you are buying blind, buy the palette.</p>
+        <table>
+            <thead><tr><th>Budget</th><th>What to buy</th><th>Why this one</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Under $25</td><td>Lip trio at $22.75, Teddy Love combo at $21.00</td><td>Lowest risk per person, easy to buy for several people</td></tr>
+            <tr>
+            <td>Under $30</td><td>Plumping Powerhouses combos at $24.50, crayon duo at $27.30</td><td>Slightly more product without a jump in price</td></tr>
+            <tr>
+            <td>Under $40</td><td>Eye shadow palette at $34.30, eye duo at $30.80</td><td>A set that replaces something the person already uses</td></tr>
+            <tr>
+            <td>Around $55</td><td>Finishing Touch Brush Kit at $55.30</td><td>The only set here that outlasts the season</td></tr>
+            <tr>
+            <td>Around $55</td><td>MAC Celebrity Nudes Lip Vault at $52.50</td><td>For the person who already owns the trios</td></tr>
+            <tr>
+            <td>Around $175</td><td>24 Days Of MAC Icons Advent Calendar at $175.00</td><td>A fan’s gift, or a deliberate month-long trial</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=565e2dGgLrY5iIkcvVBq_a0KIYYIiEM9EAtew4pgbX0WG5M6hZWZMwWpqOdEloheEcYWM2uERAmoqEMJ53dag5T5EkbNzEby5rdqQ1g_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop Maccosmetics</a>.</p>
+        <h2>Fifty-five dollars on brushes is the least exciting good idea</h2>
+        <p>The brush kit at $55.30 costs more than any lip set and looks like the least festive thing on the page. It is also the only item here that will still be in use in five years. Brushes do not expire, do not date and are the first thing a beginner leaves out. For someone assembling a kit from nothing, brushes plus one $21.00 lip combo cover more ground than a palette plus a calendar. For someone with a full set already, skip it: a second set lives in a drawer.</p>
+        <h2>The $175 calendar, divided by twenty-four</h2>
+        <p>The advent calendar is the largest number on the page, and the useful way to read it is per day: <strong>$175.00</strong> across twenty-four items is a little over $7 an item. Twenty-four small products is a month of decisions made for somebody else. Buy it for a person who enjoys the ritual of opening something daily. Do not buy it as an impressive gift for a person whose taste you cannot predict, because most of twenty-four products will not be their colour.</p>
+        <h2>The $52.50 vault belongs to a second-year buyer</h2>
+        <p>A nude lip vault is a specific pleasure: many variations on a theme, most of them close to each other. That is exactly wrong for a first purchase and exactly right for the person who has already found the finish they like and wants more of it. If you are guessing, a single trio at $22.75 does the same job of introduction at a quarter of the price, and the recipient gets to choose the shade.</p>
+        <h2>The discount is applied, not negotiated</h2>
+        <p>The holiday kits are reduced by 30 percent online and in store, and the struck-through regular prices sit next to the current ones: $44.00 to $30.80, $32.50 to $22.75, $49.00 to $34.30, $30.00 to $21.00. That is a genuine reduction rather than a lead-in price, and the honest reading is that the sets are cheaper than their usual price, not that the discount makes an unsuitable set suitable. A 30 percent saving on three shades you dislike is 30 percent off nothing.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second lip trio for the same person, since the second set is where duplicates begin. Skip a palette for someone who owns one they like. Skip the calendar if last year’s is still half full, which is common with any set of twenty-four. And skip buying two mid-priced sets instead of one good one: at this price level, one brush kit and one trio is a better present than four small boxes.</p>
+        <h2>Six checks before you pay</h2>
+        <ul>
+            <li>Write the budget per person before you look at a single set.</li>
+            <li>Count the shades in a trio you would actually wear, not the shades you admire.</li>
+            <li>Check the struck-through price to confirm the 30 percent applies to that set.</li>
+            <li>Prefer the palette over the duo when you do not know the person’s routine.</li>
+            <li>Treat the calendar as a gift for a fan, priced per day rather than per box.</li>
+            <li>Buy one good item rather than two mid-priced ones at the same total.</li>
+        </ul>
+        <blockquote><p>A gift set is a good gift when the number of shades the person will use is higher than the number they will not.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Buy the trio or the combo for everyone on the list, because it is the set that fails least often. Add the palette for the one person whose routine you know. Spend the brush kit money on the person who is starting from nothing. Leave the vault and the calendar for the two people who have already told you they want them, or for yourself, and buy them after the small gifts are settled rather than before.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=565e2dGgLrY5iIkcvVBq_a0KIYYIiEM9EAtew4pgbX0WG5M6hZWZMwWpqOdEloheEcYWM2uERAmoqEMJ53dag5T5EkbNzEby5rdqQ1g_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop MAC holiday sets</a></p>
+        </div>
+        <p>MAC’s holiday range is wide, discounted in a way you can verify, and arranged so that a sensible order costs less than an instinctive one. Work from a figure, count the shades, and let the calendar and the vault sit at the top of the range where they belong. The sets are the same product at a lower price, and the decision is still about who will use them.</p>
+        <p style="font-size:13px;color:#888;">Maccosmetics 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=565e2dGgLrY5iIkcvVBq_a0KIYYIiEM9EAtew4pgbX0WG5M6hZWZMwWpqOdEloheEcYWM2uERAmoqEMJ53dag5T5EkbNzEby5rdqQ1g_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

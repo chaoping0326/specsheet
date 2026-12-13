@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lycamobile France: choose data, not minutes | SpecSheet</title>
+    <meta name="description" content="The three Lycamobile France plans differ by data and roaming, not by calls. What 7.99, 8.99 and 11.99 euros buy, and which settings to change first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 25 October 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>Lycamobile France: choose data, not minutes</h1>
+        <p>If you are an English speaker living in France, the mobile decision is usually presented as a choice between brands. It is really a choice between data allowances, because every plan on this site includes <strong>unlimited calls and texts inside France</strong>. Lycamobile is a small operator running on Bouygues Telecom’s network, with no commitment and no cancellation fee, and the site sells three monthly plans that differ almost entirely in how much data they hand you and how much of it travels with you.</p>
+        <h2>Three plans, one real difference</h2>
+        <p>The 60 GB plan costs 7.99 euros per 30 days. The 200 GB plan is listed at 9.99 euros and billed at 8.99 euros per 30 days. The 350 GB plan, Lyca M, is 11.99 euros per 30 days. All three include unlimited national calls and SMS, all three include 5G, and all three include a free SIM or eSIM with free activation. The gap between the cheapest and the most expensive is four euros a month, which is the price of one coffee, and it buys nearly six times the data.</p>
+        <table>
+            <thead><tr><th>Plan</th><th>Price per 30 days</th><th>Data and roaming</th><th>Who it fits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>60 GB</td><td>7.99 euros</td><td>60 GB in France, 11 GB usable in the EU, Ukraine and Moldova</td><td>A phone used for messaging, maps and calls</td></tr>
+            <tr>
+            <td>200 GB</td><td>8.99 euros</td><td>200 GB in France, 14 GB roaming</td><td>A phone used for video and streaming</td></tr>
+            <tr>
+            <td>Lyca M, 350 GB</td><td>11.99 euros</td><td>350 GB in France, 19 GB roaming, unlimited international calls to 51 destinations</td><td>A household that uses a hotspot, or calls abroad</td></tr>
+            <tr>
+            <td>PCS bundle, 300 GB</td><td>14.99 euros</td><td>300 GB 5G plus a payment card</td><td>Someone who wants the card as well as the data</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b91a1CfxedgBW_aZL0EaWCKo_bONF9G3gO6VH_bOTIph_amtP5_bKAuFX4O2K4IKfh3pvLKxYk0H81X0naPxKjOb7PigJ53pZkiLvlCKhRQ_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lycamobile</a>.</p>
+        <h2>The roaming allowance is the number to check</h2>
+        <p>The headline data applies in mainland France. The roaming line is the smaller number beside it: <strong>11 GB</strong> on the cheapest plan, <strong>14 GB</strong> on the middle one, <strong>19 GB</strong> on Lyca M, usable in the EU, Ukraine and Moldova. If you cross a border once a month for a weekend, the cheapest plan is fine. If you work from a laptop tethered to the phone while travelling, 11 GB disappears in a few days, and the honest calculation is that a plan upgrade costs less than the out-of-bundle data. Read the roaming line before the big number, because the big number does not travel.</p>
+        <h2>Keeping your number: the RIO route</h2>
+        <p>Porting an existing French number is free and takes three steps using your RIO code, the identifier your current operator must give you. Ask the old operator for it, keep the line active until the transfer completes, and do not cancel the old contract first: a cancelled line cannot be ported. The site describes the process as free conservation of your number, which is accurate, but the timing is on you. Transfer at the start of a billing period rather than the end, so you are not paying two operators for a month you used once.</p>
+        <h2>eSIM is one device, decided at purchase</h2>
+        <p>The eSIM is free and activates by QR code as soon as the order is placed, which is genuinely convenient if you are arriving in France with a phone that supports it. The limit is stated plainly on the site: an eSIM is tied to one device, and a second phone or a connected watch needs a second eSIM. That rules out swapping the plan between a work phone and a personal one. If you change phones often, take the physical SIM, which moves.</p>
+        <h2>Auto-renew is the only setting that costs money</h2>
+        <p>These are prepaid monthly plans, and auto-renew is on unless you turn it off. The site is specific: disable renewal at most 24 hours before the plan expires. Miss that window and the plan renews, which is fine if you intended it and annoying if you were leaving the country. Set a reminder for the day before, or pay month by month deliberately. This is the single setting that turns a cheap plan into a subscription you forgot about.</p>
+        <h2>Registration is mandatory, so do it on day one</h2>
+        <p>French prepaid SIMs must be registered, and the store states it as an obligation rather than an option. Register the SIM or eSIM as soon as it arrives, using the registration page on the site, because an unregistered line can be suspended. It takes a few minutes. The same page also handles top-ups if you need credit outside the plan.</p>
+        <h2>What to skip</h2>
+        <p>Skip the 10 euro Pass National S unless you buy in a shop: the site says that plan is sold only through resellers, so it will not appear in the online basket. Skip the 1 euro promotional offers if you need a stable number. Skip the largest plan if your phone is your only device and you do not travel: 350 GB in France is more than a phone can use. And skip keeping two operators running in parallel longer than the port requires.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Choose by the roaming allowance, not only by the French data figure.</li>
+            <li>Decide eSIM or physical SIM before checkout, because the eSIM cannot move.</li>
+            <li>Ask your current operator for the RIO code and keep the line live until the port finishes.</li>
+            <li>Put a reminder in the calendar for the day before the plan expires.</li>
+            <li>Register the SIM or eSIM the day it arrives, as French rules require.</li>
+        </ul>
+        <blockquote><p>On a prepaid plan, the cheapest thing you can do is remember the renewal date.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the 60 GB plan if the phone is for calls, maps and messages, and move up only after a month shows you what you actually use. Take the physical SIM unless you are arriving with an eSIM-capable phone and no intention of changing it. Port the number at the start of a cycle, register the line immediately, and set the renewal reminder before the first month ends. That sequence costs nothing and avoids every avoidable charge on this site.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b91a1CfxedgBW_aZL0EaWCKo_bONF9G3gO6VH_bOTIph_amtP5_bKAuFX4O2K4IKfh3pvLKxYk0H81X0naPxKjOb7PigJ53pZkiLvlCKhRQ_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Compare Lycamobile France plans</a></p>
+        </div>
+        <p>Lycamobile is not trying to be the best network in France; it is trying to be the cheapest way onto a good one, and on that measure the three plans are clear. Data is the variable, roaming is the trap, and the settings around renewal and registration are where money is lost. Choose the allowance you will use, port your number properly, and the monthly bill stays the number on the page.</p>
+        <p style="font-size:13px;color:#888;">Lycamobile 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b91a1CfxedgBW_aZL0EaWCKo_bONF9G3gO6VH_bOTIph_amtP5_bKAuFX4O2K4IKfh3pvLKxYk0H81X0naPxKjOb7PigJ53pZkiLvlCKhRQ_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

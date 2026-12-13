@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiDeal: come scegliere un iPhone ricondizionato | SpecSheet</title>
+    <meta name="description" content="Guida a CertiDeal: capire i gradi Premium, Eccellente e Buono, confrontare i prezzi dello stesso modello e evitare gli errori tipici sull'usato.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Refurbished Tech</div>
+    <div class="dateline">Published 26 November 2026</div>
+    <span class="chip">Refurbished Tech</span>
+    <h1>CertiDeal: come scegliere un iPhone ricondizionato</h1>
+        <p>Su CertiDeal il modello non è la variabile che decide il prezzo: lo è il grado di condizione. Lo stesso iPhone 13 Pro da 128 GB in grafite compare nel catalogo a 330,99 euro come Buono e a 418,99 euro come Eccellente, cioè quasi novanta euro di differenza per un telefono che, a livello di scheda tecnica, è identico. Capire questa scala è tutto: chi compra guardando solo il nome del modello paga troppo, chi guarda solo il prezzo più basso rischia di ricevere un esemplare con più segni di quanto si aspettava. La scelta ragionevole sta nel mezzo, e dipende da come userai il telefono.</p>
+        <h2>Come funziona il grado di condizione</h2>
+        <p>Il catalogo divide ogni modello per grado, e il grado descrive lo stato estetico, non le funzioni: uno smartphone Buono funziona come uno Premium, cambia la quantità di segni sul telaio e sul vetro. Il grado Premium è il più vicino al nuovo, l'Eccellente mostra segni leggeri, il Buono è il più conveniente e il più onesto da comprare se il telefono vivrà in una custodia. La stessa logica si applica al MacBook Air 13 pollici del 2020 e alle altre categorie del sito. Prima di guardare il prezzo, quindi, decidi quanto ti importa dell'aspetto: è l'unica cosa che il grado misura davvero.</p>
+        <h2>Tre esempi per capire la scala</h2>
+        <table>
+            <thead><tr><th>Esemplare</th><th>Grado</th><th>Prezzo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>iPhone 13 Pro 128 GB grafite</td><td>Buono</td><td>330,99 €</td></tr>
+            <tr>
+            <td>iPhone 13 Pro 128 GB grafite</td><td>Eccellente</td><td>418,99 €</td></tr>
+            <tr>
+            <td>iPhone 13 Pro Max 128 GB oro</td><td>Premium</td><td>488,99 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cbe1DWUIZj0b_alMQe34z9ps1WDhO6W2fIU8_aW0YO_b0qgbd4nUCrnOq3hoSipHnssERGqKtjORG1RBHl1eMYOUZStWfR9K5XMSNUk8w_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">Shop Certideal</a>.</p>
+        <p>Le prime due righe sono lo stesso telefono, stesso colore, stessa memoria: cambia solo il grado, e la differenza è di 88 euro. La terza riga aggiunge schermo e corpo più grandi e un grado superiore, e costa 158 euro più della prima. Se il tuo dubbio è tra un 13 Pro Buono e un 13 Pro Eccellente, la domanda da farsi è una sola: userai una custodia e un vetro temperato? Se la risposta è sì, il grado Buono è la scelta più razionale del catalogo. Se il telefono resta nudo sulla scrivania, l'Eccellente si difende meglio.</p>
+        <h2>Meglio un modello vecchio premium o uno nuovo buono</h2>
+        <p>Con lo stesso budget si aprono due strade. Un iPhone 12 da 64 GB in grado Eccellente costa 241,99 euro, un iPhone 13 da 128 GB in grado Eccellente 324,99 euro, e un iPhone SE 3 del 2022 da 64 GB in grado Premium 211,99 euro. Il modello più recente con più memoria vale la spesa se tieni il telefono tre o quattro anni; il modello più vecchio in grado alto conviene se lo cambi ogni due anni o se ti serve un secondo telefono. La memoria, però, non si aggiorna: 64 GB sono pochi per chi registra video, e su un ricondizionato conviene sempre salire di taglio prima di salire di grado. Un iPhone 11 Pro da 64 GB in grado Buono costa 233,99 euro ed è la porta d'ingresso alla gamma Pro; un 13 Pro Max da 128 GB in grado Buono, a 387,99 euro, è il compromesso per chi guarda molti video e vuole comunque uno schermo grande.</p>
+        <h2>Cosa controllare prima di ordinare</h2>
+        <ul>
+            <li>Il grado esatto nella scheda del prodotto, che è indicato accanto al prezzo e non solo nel titolo.</li>
+            <li>La memoria e il colore, perché lo stesso modello convive in catalogo in decine di combinazioni diverse.</li>
+            <li>La presenza della foto reale del pezzo, che su questo sito distingue un esemplare unico dagli altri.</li>
+            <li>La disponibilità del taglio di memoria che ti serve: 64, 128 e 256 GB non esistono in tutti i gradi.</li>
+        </ul>
+        <p>Il catalogo è organizzato per modello e per famiglia, con pagine dedicate a iPhone 11, 12, 13, 14, 16 e alle versioni Pro, Pro Max, Mini e SE, oltre a una sezione HONOR per il mondo Android. Le promozioni stagionali, come quella natalizia pubblicizzata in home page, cambiano il prezzo ma non il grado: un Buono in offerta resta un Buono. Vale la pena guardare anche le recensioni pubblicate sul sito, che segnalano un servizio rapido e un prodotto conforme all'offerta, con spedizioni a volte più lente del previsto: è un'informazione utile per chi ha fretta.</p>
+        <blockquote><p>Il grado non cambia cosa fa il telefono: cambia solo quanto ti importa di come appare.</p></blockquote>
+        <h2>Cosa evitare</h2>
+        <p>Evita di comprare il grado più alto su un modello che ha già tre o quattro anni: paghi una finitura impeccabile su un telefono che tra due anni sarà comunque da sostituire. Evita la memoria minima se usi il telefono come macchina fotografica, perché 64 GB si riempiono in un'estate. Evita di scegliere il colore prima del grado, dato che il colore desiderato spesso esiste solo in una condizione, e quella condizione potrebbe essere la più cara. Ed evita di comprare due esemplari dello stesso modello per risparmiare sulla spedizione: è la strada più rapida per ritrovarti con un telefono che non ti serve.</p>
+        <h2>Foto reali e resi</h2>
+        <p>La cosa che distingue questo catalogo dagli altri rivenditori di ricondizionato è la sezione dedicata alle foto reali: ogni esemplare è un pezzo unico, fotografato, e questo riduce la sorpresa all'apertura del pacco. Sfruttala. Guarda la foto del telefono che stai per comprare, confrontala con quella dello stesso modello in grado superiore e decidi se la differenza estetica giustifica il prezzo. Controlla anche la politica di reso prima di ordinare, perché su un prodotto usato il reso è la rete di sicurezza che rende sensato l'acquisto a distanza.</p>
+        <h2>In sintesi</h2>
+        <p>Scegli prima il taglio di memoria, poi il grado in base a come tratterai il telefono, e solo alla fine il colore. Un Buono con custodia è il miglior rapporto qualità-prezzo del catalogo, un Eccellente è la scelta per chi vuole un aspetto curato, un Premium ha senso sui modelli recenti. I prezzi cambiano con le promozioni, quindi verifica la scheda aggiornata prima di ordinare.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cbe1DWUIZj0b_alMQe34z9ps1WDhO6W2fIU8_aW0YO_b0qgbd4nUCrnOq3hoSipHnssERGqKtjORG1RBHl1eMYOUZStWfR9K5XMSNUk8w_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">Vai al negozio CertiDeal</a></p>
+        </div>
+        <p>Un ricondizionato comprato bene dura quanto un nuovo, e costa molto meno: la differenza la fanno il grado scelto e la memoria. Guarda la foto reale del pezzo, leggi la scheda e conferma il prezzo attuale prima di completare l'ordine.</p>
+        <p style="font-size:13px;color:#888;">Certideal 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cbe1DWUIZj0b_alMQe34z9ps1WDhO6W2fIU8_aW0YO_b0qgbd4nUCrnOq3hoSipHnssERGqKtjORG1RBHl1eMYOUZStWfR9K5XMSNUk8w_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

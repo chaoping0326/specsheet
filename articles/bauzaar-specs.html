@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bauzaar: cuccia, snack e acquario scelti senza sbagliare | SpecSheet</title>
+    <meta name="description" content="Come orientarsi nel pet shop Bauzaar: taglie delle cucce, snack e bundle per le feste, reparto acquari e soglia di spedizione gratuita da verificare.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Fashion</div>
+    <div class="dateline">Published 15 October 2026</div>
+    <span class="chip">Fashion</span>
+    <h1>Bauzaar: cuccia, snack e acquario scelti senza sbagliare</h1>
+        <p>Il cane che dorme sul divano non ha un problema di cuccia: ha un problema di cuccia sbagliata, comprata per la taglia che aveva da cucciolo o per il colore che stava bene nel soggiorno. Bauzaar vende per cani, gatti, conigli e roditori, pesci e acquariologia, uccelli e rettili, e la parte più utile del catalogo non è la quantità ma la suddivisione per specie: ogni reparto ha esigenze diverse, e comprare bene significa quasi sempre comprare dentro il reparto giusto. Questa guida serve a impostare l'ordine prima di aprire il carrello, partendo dalle tre domande che contano davvero: chi dorme, dove dorme, e quanto sporca.</p>
+        <h2>La Cuccia: Prima la Misura, Poi l'Estetica</h2>
+        <p>Il criterio corretto è la lunghezza del cane disteso, muso compreso, più una decina di centimetri; il criterio sbagliato è la taglia scritta sulla confezione, che cambia da produttore a produttore. Nel catalogo convivono forme molto diverse — la cuccia morbida ciambella Batuffolo di Record a 24,99 €, la cuccetta rettangolare in tessuto vellutato EveryDay di Ferribiella a 43,99 €, la cuccia da interno Solid Blu di Fabotex a 37,99 €, fino alla Luxury di CanadianCat a 199,99 € per gatti e cani di taglia piccola. La differenza di prezzo non è solo estetica: una ciambella avvolgente è perfetta per un cane che si acciambella, mentre un cane che si allunga ha bisogno di un rettangolo con fondo rigido, altrimenti la struttura si affloscia dopo un mese. E poi c'è il lavaggio: se il rivestimento non si sfila e non entra in lavatrice, la cuccia più bella diventa la più sporca della casa.</p>
+        <table>
+            <thead><tr><th>Esigenza</th><th>Esempio in catalogo</th><th>Prezzo indicato</th><th>Cosa verificare</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cane che si acciambella, interno</td><td>Cuccia morbida ciambella Batuffolo Record</td><td>24,99 €</td><td>Diametro interno rispetto alla lunghezza distesa</td></tr>
+            <tr>
+            <td>Cane che si allunga</td><td>Cuccetta rettangolare vellutata EveryDay Ferribiella</td><td>43,99 €</td><td>Rigidità del fondo e cerniere del rivestimento</td></tr>
+            <tr>
+            <td>Gatto o cane piccolo esigente</td><td>Cuccia Luxury CanadianCat</td><td>199,99 €</td><td>Ingombro reale in stanza, non solo la taglia</td></tr>
+            <tr>
+            <td>Cortile o terrazzo</td><td>Brandina richiudibile PetUp</td><td>35,99 €</td><td>Tessuto esterno e facilità di piegatura</td></tr>
+            <tr>
+            <td>Regalo di Natale per cane</td><td>Bundle snack Limited Edition</td><td>19,99 €</td><td>Contenuto effettivo e scadenza degli snack</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7b38_bkoMQuL0eTfsbXrpaJ3uwO_ay7EEjiKv0XphNnsfFzC9xUyvVLfgPO1mfes3kSBRCUDBuJ7RZn2VlG7NgDMzKSCFEtY_aF80C_b5w_c_c&new=https%3A%2F%2Fwww.bauzaar.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bauzaar</a>.</p>
+        <h2>Snack e Feste: il Reparto Più Stagionale</h2>
+        <p>Il periodo natalizio porta in catalogo una quantità di prodotti che ha senso solo se la si legge come regalo, non come dieta: l'albero di Natale artigianale di snack per cani a 4,99 €, la stella di Natale per gatti allo stesso prezzo, i bundle convenienza a 19,99 € per i cani e 14,99 € per i gatti, le calze della befana con snack assortiti Vitakraft a 14,49 € e il cofanetto per gatti con tiragraffi e giochi Record a 16,99 €. Sono articoli da comprare quando servono, non da accumulare: gli snack hanno una scadenza, e un cane che riceve tre confezioni regalo in una settimana finisce per mangiarle tutte insieme. Se devi fare più regali, conviene distribuire le occasioni — una confezione a Natale, una a gennaio — invece di concentrare tutto sotto l'albero.</p>
+        <h2>Acquari, Uccelli e Rettili: Dove l'Errore Costa</h2>
+        <p>Nei reparti meno frequentati l'errore si paga più caro, perché un pesce o un rettile non tollera un allestimento improvvisato. Il sito dedica una sezione all'acquariologia con un marchio dichiarato in esclusiva, e il catalogo include pesci, arredi, substrati e accessori: qui la regola è comprare prima ciò che serve a far maturare l'acqua — filtro, substrato, piante o nascondigli — e solo dopo l'animale, perché la vasca matura in settimane, non in ore. Lo stesso vale per gabbie e terrari, dove la dimensione minima non è un consiglio ma il limite sotto il quale l'animale sta male. Se stai partendo da zero, conviene leggere prima e comprare dopo, anche a costo di fare due ordini separati.</p>
+        <h2>Spedizione: la Soglia Va Verificata al Checkout</h2>
+        <p>Il sito comunica la spedizione gratuita in modo non del tutto coerente: il banner in homepage parla di 29 €, mentre il footer riporta 59 € di spesa. È una discrepanza che conviene risolvere al carrello, dove la soglia effettiva viene applicata, invece di fidarsi dell'una o dell'altra cifra. In pratica: se stai comprando una sola cuccia o due confezioni di snack, aggiungi al carrello e leggi il totale prima di pagare, perché su ordini piccoli i costi di consegna possono annullare il vantaggio. Il reso è descritto come semplice e in pochi clic, e c'è un programma fedeltà che assegna punti a ogni acquisto: entrambi sono argomenti a favore dell'acquisto diretto, ma solo se l'ordine supera la soglia che il carrello ti mostra.</p>
+        <h2>Come Impostare un Ordine Sensato</h2>
+        <p>La sequenza che funziona è sempre la stessa: prima le necessità ricorrenti — cibo, lettiera, sacchetti, snack di uso quotidiano — poi l'acquisto stagionale, infine il regalo. In questo modo il carrello supera naturalmente la soglia della spedizione senza dover aggiungere un articolo inutile all'ultimo minuto, e le spese di consegna restano una voce sola. Per le cucce vale la pena misurare il posto in cui andrà, non solo l'animale: una ciambella da 24,99 € che non entra accanto al divano resta un acquisto sbagliato anche se il prezzo era giusto. E per gli acquari, l'ordine parte dall'allestimento, non dal pesce.</p>
+        <ul>
+            <li>Misura il cane disteso, muso compreso, prima di scegliere la taglia della cuccia.</li>
+            <li>Controlla che il rivestimento si sfili e si possa lavare in lavatrice.</li>
+            <li>Compra gli snack delle feste quando servono: hanno una scadenza.</li>
+            <li>Per l'acquario, acquista prima filtro, substrato e nascondigli, poi l'animale.</li>
+            <li>Leggi la soglia di spedizione gratuita direttamente al checkout.</li>
+        </ul>
+        <blockquote><p>Una cuccia si sceglie sulla misura del cane che si allunga, non su quella del cucciolo che è stato.</p></blockquote>
+        <h2>In Sintesi</h2>
+        <p>Per il cane: una forma che corrisponda a come dorme e un rivestimento lavabile, con la ciambella Record come opzione economica e la cuccetta Ferribiella se l'animale si distende. Per il gatto: una cuccia chiusa o un tiragraffi, e per le feste un cofanetto che unisca gioco e riposo. Per gli altri reparti, acquari e terrari compresi, la regola è allestire prima e popolare dopo. Su tutto, verifica la soglia di spedizione al carrello e approfitta del programma fedeltà sugli acquisti ricorrenti.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7b38_bkoMQuL0eTfsbXrpaJ3uwO_ay7EEjiKv0XphNnsfFzC9xUyvVLfgPO1mfes3kSBRCUDBuJ7RZn2VlG7NgDMzKSCFEtY_aF80C_b5w_c_c&new=https%3A%2F%2Fwww.bauzaar.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai a Bauzaar</a></p>
+        </div>
+        <p>Prezzi, disponibilità e contenuto dei bundle sono indicati nelle schede prodotto, mentre le condizioni di spedizione e reso vanno lette nelle pagine di servizio; controlla il totale al carrello prima di confermare l'ordine.</p>
+        <p style="font-size:13px;color:#888;">Bauzaar 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7b38_bkoMQuL0eTfsbXrpaJ3uwO_ay7EEjiKv0XphNnsfFzC9xUyvVLfgPO1mfes3kSBRCUDBuJ7RZn2VlG7NgDMzKSCFEtY_aF80C_b5w_c_c&new=https%3A%2F%2Fwww.bauzaar.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

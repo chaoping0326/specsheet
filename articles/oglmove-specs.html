@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OGL Move: the $89 line that orders the whole winter shop | SpecSheet</title>
+    <meta name="description" content="Free shipping starts at $89 at OGL Move, the price of its heaviest winter pants. How the $49 tops, $79 to $89 trousers and $135 two-piece set compare.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Lifestyle</div>
+    <div class="dateline">Published 4 November 2026</div>
+    <span class="chip">Lifestyle</span>
+    <h1>OGL Move: the $89 line that orders the whole winter shop</h1>
+        <p>The number <strong>$89.00</strong> does two jobs at OGL Move: it is the free-shipping threshold, and it is the price of the Double Waistband Straight Leg Winter Pants. That coincidence is the most useful thing on the page, because it means one considered purchase of the heaviest item in the shop clears the shipping minimum exactly — and two cheap items bought to reach the same line usually do not. Read the rest of the catalogue against that $89, and the price bands stop looking like a range and start looking like a plan.</p>
+        <h2>Three bands, not a range</h2>
+        <p>The winter pieces sit in three bands. Tops are $49, with one collared version at <strong>$55</strong>. Trousers are $79, with the pocketed double-waistband pair at <strong>$89</strong>. The two-piece set is <strong>$135</strong>. A few items on the same page reach $148, $179 and $198, so the pieces discussed here are the middle of the shop rather than its ceiling — worth knowing before you assume the set is the most expensive way in.</p>
+        <h2>What each piece is for</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>What it is for</th><th>What to check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>ProWarm Ruched Sides Tuckable Mockneck Top</td><td>$49</td><td>a top that stays tucked under a waistband</td><td>ruched sides under a close jacket</td></tr>
+            <tr>
+            <td>LiteWarm Surplice Long Sleeve Ruched Top</td><td>$49</td><td>a neckline without a scarf</td><td>the surplice front over a base layer</td></tr>
+            <tr>
+            <td>ProWarm Collared Surplice Top</td><td>$55</td><td>the one top that reads as a shirt</td><td>$6 more than the plain mockneck</td></tr>
+            <tr>
+            <td>High Waisted Warm Straight Leg Pull On Winter Pant</td><td>$79</td><td>warmth with no fly and no zip</td><td>a pull-on waist under fine knits</td></tr>
+            <tr>
+            <td>Double Waistband Straight Leg Winter Pants with Pockets</td><td>$89</td><td>pockets plus a defined waist</td><td>the pair that clears free shipping alone</td></tr>
+            <tr>
+            <td>Stretchy High Rise Fly-Front Wide Leg Trouser</td><td>$79</td><td>the office version of the winter trouser</td><td>the wide leg length before you order</td></tr>
+            <tr>
+            <td>2Pcs Set Mockneck Top & High Waisted Pull On Pant</td><td>$135</td><td>one order, one matched colour</td><td>the sum of the two singles, first</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33edSOlXTUpYo4OG_a0fvlfZO0SrolypGixP8gzGL6GT5EImawKkaw6J1Apw3hWdr0qhrOXgW_a_bgeKuTjESiQvH0AzkCJ3SK_bVpcwrA_c_c&new=https%3A%2F%2Foglmove.com" target="_blank" rel="sponsored nofollow noopener">Shop Oglmove</a>.</p>
+        <h2>The two-piece set is not automatically the deal</h2>
+        <p>Line the components up at their single prices — a mockneck top at $49 and the pull-on winter pant at $79 — and you get $128, which is roughly $7 <em>less</em> than the <strong>$135</strong> set. If those are indeed the two pieces in the bundle, the set is not a discount; it is a convenience with a small premium, and it earns its place only if you want exactly that pairing in that colour and would rather place one order than two. Confirm the contents on the set page before you treat the bundle as the cheaper route.</p>
+        <h2>Buy the trousers first</h2>
+        <p>Trousers are where this shop is actually differentiated, and they are also the constraint: the $79 pull-on and the $89 double-waistband pair do the same job with different waists, and the fly-front wide leg at $79 is the version you can wear to work. Start there, because a warm trouser decides how much of the winter you spend outdoors, while a fifth top changes very little. The $89 pair is the one to default to if you carry a phone and keys and dislike a bag on a walk; the $79 pull-on is the one to default to if you wear the trousers under a long knit.</p>
+        <h2>The tops solve necklines, not warmth</h2>
+        <p>Three of the four tops are $49, and the differences between them are neckline and seam placement rather than weight: a tuckable mockneck, a surplice with ruching, a shoulder-tuck version. The $55 collared surplice is the one that reads as a shirt under a jacket, which is the only reason to pay the extra $6 in this band. If you already own a black fine-knit, buying two $49 tops in the same colour is the most common way to waste money here.</p>
+        <h2>The $5 and the Friday maths</h2>
+        <p>The page advertises a membership day: an extra <strong>$5</strong> off and double points every Friday in December, free to join. On a $49 top, $5 is ten per cent and worth the click; on the $135 set it is under four per cent and not a reason to move your order. The page also says shipping and discount codes are calculated at checkout, so the grid price is not the final figure — enter the code before you judge a cart total, and do not assume the discount already shows.</p>
+        <h2>Two shipping lines to reconcile</h2>
+        <p>The page states both free shipping on orders over $89.00 and free standard shipping on all orders, which cannot both be current. Treat $89 as the number that matters, confirm the shipping line in the cart, and use the return window as your safety net: 365 days is long enough to test a waistband and a rise in your own weather rather than in a photograph, which is the only reliable way to judge a winter trouser.</p>
+        <h2>Before you order</h2>
+        <ul>
+            <li>Pick the trouser first and let it set the basket: the $89 pair clears free shipping on its own, the $79 pairs need a code or a second item.</li>
+            <li>Check the set contents against the singles before paying $135 for what may be $128 of clothing.</li>
+            <li>Enter the discount code at checkout, since the page says codes and shipping are calculated there rather than in the grid.</li>
+            <li>One top per neckline you actually wear; three $49 mocknecks in the same colour is the trap in this price band.</li>
+            <li>Use the 365-day return window to test the rise and the waistband, not to keep two sizes of the same trouser.</li>
+        </ul>
+        <blockquote><p>A winter wardrobe is decided at the waist and the ankle; the tops only decide what the photograph looks like.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>One pair of trousers at $79 or $89, one top at $49, and a second top only if the neckline is genuinely different from the first. That basket lands at $128 to $138, which is where free shipping sits anyway, and it leaves the $135 set for the moment you want the matched look in one delivery rather than the moment you want a bargain. Buy in that order and the shop's three bands do the work of a stylist for you.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33edSOlXTUpYo4OG_a0fvlfZO0SrolypGixP8gzGL6GT5EImawKkaw6J1Apw3hWdr0qhrOXgW_a_bgeKuTjESiQvH0AzkCJ3SK_bVpcwrA_c_c&new=https%3A%2F%2Foglmove.com" target="_blank" rel="sponsored nofollow noopener">Shop OGL Move</a></p>
+        </div>
+        <p>The pieces that earn their price here are the ones you can wear twice in a week without thinking: the pocketed trouser, the tuckable mockneck, the collared top under a coat. The pieces that do not are the third variation of a shape you already own, however low the price looks next to the set.</p>
+        <p style="font-size:13px;color:#888;">Oglmove 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33edSOlXTUpYo4OG_a0fvlfZO0SrolypGixP8gzGL6GT5EImawKkaw6J1Apw3hWdr0qhrOXgW_a_bgeKuTjESiQvH0AzkCJ3SK_bVpcwrA_c_c&new=https%3A%2F%2Foglmove.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>

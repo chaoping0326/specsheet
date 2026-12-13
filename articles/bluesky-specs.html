@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Sky Planners: Choose the Layout Before the Cover | SpecSheet</title>
+    <meta name="description" content="How to buy a Blue Sky 2027 planner: weekly-monthly versus vertical, 5x8 versus 8.5x11, which layouts suit which job, and what to skip in the range.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg:#F5F7FA;
+            --card:#FFFFFF;
+            --ink:#12161D;
+            --muted:#5E6875;
+            --line:#E7EBF1;
+            --orange:#FF5A1F;
+            --orange-soft:#FFEDE5;
+            --sky:#1B9CFC;
+            --sky-soft:#E7F3FF;
+            --amber:#FFB020;
+            --mint:#12B76A;
+            --shadow:0 12px 30px rgba(18,22,29,.07);
+            --shadow-lg:0 24px 60px rgba(18,22,29,.12);
+            --t:all .25s ease;
+        }
+        html { -webkit-font-smoothing:antialiased; }
+        body {
+            font-family:'Manrope',sans-serif;
+            background:var(--bg);
+            color:var(--ink);
+            line-height:1.75;
+        }
+        h1,h2,h3,h4 {
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            line-height:1.15;
+            letter-spacing:-0.02em;
+        }
+        .container { max-width:1140px; margin:0 auto; padding:0 28px; }
+        a { color:inherit; text-decoration:none; }
+        .eyebrow { font-family:'Sora',sans-serif; font-size:13px; font-weight:700; color:var(--orange); }
+        header {
+            background:rgba(255,255,255,.85);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+        .nav-wrap {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:76px;
+        }
+        .logo {
+            font-family:'Sora',sans-serif;
+            font-weight:800;
+            font-size:20px;
+            letter-spacing:-0.03em;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            color:var(--ink);
+        }
+        .logo .mark {
+            width:30px;
+            height:30px;
+            border-radius:9px;
+            background:var(--orange);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 6px 14px rgba(255,90,31,.35);
+        }
+        .logo .mark svg { width:16px; height:16px; }
+        .logo b { color:var(--ink); }
+        .nav-links a {
+            font-size:14.5px;
+            font-weight:600;
+            color:var(--muted);
+            margin-left:6px;
+            padding:9px 15px;
+            border-radius:999px;
+            transition:var(--t);
+        }
+        .nav-links a:hover { background:var(--orange-soft); color:var(--orange); }
+        article { max-width:800px; margin:0 auto; padding:60px 0 0; }
+        .crumb { font-size:14px; color:var(--muted); margin-bottom:22px; }
+        .crumb a { color:var(--orange); font-weight:700; }
+        .chip {
+            display:inline-block;
+            font-size:12.5px;
+            font-weight:700;
+            padding:7px 16px;
+            border-radius:999px;
+            background:var(--sky-soft);
+            color:var(--sky);
+            margin-bottom:20px;
+        }
+        .dateline {
+            font-family:'Sora',sans-serif;
+            font-size:12.5px;
+            font-weight:600;
+            color:var(--muted);
+            letter-spacing:0.06em;
+            text-transform:uppercase;
+            margin-bottom:14px;
+        }
+        article h1 { font-size:44px; font-weight:800; margin-bottom:26px; }
+        article p { font-size:17.5px; color:var(--muted); margin-bottom:22px; }
+        article h2 { font-size:27px; margin:44px 0 16px; }
+        article strong { color:var(--ink); font-weight:700; }
+        article ul { margin:0 0 22px 22px; }
+        article li { margin-bottom:10px; font-size:17px; color:var(--muted); }
+        article li::marker { color:var(--orange); }
+        article p a {
+            color:var(--orange);
+            font-weight:700;
+            border-bottom:1px solid var(--orange-soft);
+        }
+        article p a:hover { border-bottom-color:var(--orange); }
+        .tested {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px 32px;
+            margin:32px 0;
+            box-shadow:var(--shadow);
+        }
+        .tested h4 {
+            font-size:16px;
+            margin-bottom:14px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .tested h4 i {
+            width:9px;
+            height:9px;
+            border-radius:50%;
+            background:var(--orange);
+            display:inline-block;
+        }
+        .tested ul { margin:0 0 0 20px; }
+        .tested li { font-size:15.5px; color:var(--muted); margin-bottom:9px; }
+        .tested li::marker { color:var(--sky); }
+        table {
+            width:100%;
+            border-collapse:separate;
+            border-spacing:0;
+            margin:28px 0;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            overflow:hidden;
+            box-shadow:var(--shadow);
+        }
+        th,td {
+            padding:15px 18px;
+            text-align:left;
+            font-size:15px;
+            vertical-align:top;
+        }
+        th {
+            background:#F0F3F8;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:13px;
+            color:var(--muted);
+            text-transform:uppercase;
+            letter-spacing:0.04em;
+        }
+        td { border-top:1px solid var(--line); }
+        td b { color:var(--orange); font-weight:700; }
+        td a { color:var(--sky); font-weight:700; }
+        .note { font-size:13.5px; color:var(--muted); margin:-10px 0 26px; }
+        .verdict {
+            background:linear-gradient(135deg, var(--orange), #FF8A4C);
+            border-radius:26px;
+            padding:40px;
+            margin:44px 0;
+            text-align:center;
+            box-shadow:0 24px 60px rgba(255,90,31,.28);
+        }
+        .verdict h4 {
+            font-family:'Manrope',sans-serif;
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:rgba(255,255,255,.9);
+            margin-bottom:8px;
+        }
+        .verdict .n {
+            font-family:'Sora',sans-serif;
+            font-size:58px;
+            font-weight:800;
+            color:#fff;
+        }
+        .verdict p { color:#fff; font-size:16.5px; margin:14px 0 0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:44px 0;
+        }
+        .pros,.cons {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:22px;
+            padding:30px;
+            box-shadow:var(--shadow);
+        }
+        .pros h3,.cons h3 {
+            font-size:18px;
+            margin-bottom:16px;
+            display:flex;
+            align-items:center;
+            gap:9px;
+        }
+        .pros h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:#E4F8EE;
+        }
+        .cons h3::before {
+            content:"";
+            width:22px;
+            height:22px;
+            border-radius:50%;
+            background:var(--orange-soft);
+        }
+        .pros li,.cons li {
+            margin-left:18px;
+            font-size:15.5px;
+            margin-bottom:9px;
+            color:var(--muted);
+        }
+        .pros li::marker { color:var(--mint); }
+        .cons li::marker { color:var(--orange); }
+        .cta {
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:26px;
+            padding:46px 40px;
+            margin:48px 0;
+            text-align:center;
+            box-shadow:var(--shadow-lg);
+        }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--muted); font-size:15px; margin-bottom:26px; }
+        .btn {
+            display:inline-block;
+            font-family:'Manrope',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            padding:16px 38px;
+            border-radius:999px;
+            background:var(--orange);
+            color:#fff;
+            box-shadow:0 14px 30px rgba(255,90,31,.32);
+            transition:var(--t);
+        }
+        .btn:hover { transform:translateY(-3px); }
+        .related { max-width:800px; margin:0 auto 80px; }
+        .related h2 { font-size:22px; margin-bottom:16px; }
+        .related a {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:16px;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:16px;
+            padding:18px 24px;
+            margin-bottom:12px;
+            font-family:'Sora',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            transition:var(--t);
+        }
+        .related a:hover {
+            transform:translateX(5px);
+            border-color:transparent;
+            box-shadow:var(--shadow);
+            color:var(--orange);
+        }
+        .related a span {
+            font-family:'Manrope',sans-serif;
+            font-weight:600;
+            font-size:13px;
+            color:var(--sky);
+        }
+        footer {
+            background:#fff;
+            border-top:1px solid var(--line);
+            padding:60px 0 32px;
+        }
+        .foot-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:38px;
+            margin-bottom:44px;
+        }
+        .foot-col h4 { font-family:'Sora',sans-serif; font-size:15px; margin-bottom:16px; }
+        .foot-col p { color:var(--muted); font-size:14.5px; max-width:300px; }
+        .foot-col a {
+            display:block;
+            color:var(--muted);
+            font-size:14.5px;
+            margin-bottom:10px;
+            transition:var(--t);
+        }
+        .foot-col a:hover { color:var(--orange); }
+        .copyright {
+            border-top:1px solid var(--line);
+            padding-top:24px;
+            color:var(--muted);
+            font-size:13.5px;
+        }
+        @media(max-width:768px){
+            .container{padding:0 20px;}
+            article h1{font-size:32px;}
+            article h2{font-size:23px;}
+            .pros-cons{grid-template-columns:1fr;}
+            .foot-grid{grid-template-columns:1fr 1fr;}
+            .nav-links{display:none;}
+            table{font-size:13.5px;}
+            th,td{padding:12px;}
+        }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">
+            <span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" fill="#fff"/></svg></span>
+            <span><b>Spec</b>Sheet</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">How We Test</a>
+            <a href="../index.html#privacy">About</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <div class="crumb"><a href="../index.html#reads">Reviews</a> &nbsp;/&nbsp; Beauty</div>
+    <div class="dateline">Published 4 December 2026</div>
+    <span class="chip">Beauty</span>
+    <h1>Blue Sky Planners: Choose the Layout Before the Cover</h1>
+        <p>A dated planner is the rare purchase where the cover is the least important decision you will make. Blue Sky sells its 2027 planners and calendars as a set of layouts in several sizes, and almost every one of them is available in a dozen prints, so the pattern you like today will be sold out or replaced by the time you need a refill. What you actually live with for twelve months is the grid: how much writing space a week gets, whether the month sits beside it or in front of it, and whether the page opens flat in a bag. Decide that first and the rest of the catalogue sorts itself out.</p>
+        <h2>Start with the layout, not the cover</h2>
+        <p>The range splits three ways. Weekly-monthly is the classic: a month spread for the overview and a week spread for the detail, which suits anyone balancing a job and a household. Vertical weekly is the newer layout, with the week divided into columns so each day becomes a list rather than a paragraph; it suits people who plan by task and time block. Monthly plus notes is the lightest option, a month spread followed by lined pages, which suits students, project notebooks and anyone who does not need a week view at all. The store also groups planners by use, so there is a professional section for work, an everyday carry section for small bags, and a planner layout guide that compares the three grids side by side.</p>
+        <h2>Three picks that cover most people</h2>
+        <table>
+            <thead><tr><th>Planner</th><th>Who it suits</th><th>Price on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Passages 2027 Weekly Monthly 8.5x11</td><td>The default desk planner: month view plus week view.</td><td>$20.00</td></tr>
+            <tr>
+            <td>Professional Enterprise 2027 Weekly Monthly 8.5x11</td><td>The office pick, drawn from the store's professional section.</td><td>$20.00</td></tr>
+            <tr>
+            <td>Middleton 2027 Monthly + Notes 6x8</td><td>A small monthly book for notes rather than appointments.</td><td>$18.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b99x7DEsx5PMvriVhSzjbEJ_bFslpS2LzgFIc4zwcFWO_aJw3htDuRqLhEUW_a_aXiu8F2XrWNYR19zVrczKa7GqbMzZaQFr2AggJ72aQ_c_c&new=https%3A%2F%2Fwww.bluesky.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bluesky</a>.</p>
+        <p>Those three cover the ordinary cases: a large weekly-monthly for the desk, a second one for the office, and a small monthly notebook for everything that is not a meeting. If you want one planner and nothing else, take the first row. If you already keep a work calendar in software and only need paper for personal plans, the third row is enough, and it is the cheapest way into the range. The collaboration covers, including the Day Designer prints and the Sincerely Jules and Rach Parcell editions, use the same interiors at the same twenty-dollar price, so paying more for a print is not paying more for a better planner.</p>
+        <h2>Size is the decision you cannot undo</h2>
+        <p>The 8.5x11 is a desk planner. It gives a week enough room to write three lines a day, and it does not fit comfortably in a laptop bag once a notebook and a charger are in there. The 5x8 is the bag planner: smaller pages, tighter grid, and a layout that assumes you are writing appointments rather than paragraphs. The 6x8 monthly and notes format sits between them in size and is the one most people can keep in a work bag. If you have never kept a paper planner for a full year, buy the small one first, because an oversized planner that stays at home stops being a planner by March.</p>
+        <h2>The quiz, the gift guide and the wall calendar</h2>
+        <ul>
+            <li>The planner quiz asks about your planning style and returns layout recommendations, which is faster than reading three product pages.</li>
+            <li>Calendars are a separate line: monthly wall calendars in classic and seasonal themes, including new Puppies and National Parks designs for 2027.</li>
+            <li>Accessories are the third section, and they are the part of the range most people never open.</li>
+            <li>Collaborations are limited-edition prints on standard interiors, so buy one for the design and not for the format.</li>
+        </ul>
+        <p>Two uses of the site are worth knowing about. The gift guide sorts the same catalogue by recipient, with sections for gal pals, busy families, professionals and trendsetters, which is genuinely useful when you are buying for someone whose planning habits you do not know. The wall calendar line is separate from the planner line, and it is where the seasonal designs live: a planner is a tool, a wall calendar is decoration with a function, and the store prices them accordingly. Buy the wall calendar in the same order as the planner and the shipping threshold is usually met.</p>
+        <blockquote><p>Buy the grid you will fill, not the cover you will photograph in January.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the second planner. Two weekly-monthly books in the same year is the most common mistake in this category, and one of them ends up empty by spring. Skip the accessories on a first order, since a planner works without a matching pen loop and a cover adds bulk to a book you are supposed to carry. Skip the limited-edition collaborations if you are buying a tool rather than a gift, because the print does not improve the grid. And skip the 8.5x11 unless you know you will use a desk, since the extra space is only valuable if the book stays open on a surface.</p>
+        <h2>Ordering and timing</h2>
+        <p>Shipping is free on orders over thirty-five dollars, which matters here because a single planner at twenty dollars does not reach the threshold and two do. That is the one argument for buying a wall calendar alongside your planner: it fills the year and it clears the shipping line, rather than leaving you to add something you did not want. Dated goods also have a season, so buy before the year turns rather than in the week you need it, and check that the year on the cover is the year you are planning for.</p>
+        <h2>The short version</h2>
+        <p>Pick the layout from the job you are planning, then the size from where the book will live, then a cover you will still tolerate in June. Use the quiz if you are undecided, use the gift guide if the planner is a present, and add a wall calendar only if it gets you over the free-shipping line. Prices and stock shift through the season, so check the live product page before you commit.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b99x7DEsx5PMvriVhSzjbEJ_bFslpS2LzgFIc4zwcFWO_aJw3htDuRqLhEUW_a_aXiu8F2XrWNYR19zVrczKa7GqbMzZaQFr2AggJ72aQ_c_c&new=https%3A%2F%2Fwww.bluesky.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Blue Sky</a></p>
+        </div>
+        <p>One planner, the right grid and a size you will actually carry is a better purchase than three planners in three pretty prints. Check the layout guide, confirm the current price and year, and start the year with a book that fits the way you already work.</p>
+        <p style="font-size:13px;color:#888;">Bluesky 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b99x7DEsx5PMvriVhSzjbEJ_bFslpS2LzgFIc4zwcFWO_aJw3htDuRqLhEUW_a_aXiu8F2XrWNYR19zVrczKa7GqbMzZaQFr2AggJ72aQ_c_c&new=https%3A%2F%2Fwww.bluesky.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>SpecSheet</h4>
+                <p>Independent, straightforward tech reviews for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#reads">Displays</a>
+                <a href="../index.html#reads">Storage</a>
+                <a href="../index.html#reads">Keyboards</a>
+                <a href="../index.html#reads">Audio</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">How We Test</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpecSheet. All Rights Reserved. Some links are affiliate links &mdash; at no extra cost to you.</div>
+    </div>
+</footer>
+</body>
+</html>
